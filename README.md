@@ -1,4 +1,6 @@
-- ssh_bad_passwords_list.txt = this lists all the passwords used by bad actors sorted by count descending. NEVER use these passwords
+- ssh_bad_passwords_list.csv = master all-time list of SSH passwords tried by bad actors, in CSV format (count,password), sorted by count descending. Updated monthly. NEVER use these passwords
+- ssh_bad_passwords_monthly.csv = rolling 30-day list of SSH passwords tried by bad actors, in CSV format (count,password), sorted by count descending. Updated weekly
+- Note: ssh_bad_passwords_list.txt was replaced by the CSV files above (ssh_bad_passwords_list.csv and ssh_bad_passwords_monthly.csv)
 - ssh_bad_sources_list.txt = this lists all the source ip of bad actors with geoip and dns info where available
 - web_bad_url_details_list.txt = this lists details of bad urls presented
 - web_bad_url_sources_list.txt = this lists the details of the source ips which presented bad urls
