@@ -1,0 +1,2047 @@
+count,ip,country_code,country_name,asn,as_org
+923,51.15.21.86,NL,The Netherlands,AS12876,Scaleway SAS
+923,51.15.21.131,NL,The Netherlands,AS12876,Scaleway SAS
+923,163.172.106.186,FR,France,AS12876,Scaleway SAS
+923,163.172.111.70,FR,France,AS12876,Scaleway SAS
+539,103.214.74.138,GB,United Kingdom,AS208885,Noyobzoda Faridduni Saidilhom
+383,77.239.124.161,US,United States,AS198364,Banatsync Srl
+35,192.35.206.70,DE,Germany,AS44486,SYNLINQ
+28,192.53.122.11,CA,Canada,AS63949,Akamai Connected Cloud
+9,35.210.172.21,BE,Belgium,AS15169,Google LLC
+9,35.210.183.74,BE,Belgium,AS15169,Google LLC
+9,35.210.184.237,BE,Belgium,AS15169,Google LLC
+9,35.210.196.164,BE,Belgium,AS15169,Google LLC
+8,45.148.10.61,NL,The Netherlands,AS48090,Techoff Srv Limited
+5,77.239.124.130,US,United States,AS198364,Banatsync Srl
+4,39.105.56.130,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+4,66.132.186.204,US,United States,AS398324,"Censys, Inc."
+4,103.218.242.15,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+3,66.132.195.105,US,United States,AS398324,"Censys, Inc."
+3,71.6.146.186,US,United States,AS10439,"CariNet, Inc."
+3,117.250.242.89,IN,India,AS9829,National Internet Backbone
+3,157.230.135.95,US,United States,AS14061,"DigitalOcean, LLC"
+3,162.243.76.138,US,United States,AS14061,"DigitalOcean, LLC"
+3,172.104.11.4,US,United States,AS63949,Akamai Connected Cloud
+3,172.104.11.34,US,United States,AS63949,Akamai Connected Cloud
+3,172.236.228.193,US,United States,AS63949,Akamai Connected Cloud
+3,172.236.228.227,US,United States,AS63949,Akamai Connected Cloud
+2,4.246.226.73,US,United States,AS8075,Microsoft Corporation
+2,20.15.166.132,US,United States,AS8075,Microsoft Corporation
+2,20.38.34.132,US,United States,AS8075,Microsoft Corporation
+2,20.118.219.95,US,United States,AS8075,Microsoft Corporation
+2,20.169.91.29,US,United States,AS8075,Microsoft Corporation
+2,20.221.74.208,US,United States,AS8075,Microsoft Corporation
+2,35.206.163.251,BE,Belgium,AS15169,Google LLC
+2,35.210.98.27,BE,Belgium,AS15169,Google LLC
+2,35.210.159.255,BE,Belgium,AS15169,Google LLC
+2,35.210.176.28,BE,Belgium,AS15169,Google LLC
+2,36.41.186.9,CN,China,AS134768,CHINANET SHAANXI province Cloud Base network
+2,36.137.242.65,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+2,40.80.203.33,US,United States,AS8075,Microsoft Corporation
+2,42.240.140.57,CN,China,AS58466,CHINANET Guangdong province network
+2,42.248.196.59,CN,China,AS4134,Chinanet
+2,45.79.207.110,US,United States,AS63949,Akamai Connected Cloud
+2,47.82.166.214,SG,Singapore,AS45102,"Alibaba (US) Technology Co., Ltd."
+2,47.93.127.170,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+2,47.111.13.100,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+2,47.251.253.42,US,United States,AS45102,"Alibaba (US) Technology Co., Ltd."
+2,47.254.95.208,US,United States,AS45102,"Alibaba (US) Technology Co., Ltd."
+2,50.116.49.221,US,United States,AS63949,Akamai Connected Cloud
+2,51.158.36.68,FR,France,AS12876,Scaleway SAS
+2,52.248.43.149,US,United States,AS8075,Microsoft Corporation
+2,58.42.204.29,CN,China,AS4134,Chinanet
+2,66.132.172.190,US,United States,AS398324,"Censys, Inc."
+2,66.132.172.223,US,United States,AS398324,"Censys, Inc."
+2,66.132.195.249,US,United States,AS398324,"Censys, Inc."
+2,72.56.18.45,NL,The Netherlands,AS210976,"Timeweb, LLP"
+2,89.248.172.12,NL,The Netherlands,AS202425,IP Volume inc
+2,89.248.172.33,NL,The Netherlands,AS202425,IP Volume inc
+2,93.174.93.12,NL,The Netherlands,AS202425,IP Volume inc
+2,103.214.74.136,GB,United Kingdom,AS208885,Noyobzoda Faridduni Saidilhom
+2,103.214.74.137,GB,United Kingdom,AS208885,Noyobzoda Faridduni Saidilhom
+2,103.214.74.139,GB,United Kingdom,AS208885,Noyobzoda Faridduni Saidilhom
+2,106.58.217.86,CN,China,AS4134,Chinanet
+2,106.75.210.82,CN,China,AS17621,China Unicom Shanghai network
+2,110.6.119.228,CN,China,AS4837,CHINA UNICOM China169 Backbone
+2,113.193.17.27,IN,India,AS45528,Tikona Infinet Ltd.
+2,115.190.62.199,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+2,118.190.217.226,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+2,120.77.180.96,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+2,151.243.11.45,AE,United Arab Emirates,AS209630,LLC Vash Kredit Bank
+2,157.230.83.186,US,United States,AS14061,"DigitalOcean, LLC"
+2,167.94.146.50,US,United States,AS398705,"Censys, Inc."
+2,167.94.146.56,US,United States,AS398705,"Censys, Inc."
+2,172.234.217.129,US,United States,AS63949,Akamai Connected Cloud
+2,172.236.254.181,US,United States,AS63949,Akamai Connected Cloud
+2,185.247.137.184,GB,United Kingdom,AS211298,Driftnet Ltd
+2,192.155.90.220,US,United States,AS63949,Akamai Connected Cloud
+2,193.29.13.199,RO,Romania,AS42397,Bunea TELECOM SRL
+2,202.107.164.75,CN,China,AS4134,Chinanet
+2,219.138.161.178,CN,China,AS4134,Chinanet
+2,220.154.133.166,CN,China,AS134756,CHINANET Nanjing Jishan IDC network
+1,1.55.33.86,VN,Vietnam,AS18403,FPT Telecom Company
+1,1.92.80.190,CN,China,AS55990,Huawei Cloud Service data center
+1,1.117.26.65,CN,China,AS45090,Shenzhen Tencent Computer Systems Company Limited
+1,1.162.241.166,TW,Taiwan,AS3462,Data Communication Business Group
+1,1.214.197.163,KR,South Korea,AS3786,LG DACOM Corporation
+1,2.58.113.25,NL,The Netherlands,AS49581,Tube-Hosting
+1,2.228.25.92,IT,Italy,AS12874,Fastweb
+1,4.154.7.21,US,United States,AS8075,Microsoft Corporation
+1,4.155.45.97,US,United States,AS8075,Microsoft Corporation
+1,4.240.96.126,IN,India,AS8075,Microsoft Corporation
+1,5.104.86.23,JP,Japan,AS141995,Contabo Asia Private Limited
+1,5.104.86.221,JP,Japan,AS141995,Contabo Asia Private Limited
+1,5.130.26.4,RU,Russia,AS31200,Novotelecom Ltd
+1,5.130.134.44,RU,Russia,AS31200,Novotelecom Ltd
+1,5.158.118.171,RU,Russia,AS38934,Pride LLC
+1,5.160.197.108,IR,Iran,AS51431,Rasaneh Avabarid Private Joint Stock Company
+1,5.167.76.48,RU,Russia,AS57026,JSC ER-Telecom Holding
+1,5.182.83.231,ES,Spain,AS200845,"Avatel Telecom, SA"
+1,5.194.229.43,AE,United Arab Emirates,AS5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc
+1,5.195.226.17,AE,United Arab Emirates,AS5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc
+1,5.202.8.134,IR,Iran,AS34918,Pishgaman Toseeh Ertebatat Company (Private Joint Stock)
+1,8.138.159.177,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,8.210.139.106,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,8.217.18.207,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,8.219.4.37,SG,Singapore,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,8.219.230.107,SG,Singapore,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,8.243.50.114,BR,Brazil,AS3356,"Level 3 Parent, LLC"
+1,8.245.24.52,SG,Singapore,AS3356,"Level 3 Parent, LLC"
+1,12.156.67.18,US,United States,AS7018,"AT&T Enterprises, LLC"
+1,12.189.234.27,US,United States,AS7018,"AT&T Enterprises, LLC"
+1,13.67.94.200,SG,Singapore,AS8075,Microsoft Corporation
+1,14.18.41.55,CN,China,AS135089,China Telecom
+1,14.18.113.233,CN,China,AS58466,CHINANET Guangdong province network
+1,14.22.89.21,CN,China,AS135089,China Telecom
+1,14.22.89.68,CN,China,AS135089,China Telecom
+1,14.29.223.128,CN,China,AS4134,Chinanet
+1,14.29.238.151,CN,China,AS4134,Chinanet
+1,14.34.157.138,KR,South Korea,AS4766,Korea Telecom
+1,14.55.187.215,KR,South Korea,AS4766,Korea Telecom
+1,14.63.196.175,KR,South Korea,AS4766,Korea Telecom
+1,14.97.121.238,IN,India,AS45820,Tata Teleservices ISP AS
+1,14.103.21.179,CN,China,AS4811,China Telecom (Group)
+1,14.103.25.86,CN,China,AS4811,China Telecom (Group)
+1,14.103.41.249,CN,China,AS4811,China Telecom (Group)
+1,14.103.67.131,CN,China,AS4811,China Telecom (Group)
+1,14.103.74.80,CN,China,AS4811,China Telecom (Group)
+1,14.103.105.36,CN,China,AS4811,China Telecom (Group)
+1,14.103.107.50,CN,China,AS4811,China Telecom (Group)
+1,14.103.107.214,CN,China,AS4811,China Telecom (Group)
+1,14.103.107.228,CN,China,AS4811,China Telecom (Group)
+1,14.103.110.123,CN,China,AS4811,China Telecom (Group)
+1,14.103.111.109,CN,China,AS4811,China Telecom (Group)
+1,14.103.111.135,CN,China,AS4811,China Telecom (Group)
+1,14.103.112.114,CN,China,AS4811,China Telecom (Group)
+1,14.103.113.224,CN,China,AS4811,China Telecom (Group)
+1,14.103.114.2,CN,China,AS4811,China Telecom (Group)
+1,14.103.114.63,CN,China,AS4811,China Telecom (Group)
+1,14.103.114.90,CN,China,AS4811,China Telecom (Group)
+1,14.103.114.102,CN,China,AS4811,China Telecom (Group)
+1,14.103.114.204,CN,China,AS4811,China Telecom (Group)
+1,14.103.114.227,CN,China,AS4811,China Telecom (Group)
+1,14.103.115.25,CN,China,AS4811,China Telecom (Group)
+1,14.103.115.124,CN,China,AS4811,China Telecom (Group)
+1,14.103.115.162,CN,China,AS4811,China Telecom (Group)
+1,14.103.115.253,CN,China,AS4811,China Telecom (Group)
+1,14.103.116.0,CN,China,AS4811,China Telecom (Group)
+1,14.103.117.84,CN,China,AS4811,China Telecom (Group)
+1,14.103.117.93,CN,China,AS4811,China Telecom (Group)
+1,14.103.118.107,CN,China,AS4811,China Telecom (Group)
+1,14.103.118.120,CN,China,AS4811,China Telecom (Group)
+1,14.103.118.136,CN,China,AS4811,China Telecom (Group)
+1,14.103.118.153,CN,China,AS4811,China Telecom (Group)
+1,14.103.118.190,CN,China,AS4811,China Telecom (Group)
+1,14.103.118.194,CN,China,AS4811,China Telecom (Group)
+1,14.103.118.208,CN,China,AS4811,China Telecom (Group)
+1,14.103.118.248,CN,China,AS4811,China Telecom (Group)
+1,14.103.119.118,CN,China,AS4811,China Telecom (Group)
+1,14.103.120.75,CN,China,AS4811,China Telecom (Group)
+1,14.103.120.132,CN,China,AS4811,China Telecom (Group)
+1,14.103.120.242,CN,China,AS4811,China Telecom (Group)
+1,14.103.123.8,CN,China,AS4811,China Telecom (Group)
+1,14.103.123.80,CN,China,AS4811,China Telecom (Group)
+1,14.103.123.206,CN,China,AS4811,China Telecom (Group)
+1,14.103.124.188,CN,China,AS4811,China Telecom (Group)
+1,14.103.126.104,CN,China,AS4811,China Telecom (Group)
+1,14.103.127.75,CN,China,AS4811,China Telecom (Group)
+1,14.103.127.82,CN,China,AS4811,China Telecom (Group)
+1,14.103.127.233,CN,China,AS4811,China Telecom (Group)
+1,14.103.127.234,CN,China,AS4811,China Telecom (Group)
+1,14.103.136.10,CN,China,AS4811,China Telecom (Group)
+1,14.103.136.96,CN,China,AS4811,China Telecom (Group)
+1,14.103.138.129,CN,China,AS4811,China Telecom (Group)
+1,14.103.139.82,CN,China,AS4811,China Telecom (Group)
+1,14.103.158.69,CN,China,AS4811,China Telecom (Group)
+1,14.103.159.224,CN,China,AS4811,China Telecom (Group)
+1,14.103.168.81,CN,China,AS4811,China Telecom (Group)
+1,14.103.170.135,CN,China,AS4811,China Telecom (Group)
+1,14.103.170.143,CN,China,AS4811,China Telecom (Group)
+1,14.103.170.189,CN,China,AS4811,China Telecom (Group)
+1,14.103.176.19,CN,China,AS4811,China Telecom (Group)
+1,14.103.198.33,CN,China,AS4811,China Telecom (Group)
+1,14.139.176.193,IN,India,AS55824,NKN Core Network
+1,14.194.76.134,IN,India,AS45820,Tata Teleservices ISP AS
+1,14.195.83.210,IN,India,AS45820,Tata Teleservices ISP AS
+1,14.199.52.62,HK,Hong Kong,AS9269,Hong Kong Broadband Network Ltd.
+1,14.202.35.31,AU,Australia,AS7545,TPG Telecom Limited
+1,14.225.3.79,VN,Vietnam,AS135905,VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+1,14.225.206.193,VN,Vietnam,AS135905,VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+1,14.225.220.107,VN,Vietnam,AS135905,VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+1,14.225.220.202,VN,Vietnam,AS135905,VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+1,14.241.254.5,VN,Vietnam,AS45899,VNPT Corp
+1,15.235.162.8,SG,Singapore,AS16276,OVH SAS
+1,18.116.101.220,US,United States,AS16509,"Amazon.com, Inc."
+1,20.40.73.192,AU,Australia,AS8075,Microsoft Corporation
+1,20.54.64.50,IE,Ireland,AS8075,Microsoft Corporation
+1,20.84.162.247,US,United States,AS8075,Microsoft Corporation
+1,20.102.116.25,US,United States,AS8075,Microsoft Corporation
+1,20.120.149.166,US,United States,AS8075,Microsoft Corporation
+1,20.127.55.146,US,United States,AS8075,Microsoft Corporation
+1,20.127.224.153,US,United States,AS8075,Microsoft Corporation
+1,20.174.162.182,AE,United Arab Emirates,AS8075,Microsoft Corporation
+1,20.185.243.158,US,United States,AS8075,Microsoft Corporation
+1,20.193.141.133,IN,India,AS8075,Microsoft Corporation
+1,20.255.62.58,HK,Hong Kong,AS8075,Microsoft Corporation
+1,23.94.86.210,US,United States,AS36352,HostPapa
+1,23.94.179.104,US,United States,AS36352,HostPapa
+1,23.94.194.126,US,United States,AS36352,HostPapa
+1,23.94.223.151,US,United States,AS36352,HostPapa
+1,23.95.37.90,US,United States,AS36352,HostPapa
+1,23.95.128.167,US,United States,AS36352,HostPapa
+1,23.95.230.234,US,United States,AS36352,HostPapa
+1,23.176.184.113,US,United States,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,23.237.106.196,US,United States,AS30058,FDCservers.net
+1,23.237.107.202,US,United States,AS30058,FDCservers.net
+1,24.3.23.201,US,United States,AS7922,"Comcast Cable Communications, LLC"
+1,24.199.100.234,US,United States,AS14061,"DigitalOcean, LLC"
+1,24.199.117.9,US,United States,AS14061,"DigitalOcean, LLC"
+1,27.66.108.46,VN,Vietnam,AS7552,Viettel Group
+1,27.79.2.190,VN,Vietnam,AS7552,Viettel Group
+1,27.79.2.191,VN,Vietnam,AS7552,Viettel Group
+1,27.79.44.148,VN,Vietnam,AS7552,Viettel Group
+1,27.79.47.99,VN,Vietnam,AS7552,Viettel Group
+1,27.110.166.67,PH,Philippines,AS9299,Philippine Long Distance Telephone Company
+1,27.111.32.174,ID,Indonesia,AS24532,PT. Inet Global Indo
+1,27.112.78.77,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,27.112.78.223,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,27.112.79.121,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,27.112.79.127,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,27.115.42.62,CN,China,AS17621,China Unicom Shanghai network
+1,27.119.7.6,KR,South Korea,AS23563,SK Broadband Co Ltd
+1,27.201.147.43,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,27.223.98.117,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,27.254.137.144,TH,Thailand,AS9891,CS LOXINFO Public Company Limited.
+1,27.254.149.199,TH,Thailand,AS9891,CS LOXINFO Public Company Limited.
+1,27.254.192.185,TH,Thailand,AS4750,CS LOXINFO PUBLIC COMPANY LIMITED
+1,27.254.235.1,TH,Thailand,AS4750,CS LOXINFO PUBLIC COMPANY LIMITED
+1,27.254.235.2,TH,Thailand,AS4750,CS LOXINFO PUBLIC COMPANY LIMITED
+1,27.254.235.3,TH,Thailand,AS4750,CS LOXINFO PUBLIC COMPANY LIMITED
+1,27.254.235.4,TH,Thailand,AS4750,CS LOXINFO PUBLIC COMPANY LIMITED
+1,27.254.235.12,TH,Thailand,AS4750,CS LOXINFO PUBLIC COMPANY LIMITED
+1,27.254.235.13,TH,Thailand,AS4750,CS LOXINFO PUBLIC COMPANY LIMITED
+1,31.14.41.126,RO,Romania,AS19624,"Data Room, Inc"
+1,31.54.160.125,GB,United Kingdom,AS2856,British Telecommunications Limited
+1,31.58.87.122,US,United States,AS56971,Cgi Global Limited
+1,31.58.87.179,US,United States,AS56971,Cgi Global Limited
+1,31.173.8.170,RU,Russia,AS25159,PJSC MegaFon
+1,31.207.35.78,FR,France,AS210403,Groupe LWS SARL
+1,31.210.85.66,TR,Türkiye,AS42926,Radore Veri Merkezi Hizmetleri A.S.
+1,31.214.172.54,IR,Iran,AS49972,"NAMAVARAN e ASR e Novin Information Technology (FANHAB) , Private Joint-Stock Co"
+1,31.220.30.21,US,United States,AS63473,"HostHatch, LLC"
+1,32.223.60.67,US,United States,AS46690,"Southern New England Telephone Company and SNET America, Inc."
+1,34.30.179.151,US,United States,AS396982,Google LLC
+1,34.38.193.153,BE,Belgium,AS396982,Google LLC
+1,34.45.31.108,US,United States,AS396982,Google LLC
+1,34.58.124.191,US,United States,AS396982,Google LLC
+1,34.66.72.251,US,United States,AS396982,Google LLC
+1,34.72.21.57,US,United States,AS396982,Google LLC
+1,34.75.26.147,US,United States,AS396982,Google LLC
+1,34.80.240.228,TW,Taiwan,AS396982,Google LLC
+1,34.81.185.243,TW,Taiwan,AS396982,Google LLC
+1,34.84.82.194,JP,Japan,AS396982,Google LLC
+1,34.85.163.94,US,United States,AS396982,Google LLC
+1,34.91.0.68,NL,The Netherlands,AS396982,Google LLC
+1,34.122.106.61,US,United States,AS396982,Google LLC
+1,34.123.134.194,US,United States,AS396982,Google LLC
+1,34.131.73.124,IN,India,AS396982,Google LLC
+1,34.140.65.171,BE,Belgium,AS396982,Google LLC
+1,34.151.198.59,BR,Brazil,AS396982,Google LLC
+1,34.166.125.67,SA,Saudi Arabia,AS396982,Google LLC
+1,35.198.146.227,DE,Germany,AS396982,Google LLC
+1,35.199.95.142,BR,Brazil,AS396982,Google LLC
+1,35.200.237.19,IN,India,AS396982,Google LLC
+1,35.200.255.139,IN,India,AS396982,Google LLC
+1,35.203.210.83,GB,United Kingdom,AS396982,Google LLC
+1,35.203.211.244,GB,United Kingdom,AS396982,Google LLC
+1,35.210.61.208,BE,Belgium,AS15169,Google LLC
+1,35.222.117.243,US,United States,AS396982,Google LLC
+1,35.244.25.124,IN,India,AS396982,Google LLC
+1,36.40.79.122,CN,China,AS134768,CHINANET SHAANXI province Cloud Base network
+1,36.50.176.16,VN,Vietnam,AS151858,INTERDIGI JOINT STOCK COMPANY
+1,36.50.177.248,VN,Vietnam,AS151858,INTERDIGI JOINT STOCK COMPANY
+1,36.50.216.75,ID,Indonesia,,
+1,36.64.15.201,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,36.66.16.233,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,36.67.70.198,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,36.83.0.66,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,36.88.163.34,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,36.89.28.139,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,36.91.166.34,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,36.93.247.226,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,36.111.171.60,CN,China,AS58519,Cloud Computing Corporation
+1,36.133.57.132,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,36.133.170.211,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,36.134.138.153,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,36.135.62.83,CN,China,AS134810,China Mobile Group JiLin communications corporation
+1,36.135.125.196,CN,China,AS134810,China Mobile Group JiLin communications corporation
+1,36.213.176.230,CN,China,AS56046,China Mobile communications corporation
+1,36.249.48.152,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,36.255.220.76,SG,Singapore,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,37.32.14.58,IR,Iran,AS202468,Noyan Abr Arvan Co. ( Private Joint Stock)
+1,37.32.15.243,IR,Iran,AS202468,Noyan Abr Arvan Co. ( Private Joint Stock)
+1,37.143.130.117,ES,Spain,AS136258,"BrainStorm Network, Inc"
+1,37.152.183.115,IR,Iran,AS202468,Noyan Abr Arvan Co. ( Private Joint Stock)
+1,37.152.183.181,IR,Iran,AS202468,Noyan Abr Arvan Co. ( Private Joint Stock)
+1,37.187.230.188,FR,France,AS16276,OVH SAS
+1,37.189.196.88,PT,Portugal,AS3243,Servicos De Comunicacoes E Multimedia S.A.
+1,37.193.112.180,RU,Russia,AS31200,Novotelecom Ltd
+1,37.204.226.204,RU,Russia,AS42610,Rostelecom
+1,37.221.66.148,MD,Moldova,AS48753,Ava Host Srl
+1,37.221.66.208,MD,Moldova,AS48753,Ava Host Srl
+1,37.221.66.244,MD,Moldova,AS48753,Ava Host Srl
+1,38.25.39.212,PE,Peru,AS265691,WI-NET TELECOM S.A.C.
+1,38.43.76.234,BR,Brazil,AS268952,MZ NET FIBRA
+1,38.148.253.94,US,United States,AS8796,FASTNET DATA INC
+1,38.180.227.155,PL,Poland,AS200088,Artnet Sp. z o.o.
+1,38.188.201.230,VE,Venezuela,AS273007,"SPEEDNET, C.A"
+1,38.191.250.19,AM,Armenia,AS215421,LikeNet LLC
+1,38.207.137.50,JP,Japan,AS51847,Nearoute Limited
+1,39.104.76.105,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,39.109.104.252,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,39.109.126.152,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,39.152.120.40,CN,China,AS56044,China Mobile communications corporation
+1,39.164.105.200,CN,China,AS24445,"Henan Mobile Communications Co.,Ltd"
+1,39.183.162.243,CN,China,AS56041,China Mobile communications corporation
+1,40.74.204.246,US,United States,AS8075,Microsoft Corporation
+1,40.76.142.77,US,United States,AS8075,Microsoft Corporation
+1,40.115.18.231,NL,The Netherlands,AS8075,Microsoft Corporation
+1,40.233.81.116,CA,Canada,AS31898,Oracle Corporation
+1,41.58.186.130,NG,Nigeria,AS36923,SWIFT NETWORKS LIMITED
+1,41.80.35.45,KE,Kenya,AS37061,Safaricom Limited
+1,41.111.162.34,DZ,Algeria,AS36947,Telecom Algeria
+1,41.204.94.170,CM,Cameroon,AS15964,CAMTEL
+1,41.214.17.158,SN,Senegal,AS8346,IDDQD-AS
+1,41.216.47.138,BJ,Benin,AS28683,SOCIETE BENINOISE D'INFRASTRUCTURES NUMERIQUES
+1,41.216.178.82,ID,Indonesia,AS139989,CV Atha Media Prima
+1,41.223.40.78,AO,Angola,,
+1,42.51.32.228,CN,China,AS56005,"Zhengzhou Fastidc Technology Co.,Ltd."
+1,42.51.40.153,CN,China,AS56005,"Zhengzhou Fastidc Technology Co.,Ltd."
+1,42.73.87.185,TW,Taiwan,AS17421,Mobile Business Group
+1,42.96.43.148,VN,Vietnam,AS45903,CMC Telecom Infrastructure Company
+1,42.112.42.129,VN,Vietnam,AS18403,FPT Telecom Company
+1,42.123.121.6,CN,China,AS58519,Cloud Computing Corporation
+1,42.123.121.133,CN,China,AS58519,Cloud Computing Corporation
+1,43.99.245.166,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.99.251.68,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.9.72,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.18.40,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.24.229,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.53.225,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.59.163,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.60.195,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.61.129,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.71.156,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.72.235,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.74.178,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.87.69,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.106.95,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.100.128.140,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,43.130.28.180,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.132.199.83,HK,Hong Kong,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.134.46.135,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.134.64.207,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.134.231.143,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.134.237.125,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.138.213.171,CN,China,AS45090,Shenzhen Tencent Computer Systems Company Limited
+1,43.139.160.130,CN,China,AS45090,Shenzhen Tencent Computer Systems Company Limited
+1,43.153.72.185,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.154.195.142,HK,Hong Kong,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.156.11.191,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.156.69.86,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.156.94.95,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.156.234.54,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.157.251.222,ID,Indonesia,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.160.196.155,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.162.117.187,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.167.189.243,JP,Japan,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,43.225.158.4,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,43.225.158.169,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,43.225.158.185,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,43.229.153.59,HK,Hong Kong,AS153706,Stack Network Sdn. Bhd.
+1,43.229.153.82,HK,Hong Kong,AS153706,Stack Network Sdn. Bhd.
+1,43.245.249.251,ID,Indonesia,AS131740,PT Smart Media Pratama
+1,43.248.141.80,CN,China,AS151300,China Internet Network Information Center
+1,43.252.229.139,HK,Hong Kong,AS24544,Law's Cloud Infrastructure Limited
+1,43.252.229.158,HK,Hong Kong,AS24544,Law's Cloud Infrastructure Limited
+1,43.252.231.122,HK,Hong Kong,AS24544,Law's Cloud Infrastructure Limited
+1,43.252.231.205,HK,Hong Kong,AS24544,Law's Cloud Infrastructure Limited
+1,44.220.188.93,US,United States,AS14618,"Amazon.com, Inc."
+1,45.7.171.18,BR,Brazil,AS266594,DATACENTRICS INTEGRADOR MULTINUVEM LTDA
+1,45.10.175.17,JP,Japan,AS133731,Cloudie Limited
+1,45.12.144.176,CY,Cyprus,,
+1,45.45.239.129,US,United States,AS400529,"Infraly, LLC"
+1,45.61.184.133,US,United States,AS53667,FranTech Solutions
+1,45.64.112.160,HK,Hong Kong,AS133731,Cloudie Limited
+1,45.66.216.110,JP,Japan,AS3258,xTom Japan Corporation
+1,45.78.213.197,SG,Singapore,AS150436,Byteplus Pte. Ltd.
+1,45.78.213.223,SG,Singapore,AS150436,Byteplus Pte. Ltd.
+1,45.79.115.134,US,United States,AS63949,Akamai Connected Cloud
+1,45.81.243.147,FR,France,AS41745,Ilia Baikov
+1,45.82.122.177,DE,Germany,AS44486,SYNLINQ
+1,45.83.122.92,VG,British Virgin Islands,AS57043,Hostkey B.v.
+1,45.94.31.18,NL,The Netherlands,AS210558,1337 Services GmbH
+1,45.116.79.186,HK,Hong Kong,AS133731,Cloudie Limited
+1,45.117.208.82,TH,Thailand,AS38794,UIH
+1,45.118.216.10,IN,India,AS134899,Cityzone Infonet Pvt Ltd
+1,45.119.80.10,VN,Vietnam,AS131386,Long Van System Solution JSC
+1,45.119.81.249,VN,Vietnam,AS131386,Long Van System Solution JSC
+1,45.119.84.54,VN,Vietnam,AS131386,Long Van System Solution JSC
+1,45.119.213.96,VN,Vietnam,AS131423,Branch of Long Van System Solution JSC - Hanoi
+1,45.121.147.47,MY,Malaysia,,
+1,45.125.66.102,LT,Lithuania,AS133398,Tele Asia Limited
+1,45.129.185.7,RU,Russia,AS8342,JSC RTComm.RU
+1,45.134.26.79,BY,Belarus,AS48207,GLB Bulut Teknolojisi Limited Sirketi
+1,45.135.232.24,RU,Russia,AS34470,PortTelekom LLC
+1,45.135.232.92,RU,Russia,AS34470,PortTelekom LLC
+1,45.135.232.177,RU,Russia,AS34470,PortTelekom LLC
+1,45.140.17.124,RU,Russia,AS201414,Ooo delta-electronics
+1,45.147.47.226,TR,Türkiye,AS212219,Hosting Dunyam Bilisim Teknolojileri Ticaret Limited Sirketi
+1,45.148.10.240,NL,The Netherlands,AS48090,Techoff Srv Limited
+1,45.148.96.224,BR,Brazil,AS53107,EVEO S.A.
+1,45.162.145.14,BR,Brazil,AS268531,Anderson Paiva Alves ME
+1,45.165.89.16,BR,Brazil,AS268659,D. S. ALVES SERVICOS DE INTERNET
+1,45.169.200.254,BR,Brazil,AS268137,Net Sini Fiber Home Telecomunicacao LTDA - me
+1,45.170.231.206,BR,Brazil,AS268710,YES FIBRA TELECOMUNICACOES LTDA
+1,45.172.152.74,DO,Dominican Republic,AS27847,"TECNOLOGIA DIGITAL, S.A. (DGTEC)"
+1,45.175.157.53,PY,Paraguay,AS267837,Vicente Sosa Peralta
+1,45.182.207.45,BR,Brazil,AS269237,CarandaiNet Servicos de Internet Ltda.
+1,45.199.177.18,SC,Seychelles,AS18233,"Philippine Telegraph and Telephone Corporation,"
+1,45.232.73.84,BR,Brazil,AS267251,TELEFONARNET TELECOMUNICACOES
+1,45.249.111.40,IN,India,AS18229,CtrlS
+1,45.249.245.22,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,45.249.247.165,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,46.21.253.243,RU,Russia,AS61400,Start2 LLC
+1,46.27.175.111,ES,Spain,AS12430,Vodafone Spain
+1,46.30.163.125,UA,Ukraine,AS25521,Industrial Media Network LLC
+1,46.101.2.7,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,46.101.8.63,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,46.101.58.67,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,46.101.82.89,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,46.101.178.4,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,46.101.255.185,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,46.105.30.234,FR,France,AS16276,OVH SAS
+1,46.147.113.91,RU,Russia,AS57378,JSC ER-Telecom Holding
+1,46.148.229.196,RU,Russia,AS49505,JSC Selectel
+1,46.232.108.205,RU,Russian Federation,,
+1,46.235.84.183,KZ,Kazakhstan,AS35104,Qmobile Jsc
+1,46.238.32.247,BG,Bulgaria,AS35141,A1 Bulgaria EAD
+1,46.246.3.241,SE,Sweden,AS42708,Glesys Sweden AB
+1,46.253.45.10,ES,Spain,AS206076,"Ingenieria y Suministros Profesionales, S.L."
+1,47.79.148.91,JP,Japan,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,47.82.5.192,SG,Singapore,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,47.88.88.111,US,United States,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,47.108.57.84,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,47.113.187.226,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,47.120.30.67,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,47.122.40.252,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,47.180.114.229,US,United States,AS5650,"Frontier Communications of America, Inc."
+1,47.206.95.195,US,United States,AS5650,"Frontier Communications of America, Inc."
+1,47.236.234.173,SG,Singapore,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,47.238.57.255,HK,Hong Kong,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,47.245.90.219,SG,Singapore,AS45102,"Alibaba (US) Technology Co., Ltd."
+1,47.247.99.155,IN,India,AS55836,Reliance Jio Infocomm Limited
+1,49.0.129.12,MN,Mongolia,AS38818,YOKOZUNANET LLC
+1,49.49.237.72,TH,Thailand,AS45758,Triple T Broadband Public Company Limited
+1,49.49.237.201,TH,Thailand,AS45758,Triple T Broadband Public Company Limited
+1,49.64.242.249,CN,China,AS4134,Chinanet
+1,49.72.212.22,CN,China,AS140292,CHINATELECOM Jiangsu province Suzhou 5G network
+1,49.73.43.104,CN,China,AS140292,CHINATELECOM Jiangsu province Suzhou 5G network
+1,49.124.148.196,MY,Malaysia,AS4818,DiGi Telecommunications Sdn. Bhd.
+1,49.124.149.208,MY,Malaysia,AS4818,DiGi Telecommunications Sdn. Bhd.
+1,49.204.74.149,IN,India,AS24309,Atria Convergence Technologies Pvt. Ltd. Broadband Internet Service Provider INDIA
+1,49.231.192.36,TH,Thailand,AS45458,SBN-ISP/AWN-ISP and SBN-NIX/AWN-NIX
+1,49.247.35.31,KR,South Korea,AS38700,SMILESERV
+1,49.247.36.49,KR,South Korea,AS38700,SMILESERV
+1,49.249.76.221,IN,India,AS45820,Tata Teleservices ISP AS
+1,50.4.129.223,US,United States,AS12083,WideOpenWest Finance LLC
+1,50.6.193.137,US,United States,AS31898,Oracle Corporation
+1,50.29.173.182,US,United States,AS3737,PenTeleData Inc.
+1,50.84.211.204,US,United States,AS11427,Charter Communications Inc
+1,51.8.224.231,US,United States,AS8075,Microsoft Corporation
+1,51.15.170.124,FR,France,AS12876,Scaleway SAS
+1,51.68.137.240,PL,Poland,AS16276,OVH SAS
+1,51.75.64.35,DE,Germany,AS16276,OVH SAS
+1,51.75.207.206,FR,France,AS16276,OVH SAS
+1,51.77.245.237,FR,France,AS16276,OVH SAS
+1,51.159.54.22,FR,France,AS12876,Scaleway SAS
+1,51.210.103.210,FR,France,AS16276,OVH SAS
+1,52.173.135.5,US,United States,AS8075,Microsoft Corporation
+1,52.224.71.115,US,United States,AS8075,Microsoft Corporation
+1,52.247.71.137,US,United States,AS8075,Microsoft Corporation
+1,52.252.247.18,US,United States,AS8075,Microsoft Corporation
+1,57.128.173.133,FR,France,AS16276,OVH SAS
+1,57.128.182.5,GB,United Kingdom,AS16276,OVH SAS
+1,57.128.190.44,FR,France,AS16276,OVH SAS
+1,57.129.15.236,DE,Germany,AS16276,OVH SAS
+1,58.27.134.52,PK,Pakistan,AS38264,National WiMAX/IMS environment
+1,58.37.95.14,CN,China,AS4812,China Telecom (Group)
+1,58.87.67.23,CN,China,AS45090,Shenzhen Tencent Computer Systems Company Limited
+1,58.147.171.11,BD,Bangladesh,AS38071,Aftab IT Limited.
+1,58.240.26.106,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,58.251.251.225,CN,China,AS17623,China Unicom Shenzen network
+1,59.14.62.46,KR,South Korea,AS4766,Korea Telecom
+1,59.42.251.44,CN,China,AS4134,Chinanet
+1,59.53.174.205,CN,China,AS4134,Chinanet
+1,59.88.69.241,IN,India,AS9829,National Internet Backbone
+1,59.98.83.57,IN,India,AS9829,National Internet Backbone
+1,59.163.11.66,IN,India,AS4755,TATA Communications formerly VSNL is Leading ISP
+1,59.178.100.49,IN,India,AS9829,National Internet Backbone
+1,59.182.220.235,IN,India,AS9829,National Internet Backbone
+1,60.50.169.80,MY,Malaysia,AS4788,TM TECHNOLOGY SERVICES SDN. BHD.
+1,60.50.210.82,MY,Malaysia,AS4788,TM TECHNOLOGY SERVICES SDN. BHD.
+1,60.54.52.227,MY,Malaysia,AS4788,TM TECHNOLOGY SERVICES SDN. BHD.
+1,60.167.166.161,CN,China,AS140527,China Telecom
+1,60.174.72.198,CN,China,AS4134,Chinanet
+1,60.188.59.200,CN,China,AS58461,CT-HangZhou-IDC
+1,60.251.120.199,TW,Taiwan,AS3462,Data Communication Business Group
+1,61.12.84.15,IN,India,AS45820,Tata Teleservices ISP AS
+1,61.72.55.130,KR,South Korea,AS4766,Korea Telecom
+1,61.76.112.4,KR,South Korea,AS4766,Korea Telecom
+1,61.80.179.118,KR,South Korea,AS4766,Korea Telecom
+1,61.95.157.163,IN,India,AS9498,BHARTI Airtel Ltd.
+1,61.95.157.164,IN,India,AS9498,BHARTI Airtel Ltd.
+1,61.163.85.86,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,61.171.61.78,CN,China,AS4811,China Telecom (Group)
+1,61.171.95.18,CN,China,AS4811,China Telecom (Group)
+1,61.188.205.76,CN,China,AS4134,Chinanet
+1,61.222.211.114,TW,Taiwan,AS3462,Data Communication Business Group
+1,61.240.17.66,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,61.240.138.73,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,61.246.230.194,IN,India,AS9498,BHARTI Airtel Ltd.
+1,62.36.40.104,ES,Spain,AS12479,Orange Espagne SA
+1,62.133.60.223,DE,Germany,AS215540,Global Connectivity Solutions Llp
+1,62.133.63.98,TR,Türkiye,AS215540,Global Connectivity Solutions Llp
+1,62.193.106.227,EG,Egypt,AS36992,ETISALAT MISR
+1,62.219.172.50,IL,Israel,AS8551,Bezeq International Ltd.
+1,63.116.23.24,US,United States,AS701,Verizon Business
+1,64.23.178.20,US,United States,AS14061,"DigitalOcean, LLC"
+1,64.81.37.195,US,United States,AS3257,GTT Communications Inc.
+1,64.225.55.168,US,United States,AS14061,"DigitalOcean, LLC"
+1,64.226.122.95,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,64.227.32.18,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,64.227.43.7,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,64.227.96.179,US,United States,AS14061,"DigitalOcean, LLC"
+1,64.227.170.229,IN,India,AS14061,"DigitalOcean, LLC"
+1,64.227.174.243,IN,India,AS14061,"DigitalOcean, LLC"
+1,65.20.153.146,IQ,Iraq,AS203214,Hulum Almustakbal Company for Communication Engineering and Services Ltd
+1,65.20.155.151,IQ,Iraq,AS203214,Hulum Almustakbal Company for Communication Engineering and Services Ltd
+1,65.20.160.36,IQ,Iraq,AS203214,Hulum Almustakbal Company for Communication Engineering and Services Ltd
+1,65.20.213.165,IQ,Iraq,AS203214,Hulum Almustakbal Company for Communication Engineering and Services Ltd
+1,65.20.233.82,IQ,Iraq,AS203214,Hulum Almustakbal Company for Communication Engineering and Services Ltd
+1,66.29.130.206,US,United States,AS22612,"Namecheap, Inc."
+1,66.29.134.41,US,United States,AS22612,"Namecheap, Inc."
+1,66.63.187.66,US,United States,AS36352,HostPapa
+1,66.96.239.187,ID,Indonesia,AS63859,PT. Eka Mas Republik
+1,66.132.159.117,US,United States,AS398324,"Censys, Inc."
+1,66.132.159.118,US,United States,AS398324,"Censys, Inc."
+1,68.69.186.182,PA,Panama,AS265867,Trans Ocean Network
+1,68.183.87.241,IN,India,AS14061,"DigitalOcean, LLC"
+1,68.183.88.186,IN,India,AS14061,"DigitalOcean, LLC"
+1,69.5.169.35,DE,Germany,AS25369,Hydra Communications Ltd
+1,69.5.169.46,DE,Germany,AS25369,Hydra Communications Ltd
+1,69.5.169.72,DE,Germany,AS25369,Hydra Communications Ltd
+1,69.5.169.100,DE,Germany,AS25369,Hydra Communications Ltd
+1,69.5.169.165,DE,Germany,AS25369,Hydra Communications Ltd
+1,69.124.10.62,US,United States,AS6128,Cablevision Systems Corp.
+1,70.66.80.116,CA,Canada,AS6327,Shaw Communications
+1,72.17.90.246,US,United States,AS33363,"Charter Communications, Inc"
+1,74.94.234.151,US,United States,AS7922,"Comcast Cable Communications, LLC"
+1,75.24.123.112,US,United States,AS7018,"AT&T Enterprises, LLC"
+1,76.132.238.43,US,United States,AS7922,"Comcast Cable Communications, LLC"
+1,77.53.111.65,SE,Sweden,AS29518,Bredband2 AB
+1,77.68.100.69,GB,United Kingdom,AS8560,IONOS SE
+1,77.82.90.210,RU,Russia,AS34974,Rostelecom
+1,77.83.240.46,US,United States,AS49870,Alsycon B.V.
+1,77.83.240.47,US,United States,AS49870,Alsycon B.V.
+1,77.90.185.14,DE,Germany,AS213388,Iic Rail Limited
+1,77.109.54.221,UA,Ukraine,AS42396,PJSC Telesystems of Ukraine
+1,77.139.82.133,IL,Israel,AS12849,Hot-Net internet services Ltd.
+1,78.42.241.233,DE,Germany,AS3209,Vodafone GmbH
+1,78.89.154.59,KW,Kuwait,AS29357,National Mobile Telecommunications Company K.s.c.p.
+1,78.153.140.19,GB,United Kingdom,AS202306,Hostglobal.plus Ltd
+1,78.157.215.218,GB,United Kingdom,AS42831,UK Dedicated Servers Limited
+1,78.186.133.164,TR,Türkiye,AS9121,Turk Telekom
+1,79.116.199.70,ES,Spain,AS57269,Digi Spain Telecom S.A
+1,79.116.216.228,ES,Spain,AS57269,Digi Spain Telecom S.A
+1,79.117.1.106,ES,Spain,AS57269,Digi Spain Telecom S.A
+1,79.117.123.72,ES,Spain,AS57269,Digi Spain Telecom S.A
+1,79.124.62.54,BG,Bulgaria,AS207812,Dm Auto Eood
+1,79.244.152.226,DE,Germany,AS3320,Deutsche Telekom AG
+1,79.252.118.108,DE,Germany,AS3320,Deutsche Telekom AG
+1,80.14.31.158,FR,France,AS3215,Orange
+1,80.94.92.94,RO,Romania,AS47890,Unmanaged Ltd
+1,80.94.92.97,RO,Romania,AS47890,Unmanaged Ltd
+1,80.94.92.103,RO,Romania,AS47890,Unmanaged Ltd
+1,80.94.95.15,RO,Romania,AS204428,SS-Net
+1,80.94.95.115,RO,Romania,AS204428,SS-Net
+1,80.94.95.116,RO,Romania,AS204428,SS-Net
+1,80.94.95.118,RO,Romania,AS204428,SS-Net
+1,80.158.53.170,DE,Germany,AS6878,T-Systems International GmbH
+1,80.190.80.141,GB,United Kingdom,AS51167,Contabo GmbH
+1,80.191.247.45,IR,Iran,AS58224,Iran Telecommunication Company PJS
+1,80.240.252.168,RU,Russia,AS35516,Rostelecom
+1,80.249.113.198,IR,Iran,AS211421,Asiatech Data Transmission company
+1,80.253.31.232,RU,Russia,AS39153,Joint-stock Company teleport Telecom
+1,81.17.25.50,CH,Switzerland,AS51852,Private Layer INC
+1,81.17.103.247,FR,France,AS51167,Contabo GmbH
+1,81.30.212.94,RU,Russia,AS24955,JSC Ufanet
+1,81.177.214.231,FI,Finland,AS215540,Global Connectivity Solutions Llp
+1,81.181.129.172,RO,Romania,AS39383,Annarsy SRL
+1,81.184.24.36,ES,Spain,AS6739,"Vodafone Ono, S.A."
+1,81.192.46.29,MA,Morocco,AS6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
+1,81.192.46.35,MA,Morocco,AS6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
+1,81.192.46.49,MA,Morocco,AS6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
+1,81.192.87.130,MA,Morocco,AS6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
+1,81.215.228.18,TR,Türkiye,AS9121,Turk Telekom
+1,81.234.146.158,SE,Sweden,AS3301,Telia Company AB
+1,82.115.21.66,DE,Germany,AS212552,BitCommand LLC
+1,82.115.211.175,DE,Germany,AS60345,icixs networks GmbH
+1,82.199.197.245,AM,Armenia,AS44395,Ucom CJSC
+1,82.200.218.83,KZ,Kazakhstan,AS9198,JSC Kazakhtelecom
+1,82.207.8.154,UA,Ukraine,AS6849,JSC Ukrtelecom
+1,82.207.8.242,UA,Ukraine,AS6849,JSC Ukrtelecom
+1,82.207.9.150,UA,Ukraine,AS6849,JSC Ukrtelecom
+1,83.83.5.203,NL,The Netherlands,AS33915,Vodafone Libertel B.V.
+1,83.97.24.41,BG,Bulgaria,AS8717,A1 Bulgaria EAD
+1,83.168.71.41,PL,Poland,AS35179,Korbank S. A.
+1,83.168.89.155,PL,Poland,AS35179,Korbank S. A.
+1,83.171.89.209,RU,Russia,AS12389,Rostelecom
+1,83.235.21.125,GR,Greece,AS6799,OTEnet S.A.
+1,83.239.84.130,RU,Russia,AS25490,Rostelecom
+1,84.200.24.201,DE,Germany,AS214036,"Ultahost, Inc."
+1,85.18.236.229,IT,Italy,AS12874,Fastweb
+1,85.29.203.126,EE,Estonia,AS3249,Telia Eesti AS
+1,85.121.148.31,MD,Moldova,AS48753,Ava Host Srl
+1,85.121.148.244,MD,Moldova,AS48753,Ava Host Srl
+1,85.133.199.248,IR,Iran,AS198584,PIO-Hosting GmbH
+1,85.133.206.110,IR,Iran,AS215496,DyarWeb Information Technology Ltd
+1,85.133.234.57,IR,Iran,AS219203,Coderway Limited
+1,85.133.234.171,IR,Iran,AS219203,Coderway Limited
+1,85.208.139.157,DE,Germany,AS215540,Global Connectivity Solutions Llp
+1,85.208.253.140,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,85.208.253.217,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,85.208.253.220,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,85.208.254.205,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,85.208.254.222,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,85.209.134.43,US,United States,AS41745,Ilia Baikov
+1,85.215.226.135,DE,Germany,AS8560,IONOS SE
+1,85.217.140.8,FR,France,AS209334,Modat B.V.
+1,85.217.140.12,FR,France,AS209334,Modat B.V.
+1,85.217.140.46,FR,France,AS209334,Modat B.V.
+1,85.239.149.179,DE,Germany,AS207043,Dedik Services Limited
+1,86.38.187.63,LT,Lithuania,AS25369,Hydra Communications Ltd
+1,86.41.230.237,IE,Ireland,AS5466,Eir Broadband
+1,86.54.25.130,LV,Latvia,AS210006,Shereverov Marat Ahmedovich
+1,86.97.49.5,AE,United Arab Emirates,AS5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc
+1,86.104.44.164,IR,Iran,AS25184,Afranet
+1,87.106.35.227,GB,United Kingdom,AS8560,IONOS SE
+1,87.107.144.108,IR,Iran,AS51026,Dade Pardazi Mobinhost Co LTD
+1,87.120.67.149,BG,Bulgaria,AS57634,SKAT POPOVO Ltd.
+1,87.120.191.13,BG,Bulgaria,AS44828,Neterra Ltd.
+1,87.121.84.29,BG,Bulgaria,AS197170,TechTies Inc.
+1,87.201.127.149,AE,United Arab Emirates,AS15802,Emirates Integrated Telecommunications Company PJSC
+1,87.221.138.122,ES,Spain,AS12479,Orange Espagne SA
+1,87.248.226.146,RU,Russia,AS35807,SkyNet Ltd.
+1,88.142.46.185,FR,France,AS15557,Societe Francaise Du Radiotelephone - SFR SA
+1,88.218.3.60,DK,Denmark,AS9009,M247 Europe SRL
+1,89.22.227.165,SE,Sweden,AS210644,Aeza Group LLC
+1,89.39.246.58,RO,Romania,AS205275,ROMARG SRL
+1,89.47.53.19,RO,Romania,AS205275,ROMARG SRL
+1,89.97.218.142,IT,Italy,AS12874,Fastweb
+1,89.101.36.159,IE,Ireland,AS6830,Liberty Global Europe Holding B.V.
+1,89.117.2.113,FR,France,AS142036,Hosteons Pte. Ltd.
+1,89.125.124.157,GB,United Kingdom,AS57043,Hostkey B.v.
+1,89.216.47.154,RS,Serbia,AS31042,Yettel d.o.o.
+1,89.221.222.84,CZ,Czechia,AS197019,"WEDOS Internet, a.s."
+1,89.251.25.194,SG,Singapore,AS219206,Brandon Maxwell Looi
+1,89.253.90.113,SE,Sweden,AS33885,Telenor Sverige AB
+1,90.154.46.138,RU,Russia,AS12389,Rostelecom
+1,90.224.35.77,SE,Sweden,AS3301,Telia Company AB
+1,90.254.236.232,GB,United Kingdom,AS5378,Vodafone Limited
+1,91.77.163.86,RU,Russia,AS8359,MTS PJSC
+1,91.92.199.36,BG,Bulgaria,AS34224,Neterra Ltd.
+1,91.99.15.14,DE,Germany,AS24940,Hetzner Online GmbH
+1,91.183.184.210,BE,Belgium,AS5432,Proximus NV
+1,91.196.152.6,FR,France,AS213412,ONYPHE SAS
+1,91.196.152.88,FR,France,AS213412,ONYPHE SAS
+1,91.205.128.170,RU,Russia,AS47895,LTD Erline
+1,91.205.219.185,UA,Ukraine,AS48004,PE Tsibrankov Konstantin Igorevich
+1,91.210.57.223,DK,Denmark,AS215052,Din Server Group ApS
+1,91.210.58.139,DK,Denmark,AS215052,Din Server Group ApS
+1,91.210.179.185,UA,Ukraine,AS208397,Infostroy LLC
+1,91.219.23.38,DE,Germany,AS215540,Global Connectivity Solutions Llp
+1,91.219.196.17,UA,Ukraine,AS51725,Private Enterprise Tron Vitaliy Vladimirovich
+1,91.231.89.20,FR,France,AS213412,ONYPHE SAS
+1,91.231.89.23,FR,France,AS213412,ONYPHE SAS
+1,91.231.89.97,FR,France,AS213412,ONYPHE SAS
+1,91.231.89.130,FR,France,AS213412,ONYPHE SAS
+1,91.235.137.122,NL,The Netherlands,AS51247,SkyCore Technologies L.L.C-FZ
+1,91.239.23.117,LV,Latvia,AS199152,Virtual Data Center Inc
+1,92.112.125.79,ID,Indonesia,AS214677,DELUXHOST
+1,92.118.39.62,US,United States,AS47890,Unmanaged Ltd
+1,92.118.39.71,US,United States,AS47890,Unmanaged Ltd
+1,92.118.39.92,US,United States,AS47890,Unmanaged Ltd
+1,92.118.39.95,US,United States,AS47890,Unmanaged Ltd
+1,92.119.74.201,ES,Spain,AS212918,Clicktel SL
+1,92.191.96.115,ES,Spain,AS12479,Orange Espagne SA
+1,92.191.96.171,ES,Spain,AS12479,Orange Espagne SA
+1,92.205.21.23,FR,France,AS21499,Host Europe GmbH
+1,92.207.4.157,GB,United Kingdom,AS31655,Gamma Telecom Holdings Ltd
+1,92.255.196.185,RU,Russia,AS41668,JSC ER-Telecom Holding
+1,93.70.188.42,IT,Italy,AS30722,Fastweb
+1,93.99.104.96,CZ,Czechia,AS16019,Vodafone Czech Republic a.s.
+1,93.113.63.124,TR,Türkiye,AS51559,Netinternet Bilisim Teknolojileri AS
+1,93.123.109.181,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,93.123.109.185,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,93.123.109.189,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,93.123.109.191,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,93.126.53.221,IR,Iran,AS44375,Asmanfaraz Sepahan Company (P.J.S)
+1,93.146.187.192,IT,Italy,AS30722,Fastweb
+1,93.157.248.178,RU,Russia,AS57128,JSC Ufanet
+1,93.176.2.87,MQ,Martinique,AS20776,Outremer Telecom SAS
+1,94.48.113.121,SA,Saudi Arabia,AS25019,Saudi Telecom Company JSC
+1,94.74.118.22,TH,Thailand,AS136907,HUAWEI CLOUDS
+1,94.102.4.12,TR,Türkiye,AS51559,Netinternet Bilisim Teknolojileri AS
+1,94.154.217.188,UA,Ukraine,AS48279,Delta-Net LLC
+1,94.159.98.43,RU,Russia,AS215102,Globaltech LLC
+1,94.181.95.125,RU,Russia,AS34590,JSC ER-Telecom Holding
+1,94.182.145.68,IR,Iran,AS213807,Fanavaran Mehr Vatan Tehran Server Group LLC
+1,94.182.152.17,IR,Iran,AS213807,Fanavaran Mehr Vatan Tehran Server Group LLC
+1,94.190.208.173,HK,Hong Kong,AS4760,HKT Limited
+1,94.205.82.150,AE,United Arab Emirates,AS15802,Emirates Integrated Telecommunications Company PJSC
+1,94.231.206.6,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.15,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.104,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.153,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.200,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.203,CN,China,AS213412,ONYPHE SAS
+1,94.254.0.234,SE,Sweden,AS8473,Bahnhof AB
+1,95.47.238.57,UZ,Uzbekistan,AS213029,Pro Data-tech Mchj
+1,95.58.255.251,KZ,Kazakhstan,AS9198,JSC Kazakhtelecom
+1,95.85.114.218,TM,Turkmenistan,AS20661,State Company of Electro Communications Turkmentelecom
+1,95.90.12.182,DE,Germany,AS3209,Vodafone GmbH
+1,95.90.13.70,DE,Germany,AS3209,Vodafone GmbH
+1,95.130.227.176,UZ,Uzbekistan,AS35682,Best Internet Solution Xk
+1,95.167.225.76,RU,Russia,AS12389,Rostelecom
+1,95.182.98.174,FR,France,AS56971,Cgi Global Limited
+1,95.223.129.254,DE,Germany,AS3209,Vodafone GmbH
+1,95.231.213.73,IT,Italy,AS3269,TIM
+1,95.235.57.188,IT,Italy,AS3269,TIM
+1,96.78.175.36,US,United States,AS7922,"Comcast Cable Communications, LLC"
+1,96.92.63.243,US,United States,AS7922,"Comcast Cable Communications, LLC"
+1,97.74.86.156,SG,Singapore,AS26496,"GoDaddy.com, LLC"
+1,98.70.229.148,IN,India,AS8075,Microsoft Corporation
+1,98.220.97.188,US,United States,AS7922,"Comcast Cable Communications, LLC"
+1,99.92.204.98,US,United States,AS7018,"AT&T Enterprises, LLC"
+1,101.32.141.36,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,101.36.108.134,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,101.36.113.80,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,101.36.119.98,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,101.36.120.76,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,101.36.121.88,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,101.36.122.23,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,101.36.122.139,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,101.36.124.127,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,101.36.126.138,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,101.44.186.66,MX,Mexico,AS136907,HUAWEI CLOUDS
+1,101.46.81.220,PH,Philippines,AS136907,HUAWEI CLOUDS
+1,101.47.5.97,SG,Singapore,AS150436,Byteplus Pte. Ltd.
+1,101.47.72.59,HK,Hong Kong,AS150436,Byteplus Pte. Ltd.
+1,101.89.113.198,CN,China,AS4811,China Telecom (Group)
+1,101.89.148.206,CN,China,AS4811,China Telecom (Group)
+1,101.126.4.215,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.4.240,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.6.19,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.17.20,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.22.251,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.26.93,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.31.21,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.66.228,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.128.106,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.130.175,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.135.80,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.143.235,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.126.158.159,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,101.200.132.92,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,102.23.122.235,ZM,Zambia,AS328646,INFRATEL CORPORATION LIMITED
+1,102.88.137.80,NG,Nigeria,AS29465,MTN NIGERIA Communication limited
+1,102.88.137.213,NG,Nigeria,AS29465,MTN NIGERIA Communication limited
+1,102.90.34.90,NG,Nigeria,AS29465,MTN NIGERIA Communication limited
+1,102.208.184.2,TZ,Tanzania,AS329450,Tanzania Commission for Science and Technology
+1,102.210.80.6,CI,Ivory Coast,AS29571,Orange Côte d'Ivoire
+1,102.210.148.92,ZA,South Africa,AS328847,THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY
+1,102.210.148.143,ZA,South Africa,AS328847,THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY
+1,102.210.148.153,ZA,South Africa,AS328847,THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY
+1,102.210.149.23,ZA,South Africa,AS328847,THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY
+1,102.210.149.250,ZA,South Africa,AS328847,THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY
+1,102.213.56.52,DZ,Algeria,AS33779,Wataniya Telecom Algerie
+1,103.4.145.50,BD,Bangladesh,AS9441,Next Online Limited.
+1,103.10.44.105,VN,Vietnam,AS131429,MOBIFONE Corporation
+1,103.10.45.57,VN,Vietnam,AS131429,MOBIFONE Corporation
+1,103.13.206.142,ID,Indonesia,AS138608,Cloud Host Pte Ltd
+1,103.14.33.76,SG,Singapore,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,103.17.141.76,VN,Vietnam,AS38253,Hanoi Telecom JSC
+1,103.23.199.49,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.23.199.119,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.26.136.4,BD,Bangladesh,AS58946,GRAMEEN COMMUNICATIONS
+1,103.26.136.52,BD,Bangladesh,AS58946,GRAMEEN COMMUNICATIONS
+1,103.26.136.54,BD,Bangladesh,AS58946,GRAMEEN COMMUNICATIONS
+1,103.27.36.4,ID,Indonesia,AS132670,PT Aseli Dagadu Djokdja
+1,103.27.76.244,HK,Hong Kong,AS402279,Geoscry Network LLC
+1,103.28.53.34,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.30.40.136,HK,Hong Kong,AS24544,Law's Cloud Infrastructure Limited
+1,103.30.194.191,ID,Indonesia,AS138608,Cloud Host Pte Ltd
+1,103.31.39.66,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.31.39.72,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.31.39.143,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.31.39.240,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.38.182.49,IN,India,AS140171,Reis Network Solutions
+1,103.41.98.68,IN,India,AS150008,Pioneer Elabs Ltd.
+1,103.48.84.147,VN,Vietnam,AS131423,Branch of Long Van System Solution JSC - Hanoi
+1,103.48.192.48,VN,Vietnam,AS131423,Branch of Long Van System Solution JSC - Hanoi
+1,103.49.238.104,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.49.238.250,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.49.238.251,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.52.114.200,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.53.78.163,ID,Indonesia,AS133817,PT Inti Data Telematika
+1,103.56.113.214,HK,Hong Kong,AS24544,Law's Cloud Infrastructure Limited
+1,103.57.64.6,IN,India,AS134286,Net for Choice
+1,103.59.94.4,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.59.94.62,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.59.94.118,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.59.95.12,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.59.95.142,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.59.95.187,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.59.200.5,IN,India,AS134014,NET 4 U SERVICES PVT LTD
+1,103.61.75.236,IN,India,AS24186,RailTel Corporation of India Ltd
+1,103.61.123.132,VN,Vietnam,AS135905,VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+1,103.63.25.13,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.63.25.171,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.63.25.246,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.65.227.12,BD,Bangladesh,AS150708,Master IT
+1,103.67.78.32,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.67.78.49,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.67.78.132,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.68.85.52,VN,Vietnam,AS135918,VIET DIGITAL TECHNOLOGY LIABILITY COMPANY
+1,103.72.147.99,SG,Singapore,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,103.76.120.69,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.77.215.153,VN,Vietnam,AS140810,Megacore Technology Company Limited
+1,103.81.85.15,VN,Vietnam,AS140825,Thien Quang Digital technology joint stock company
+1,103.81.85.25,VN,Vietnam,AS140825,Thien Quang Digital technology joint stock company
+1,103.81.85.33,VN,Vietnam,AS140825,Thien Quang Digital technology joint stock company
+1,103.81.85.49,VN,Vietnam,AS140825,Thien Quang Digital technology joint stock company
+1,103.81.85.227,VN,Vietnam,AS140825,Thien Quang Digital technology joint stock company
+1,103.81.86.208,VN,Vietnam,AS140825,Thien Quang Digital technology joint stock company
+1,103.82.21.8,VN,Vietnam,AS135905,VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+1,103.82.25.74,VN,Vietnam,AS135905,VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+1,103.82.93.28,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.84.236.242,IN,India,AS134945,Blue Sky Broadband Pvt. Ltd.
+1,103.89.240.185,BD,Bangladesh,AS147314,IP Communications Limited
+1,103.89.240.186,BD,Bangladesh,AS147314,IP Communications Limited
+1,103.89.240.187,BD,Bangladesh,AS147314,IP Communications Limited
+1,103.90.226.175,VN,Vietnam,AS135905,VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
+1,103.91.144.154,US,United States,AS199959,Gwy It Pty Ltd
+1,103.97.132.8,VN,Vietnam,AS131414,Long Van Soft Solution JSC
+1,103.98.237.82,MY,Malaysia,AS132111,Bigband Sdn Bhd
+1,103.100.208.68,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,103.100.208.88,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,103.100.209.130,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,103.100.209.195,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,103.100.211.182,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,103.101.206.98,HK,Hong Kong,AS132139,VECLOUD LIMITED
+1,103.109.177.221,IN,India,AS137135,Pc Care Airway Infratel Private Limited
+1,103.116.8.168,VN,Vietnam,AS150828,VMON CLOUD COMPANY LIMITED
+1,103.117.56.152,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.117.141.133,MY,Malaysia,AS55720,Gigabit Hosting Sdn Bhd
+1,103.119.92.117,MN,Mongolia,AS137982,BOW LLC
+1,103.124.94.57,VN,Vietnam,AS131353,NhanHoa Software company
+1,103.124.100.181,KR,South Korea,AS9318,SK Broadband Co Ltd
+1,103.127.188.13,IN,India,AS138279,Onepipe Telecom Pvt Ltd
+1,103.129.221.147,ID,Indonesia,AS138062,PT. Awan Kilat Semesta
+1,103.138.75.80,HK,Hong Kong,AS138997,Eons Data Communications Limited
+1,103.139.59.243,IN,India,AS134286,Net for Choice
+1,103.139.192.17,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.139.192.90,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.139.192.170,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.139.192.221,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.139.193.37,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.139.193.223,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.141.208.61,BD,Bangladesh,AS139473,Shebatel Network Ltd
+1,103.142.69.89,BD,Bangladesh,AS138004,MIR INFO SYSTEMS LTD.
+1,103.144.244.246,HK,Hong Kong,AS138152,YISU CLOUD LTD
+1,103.145.145.74,HK,Hong Kong,AS139811,"ANLIAN NETWORK TECHNOLOGY CO., LIMITED"
+1,103.146.53.93,HK,Hong Kong,AS138152,YISU CLOUD LTD
+1,103.146.159.106,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,103.148.100.146,ID,Indonesia,AS139988,PT. GARUDA PRIMA INTERNETINDO
+1,103.149.27.228,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,103.151.239.180,VN,Vietnam,AS135918,VIET DIGITAL TECHNOLOGY LIABILITY COMPANY
+1,103.153.93.236,IN,India,AS138754,Kerala Vision Broad Band Private Limited
+1,103.153.110.189,BD,Bangladesh,AS140917,ERA TRADERS
+1,103.153.190.121,ID,Indonesia,AS140469,PT Wahyu Adidaya Network
+1,103.153.191.173,ID,Indonesia,AS140469,PT Wahyu Adidaya Network
+1,103.154.87.242,ID,Indonesia,AS131111,PT Mora Telematika Indonesia
+1,103.154.216.188,ID,Indonesia,AS131111,PT Mora Telematika Indonesia
+1,103.155.210.51,IN,India,AS133007,UCN CABLE NETWORK PVT. LTD
+1,103.159.133.12,MY,Malaysia,AS55720,Gigabit Hosting Sdn Bhd
+1,103.163.214.82,VN,Vietnam,AS131366,Lanit Technology and Communication Joint Stock Company
+1,103.163.215.10,VN,Vietnam,AS131366,Lanit Technology and Communication Joint Stock Company
+1,103.164.9.117,PK,Pakistan,AS141990,KHAZANA ENTERPRISE (PRIVATE) LIMITED
+1,103.164.63.144,HK,Hong Kong,AS401696,cognetcloud INC
+1,103.165.156.230,ID,Indonesia,AS136873,MEGADATA-ISP
+1,103.165.236.26,ID,Indonesia,AS17995,PT iForte Global Internet
+1,103.165.236.27,ID,Indonesia,AS17995,PT iForte Global Internet
+1,103.167.89.107,VN,Vietnam,AS151858,INTERDIGI JOINT STOCK COMPANY
+1,103.168.178.171,US,United States,AS142539,Shunkhlai Group
+1,103.171.84.20,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.171.84.217,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.171.85.117,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.171.85.186,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.172.20.218,ID,Indonesia,AS142383,PT Vaiotech Lintas Nusantara
+1,103.172.204.4,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.172.204.43,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.172.204.83,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.172.204.219,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.172.205.6,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.172.205.139,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.172.205.208,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.172.236.15,VN,Vietnam,AS38253,Hanoi Telecom JSC
+1,103.172.236.241,VN,Vietnam,AS38253,Hanoi Telecom JSC
+1,103.174.114.50,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.174.114.229,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.174.115.91,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.174.115.238,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.174.130.65,IN,India,AS147287,DATAPARADISE
+1,103.175.16.93,MY,Malaysia,AS55720,Gigabit Hosting Sdn Bhd
+1,103.176.78.28,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.176.78.193,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.176.78.213,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.176.79.115,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.176.79.117,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.176.79.137,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.179.57.27,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.181.143.10,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.181.143.99,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.181.143.204,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.181.143.216,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.181.143.232,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.183.62.66,BD,Bangladesh,AS149636,Hasan Broadband Net
+1,103.183.74.85,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.183.74.187,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.183.74.198,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.183.74.214,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.183.75.90,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.183.75.228,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.183.75.239,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.186.1.59,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.186.1.120,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.186.1.194,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.186.1.197,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.186.49.200,IN,India,AS138718,Ekowebtech It Services Pvt Ltd
+1,103.187.146.72,ID,Indonesia,AS138608,Cloud Host Pte Ltd
+1,103.187.146.152,ID,Indonesia,AS138608,Cloud Host Pte Ltd
+1,103.187.147.35,ID,Indonesia,AS138608,Cloud Host Pte Ltd
+1,103.187.147.61,ID,Indonesia,AS138608,Cloud Host Pte Ltd
+1,103.189.89.38,SG,Singapore,AS134926,Micro Hosting Private Limited
+1,103.189.208.13,VN,Vietnam,AS149111,TEDEV TECHNOLOGICAL DEVELOPMENT COMPANY LIMITED
+1,103.189.235.65,ID,Indonesia,AS138608,Cloud Host Pte Ltd
+1,103.191.92.118,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.191.178.123,BD,Bangladesh,AS150132,REDDOT DIGITAL LIMITED
+1,103.193.179.52,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.200.25.155,VN,Vietnam,AS131386,Long Van System Solution JSC
+1,103.200.25.196,VN,Vietnam,AS131386,Long Van System Solution JSC
+1,103.200.25.215,VN,Vietnam,AS131386,Long Van System Solution JSC
+1,103.203.224.181,IN,India,AS134337,R2 Net Solutions Pvt Ltd
+1,103.209.43.89,BD,Bangladesh,AS58923,InterCloud ltd
+1,103.211.17.123,IN,India,AS133982,Excitel Broadband Private Limited
+1,103.217.144.7,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.217.145.104,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.217.145.144,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,103.218.240.181,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,103.230.120.238,TH,Thailand,AS58955,"Bangmod Enterprise Co., Ltd."
+1,103.241.171.142,IN,India,AS132925,Ideastack Solutions Private Limited
+1,103.246.42.72,IN,India,AS24186,RailTel Corporation of India Ltd
+1,103.246.240.30,IN,India,AS132137,Shree Omkar Infocom Pvt Ltd
+1,104.28.196.80,US,United States,AS13335,"Cloudflare, Inc."
+1,104.168.4.144,US,United States,AS36352,HostPapa
+1,104.168.4.151,US,United States,AS36352,HostPapa
+1,104.168.35.231,US,United States,AS36352,HostPapa
+1,104.168.58.11,US,United States,AS36352,HostPapa
+1,104.199.151.189,TW,Taiwan,AS396982,Google LLC
+1,104.208.108.166,HK,Hong Kong,AS8075,Microsoft Corporation
+1,104.214.117.63,US,United States,AS8075,Microsoft Corporation
+1,104.215.255.145,SG,Singapore,AS8075,Microsoft Corporation
+1,104.244.74.84,CH,Switzerland,AS53667,FranTech Solutions
+1,104.244.77.50,CH,Switzerland,AS53667,FranTech Solutions
+1,104.244.79.73,CH,Switzerland,AS53667,FranTech Solutions
+1,104.248.81.123,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,104.248.85.170,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,104.248.198.238,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,106.12.32.205,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,106.12.151.247,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,106.12.161.149,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,106.13.139.165,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,106.75.10.32,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,106.75.68.22,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,106.75.222.160,CN,China,AS17621,China Unicom Shanghai network
+1,106.241.54.211,KR,South Korea,AS3786,LG DACOM Corporation
+1,107.150.110.167,US,United States,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,107.150.112.242,SG,Singapore,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,107.170.228.16,US,United States,AS14061,"DigitalOcean, LLC"
+1,107.172.16.161,US,United States,AS36352,HostPapa
+1,107.172.108.241,US,United States,AS36352,HostPapa
+1,107.172.146.104,US,United States,AS36352,HostPapa
+1,107.172.155.3,US,United States,AS36352,HostPapa
+1,107.172.252.231,US,United States,AS36352,HostPapa
+1,107.173.85.161,US,United States,AS36352,HostPapa
+1,107.174.2.136,US,United States,AS36352,HostPapa
+1,107.174.67.215,US,United States,AS36352,HostPapa
+1,107.174.82.39,US,United States,AS36352,HostPapa
+1,107.174.198.250,US,United States,AS36352,HostPapa
+1,107.175.32.2,US,United States,AS36352,HostPapa
+1,107.175.33.240,US,United States,AS36352,HostPapa
+1,107.175.70.59,US,United States,AS36352,HostPapa
+1,107.175.70.80,US,United States,AS36352,HostPapa
+1,107.175.209.254,US,United States,AS36352,HostPapa
+1,107.189.11.181,LU,Luxembourg,AS53667,FranTech Solutions
+1,108.85.73.157,US,United States,AS7018,"AT&T Enterprises, LLC"
+1,108.165.164.44,US,United States,AS210457,Kyonix Networks Limited
+1,108.167.174.138,US,United States,AS31898,Oracle Corporation
+1,108.172.252.94,CA,Canada,AS852,TELUS Communications Inc.
+1,108.211.136.147,US,United States,AS7018,"AT&T Enterprises, LLC"
+1,109.91.230.1,DE,Germany,AS3209,Vodafone GmbH
+1,109.122.241.120,IR,Iran,AS203900,Fara Ertebat Mabna PJS
+1,109.167.197.20,RU,Russia,AS41733,JSC ER-Telecom Holding
+1,109.199.118.26,FR,France,AS51167,Contabo GmbH
+1,109.206.241.199,EE,Estonia,AS41745,Ilia Baikov
+1,110.18.195.18,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,110.39.166.75,PK,Pakistan,AS38264,National WiMAX/IMS environment
+1,110.185.169.158,CN,China,AS4134,Chinanet
+1,110.226.17.163,IN,India,AS24560,"Bharti Airtel Ltd., Telemedia Services"
+1,111.26.6.111,CN,China,AS134810,China Mobile Group JiLin communications corporation
+1,111.26.63.85,CN,China,AS134810,China Mobile Group JiLin communications corporation
+1,111.31.14.77,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,111.32.36.226,CN,China,AS38019,tianjin Mobile Communication Company Limited
+1,111.33.45.35,CN,China,AS38019,tianjin Mobile Communication Company Limited
+1,111.67.194.109,CN,China,,
+1,111.68.8.202,HK,Hong Kong,AS45753,Netsec Limited
+1,111.68.107.91,PK,Pakistan,AS45773,"PERN AS Content Servie Provider, Islamabad, Pakistan"
+1,111.119.233.20,SG,Singapore,AS136907,HUAWEI CLOUDS
+1,111.180.192.215,CN,China,AS148981,China Telecom
+1,111.238.174.6,JP,Japan,AS2516,KDDI CORPORATION
+1,112.6.27.217,CN,China,AS24444,Shandong Mobile Communication Company Limited
+1,112.17.112.64,CN,China,AS56041,China Mobile communications corporation
+1,112.51.250.138,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,112.103.253.145,CN,China,AS137691,"Heilongjiang Province, P.R.China."
+1,112.135.191.72,LK,Sri Lanka,AS9329,Sri Lanka Telecom Internet
+1,112.185.143.63,KR,South Korea,AS4766,Korea Telecom
+1,112.196.28.139,IN,India,AS17917,Quadrant Televentures Limited
+1,113.11.231.140,IN,India,AS45487,Krishna Raghava Online Pvt Ltd
+1,113.11.231.194,IN,India,AS45487,Krishna Raghava Online Pvt Ltd
+1,113.44.147.24,CN,China,AS55990,Huawei Cloud Service data center
+1,113.44.193.5,CN,China,AS55990,Huawei Cloud Service data center
+1,113.45.66.135,CN,China,AS55990,Huawei Cloud Service data center
+1,113.45.140.184,CN,China,AS55990,Huawei Cloud Service data center
+1,113.45.159.142,CN,China,AS55990,Huawei Cloud Service data center
+1,113.45.237.132,CN,China,AS55990,Huawei Cloud Service data center
+1,113.46.190.18,CN,China,AS55990,Huawei Cloud Service data center
+1,113.89.55.119,CN,China,AS4134,Chinanet
+1,113.111.115.29,CN,China,AS4134,Chinanet
+1,113.196.185.120,TW,Taiwan,AS9919,"New Century InfoComm Tech Co., Ltd."
+1,114.10.47.165,ID,Indonesia,AS4761,INDOSAT Internet Network Provider
+1,114.34.106.146,TW,Taiwan,AS3462,Data Communication Business Group
+1,114.96.104.77,CN,China,AS140527,China Telecom
+1,115.21.183.150,KR,South Korea,AS4766,Korea Telecom
+1,115.68.194.222,KR,South Korea,AS38700,SMILESERV
+1,115.68.219.4,KR,South Korea,AS38700,SMILESERV
+1,115.78.226.174,VN,Vietnam,AS7552,Viettel Group
+1,115.91.91.182,KR,South Korea,AS3786,LG DACOM Corporation
+1,115.120.238.156,CN,China,AS55990,Huawei Cloud Service data center
+1,115.133.49.191,MY,Malaysia,AS4788,TM TECHNOLOGY SERVICES SDN. BHD.
+1,115.134.221.41,MY,Malaysia,AS4788,TM TECHNOLOGY SERVICES SDN. BHD.
+1,115.134.221.44,MY,Malaysia,AS4788,TM TECHNOLOGY SERVICES SDN. BHD.
+1,115.175.39.35,CN,China,AS55990,Huawei Cloud Service data center
+1,115.187.44.239,IN,India,AS23860,Alliance Broadband Services Pvt. Ltd.
+1,115.190.11.194,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.13.99,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.21.38,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.29.172,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.58.189,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.75.127,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.81.168,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.91.194,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.100.46,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.101.224,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.110.210,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.128.20,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.147.205,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.190.156.246,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,115.241.83.2,IN,India,AS55836,Reliance Jio Infocomm Limited
+1,116.8.109.79,CN,China,AS137693,"CHINATELECOM Guangxi Nanning IDC networkdescr: Nanning , Guangxi Province, P.R.China."
+1,116.48.143.166,HK,Hong Kong,AS4760,HKT Limited
+1,116.55.245.26,CN,China,AS134765,CHINANET Yunnan province IDC1 network
+1,116.73.240.74,IN,India,AS17488,Hathway IP Over Cable Internet
+1,116.98.166.35,VN,Vietnam,AS24086,Viettel Corporation
+1,116.98.170.176,VN,Vietnam,AS24086,Viettel Corporation
+1,116.98.171.88,VN,Vietnam,AS24086,Viettel Corporation
+1,116.98.173.220,VN,Vietnam,AS24086,Viettel Corporation
+1,116.105.218.70,VN,Vietnam,AS24086,Viettel Corporation
+1,116.105.218.80,VN,Vietnam,AS24086,Viettel Corporation
+1,116.105.219.110,VN,Vietnam,AS24086,Viettel Corporation
+1,116.105.222.114,VN,Vietnam,AS24086,Viettel Corporation
+1,116.110.17.114,VN,Vietnam,AS24086,Viettel Corporation
+1,116.110.28.46,VN,Vietnam,AS24086,Viettel Corporation
+1,116.110.79.137,VN,Vietnam,AS24086,Viettel Corporation
+1,116.110.86.21,VN,Vietnam,AS24086,Viettel Corporation
+1,116.110.117.248,VN,Vietnam,AS24086,Viettel Corporation
+1,116.110.125.14,VN,Vietnam,AS24086,Viettel Corporation
+1,116.110.127.77,VN,Vietnam,AS24086,Viettel Corporation
+1,116.110.210.121,VN,Vietnam,AS24086,Viettel Corporation
+1,116.110.218.199,VN,Vietnam,AS24086,Viettel Corporation
+1,116.114.97.10,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,116.131.166.26,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,116.172.166.107,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,116.193.190.119,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,116.193.190.177,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,116.193.191.46,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,116.255.226.211,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,117.6.44.221,VN,Vietnam,AS7552,Viettel Group
+1,117.32.97.246,CN,China,AS4134,Chinanet
+1,117.72.40.243,CN,China,AS141679,China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch
+1,117.139.200.157,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,117.172.136.223,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,117.176.204.214,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,117.205.211.157,IN,India,AS9829,National Internet Backbone
+1,117.216.143.31,IN,India,AS9829,National Internet Backbone
+1,117.216.211.19,IN,India,AS9829,National Internet Backbone
+1,117.247.111.70,IN,India,AS9829,National Internet Backbone
+1,117.247.178.81,IN,India,AS9829,National Internet Backbone
+1,118.26.36.241,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.70.9.9,VN,Vietnam,AS18403,FPT Telecom Company
+1,118.99.80.18,ID,Indonesia,AS17451,BIZNET NETWORKS
+1,118.107.44.111,SG,Singapore,AS152194,CTG Server Limited
+1,118.145.177.248,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,118.178.240.160,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,118.183.180.108,CN,China,AS4134,Chinanet
+1,118.186.208.20,CN,China,AS45058,"Golden-Bridge Netcom communication Co.,LTD."
+1,118.191.0.204,CN,China,AS138950,Jiangsu Wuxi International IDC network
+1,118.193.38.97,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.193.38.207,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.193.38.232,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.193.39.127,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.193.46.102,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.193.47.222,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.193.61.63,JP,Japan,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.194.230.231,JP,Japan,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.194.230.250,JP,Japan,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,118.194.235.201,SG,Singapore,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,119.28.86.241,HK,Hong Kong,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,119.60.2.236,CN,China,AS4134,Chinanet
+1,119.84.148.253,CN,China,AS134420,Chongqing Telecom
+1,119.96.114.5,CN,China,AS58563,CHINANET Hubei province network
+1,119.96.155.218,CN,China,AS58563,CHINANET Hubei province network
+1,119.96.158.238,CN,China,AS58563,CHINANET Hubei province network
+1,119.96.174.82,CN,China,AS58563,CHINANET Hubei province network
+1,119.123.179.199,CN,China,AS4134,Chinanet
+1,119.209.12.20,KR,South Korea,AS4766,Korea Telecom
+1,120.26.12.55,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.56.30,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.56.106,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.58.97,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.104.149,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.108.225,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.117.219,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.118.168,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.135.181,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.139.111,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.229.167,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.26.241.107,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.27.9.28,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.27.30.185,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.27.115.22,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.27.121.219,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.27.162.102,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.27.224.242,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.27.248.179,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,120.28.109.188,PH,Philippines,AS132199,Globe Telecom Inc.
+1,120.48.45.123,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,120.48.97.8,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,120.48.133.231,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,120.48.164.193,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,120.50.8.59,BD,Bangladesh,AS38712,Telnet Communication Limited Network and Transit Service Provider. Having Nationwide MPLS Ne
+1,120.71.158.155,CN,China,AS137695,CHINATELECOM Xinjiang Wulumuqi MAN network
+1,120.202.149.185,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,120.226.63.146,CN,China,AS56047,China Mobile communications corporation
+1,121.5.13.109,CN,China,AS45090,Shenzhen Tencent Computer Systems Company Limited
+1,121.8.208.82,CN,China,AS4134,Chinanet
+1,121.52.147.5,PK,Pakistan,AS45773,"PERN AS Content Servie Provider, Islamabad, Pakistan"
+1,121.90.186.120,NZ,New Zealand,AS9500,One New Zealand Group Limited
+1,121.141.64.224,KR,South Korea,AS4766,Korea Telecom
+1,121.142.87.218,KR,South Korea,AS4766,Korea Telecom
+1,121.179.94.187,KR,South Korea,AS4766,Korea Telecom
+1,121.180.203.98,KR,South Korea,AS4766,Korea Telecom
+1,121.204.180.109,CN,China,AS133774,Fuzhou
+1,121.227.153.123,CN,China,AS4134,Chinanet
+1,121.229.58.86,CN,China,AS4134,Chinanet
+1,121.237.180.222,CN,China,AS146966,China Telecom
+1,122.35.192.61,KR,South Korea,AS17858,LG POWERCOMM
+1,122.54.18.220,PH,Philippines,AS9299,Philippine Long Distance Telephone Company
+1,122.114.252.143,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,122.155.0.205,TH,Thailand,AS9335,National Telecom Public Company Limited
+1,122.155.196.140,TH,Thailand,AS9335,National Telecom Public Company Limited
+1,122.155.223.2,TH,Thailand,AS9335,National Telecom Public Company Limited
+1,122.155.223.9,TH,Thailand,AS9335,National Telecom Public Company Limited
+1,122.160.221.59,IN,India,AS24560,"Bharti Airtel Ltd., Telemedia Services"
+1,122.165.244.225,IN,India,AS24560,"Bharti Airtel Ltd., Telemedia Services"
+1,122.166.49.42,IN,India,AS24560,"Bharti Airtel Ltd., Telemedia Services"
+1,122.175.46.83,IN,India,AS24560,"Bharti Airtel Ltd., Telemedia Services"
+1,122.176.122.24,IN,India,AS24560,"Bharti Airtel Ltd., Telemedia Services"
+1,122.176.134.211,IN,India,AS24560,"Bharti Airtel Ltd., Telemedia Services"
+1,123.24.206.100,VN,Vietnam,AS45899,VNPT Corp
+1,123.30.140.225,VN,Vietnam,AS7643,Vietnam Posts and Telecommunications (VNPT)
+1,123.58.209.224,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,123.58.212.64,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,123.58.212.133,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,123.58.214.178,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,123.118.103.148,CN,China,AS4808,China Unicom Beijing Province Network
+1,123.131.17.131,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,123.139.117.155,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,123.187.246.248,CN,China,AS4134,Chinanet
+1,123.253.162.254,IN,India,AS45117,Ishan's Network
+1,124.7.227.98,IN,India,AS9583,Sify Limited
+1,124.18.243.125,JP,Japan,AS18126,"Chubu Telecommunications Company, Inc."
+1,124.43.66.210,LK,Sri Lanka,AS9329,Sri Lanka Telecom Internet
+1,124.81.185.31,TH,Thailand,AS136907,HUAWEI CLOUDS
+1,124.164.8.14,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,124.207.165.138,CN,China,AS4808,China Unicom Beijing Province Network
+1,124.225.155.17,CN,China,AS4134,Chinanet
+1,124.243.139.181,SG,Singapore,AS136907,HUAWEI CLOUDS
+1,124.243.184.146,SG,Singapore,AS136907,HUAWEI CLOUDS
+1,125.46.14.50,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,125.72.54.155,CN,China,AS140061,Qinghai Telecom
+1,125.88.174.212,CN,China,AS4134,Chinanet
+1,125.91.33.72,CN,China,AS4134,Chinanet
+1,125.142.37.91,KR,South Korea,AS4766,Korea Telecom
+1,125.163.150.176,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,125.228.185.131,TW,Taiwan,AS3462,Data Communication Business Group
+1,128.1.132.137,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,128.24.58.186,US,United States,AS8075,Microsoft Corporation
+1,128.185.12.179,IN,India,AS9498,BHARTI Airtel Ltd.
+1,128.199.33.46,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,128.199.58.68,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,128.199.95.60,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.97.251,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.100.107,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.148.185,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.157.145,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.183.138,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.183.223,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.214.193,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.225.7,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.250.152,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,128.199.251.125,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,129.153.121.217,US,United States,AS31898,Oracle Corporation
+1,129.213.226.156,US,United States,AS46558,Oracle Corporation
+1,129.226.147.188,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue"
+1,133.223.70.55,JP,Japan,AS151386,NHN Cloud Japan Corporation
+1,134.122.8.241,US,United States,AS14061,"DigitalOcean, LLC"
+1,134.122.191.244,SG,Singapore,AS152194,CTG Server Limited
+1,134.138.54.49,US,United States,AS8075,Microsoft Corporation
+1,134.199.145.110,AU,Australia,AS14061,"DigitalOcean, LLC"
+1,134.199.201.170,US,United States,AS14061,"DigitalOcean, LLC"
+1,134.199.203.117,US,United States,AS14061,"DigitalOcean, LLC"
+1,134.209.79.213,US,United States,AS14061,"DigitalOcean, LLC"
+1,134.209.160.194,US,United States,AS14061,"DigitalOcean, LLC"
+1,134.209.162.179,US,United States,AS14061,"DigitalOcean, LLC"
+1,136.232.98.230,IN,India,AS55836,Reliance Jio Infocomm Limited
+1,137.116.238.160,IE,Ireland,AS8075,Microsoft Corporation
+1,137.184.3.176,US,United States,AS14061,"DigitalOcean, LLC"
+1,137.184.30.179,US,United States,AS14061,"DigitalOcean, LLC"
+1,137.184.91.50,US,United States,AS14061,"DigitalOcean, LLC"
+1,137.184.97.100,US,United States,AS14061,"DigitalOcean, LLC"
+1,137.184.202.107,US,United States,AS14061,"DigitalOcean, LLC"
+1,137.184.217.71,US,United States,AS14061,"DigitalOcean, LLC"
+1,138.68.6.115,US,United States,AS14061,"DigitalOcean, LLC"
+1,138.68.53.179,US,United States,AS14061,"DigitalOcean, LLC"
+1,138.68.145.36,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,138.124.158.150,IQ,Iraq,AS203217,Horizon Scope Mobile Telecom WLL
+1,138.197.32.154,US,United States,AS14061,"DigitalOcean, LLC"
+1,138.197.142.24,CA,Canada,AS14061,"DigitalOcean, LLC"
+1,138.199.174.252,DE,Germany,AS24940,Hetzner Online GmbH
+1,138.204.127.54,BR,Brazil,AS264411,Costa Do Sol TV a cabo
+1,139.9.64.14,CN,China,AS55990,Huawei Cloud Service data center
+1,139.59.3.104,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.14.27,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.21.115,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.24.220,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.30.109,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.34.255,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.58.127,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.60.82,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.64.179,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.66.39,IN,India,AS14061,"DigitalOcean, LLC"
+1,139.59.101.18,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,139.59.119.25,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,139.59.188.13,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,139.59.226.77,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,139.150.69.56,KR,South Korea,AS3786,LG DACOM Corporation
+1,139.214.222.149,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,140.246.96.224,CN,China,AS58519,Cloud Computing Corporation
+1,140.246.117.73,CN,China,AS58519,Cloud Computing Corporation
+1,140.246.127.23,CN,China,AS58519,Cloud Computing Corporation
+1,140.246.137.102,CN,China,AS58519,Cloud Computing Corporation
+1,140.246.147.250,CN,China,AS58519,Cloud Computing Corporation
+1,141.11.159.119,FR,France,AS6206,Netrouting B.V.
+1,141.95.162.162,FR,France,AS16276,OVH SAS
+1,142.93.81.229,US,United States,AS14061,"DigitalOcean, LLC"
+1,142.93.167.198,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,142.171.82.72,US,United States,AS6079,RCN
+1,142.171.151.97,US,United States,AS6079,RCN
+1,143.110.240.131,IN,India,AS14061,"DigitalOcean, LLC"
+1,143.198.36.109,CA,Canada,AS14061,"DigitalOcean, LLC"
+1,143.198.80.209,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,143.198.100.83,US,United States,AS14061,"DigitalOcean, LLC"
+1,143.198.195.7,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,143.202.210.210,PY,Paraguay,AS264631,RED PARAGUAYA DE TELECOMUNICACIONES SA
+1,143.244.134.97,IN,India,AS14061,"DigitalOcean, LLC"
+1,143.244.176.140,US,United States,AS14061,"DigitalOcean, LLC"
+1,144.48.8.10,JP,Japan,AS24544,Law's Cloud Infrastructure Limited
+1,144.91.126.181,FR,France,AS51167,Contabo GmbH
+1,144.126.207.244,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,144.126.213.98,US,United States,AS14061,"DigitalOcean, LLC"
+1,145.223.68.242,FR,France,AS215311,Regxa Company for Information Technology Ltd
+1,145.239.85.111,PL,Poland,AS16276,OVH SAS
+1,146.59.236.77,FR,France,AS16276,OVH SAS
+1,146.190.27.32,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,146.190.39.68,US,United States,AS14061,"DigitalOcean, LLC"
+1,146.190.139.244,US,United States,AS14061,"DigitalOcean, LLC"
+1,146.190.154.85,US,United States,AS14061,"DigitalOcean, LLC"
+1,146.190.157.165,US,United States,AS14061,"DigitalOcean, LLC"
+1,146.196.64.67,VN,Vietnam,AS45899,VNPT Corp
+1,146.196.65.44,VN,Vietnam,AS45899,VNPT Corp
+1,147.0.206.46,US,United States,AS10796,Charter Communications Inc
+1,147.45.65.230,DE,Germany,AS215590,DpkgSoft International Limited
+1,147.45.193.235,DE,Germany,AS215590,DpkgSoft International Limited
+1,147.50.103.212,TH,Thailand,AS45458,SBN-ISP/AWN-ISP and SBN-NIX/AWN-NIX
+1,147.182.194.88,US,United States,AS14061,"DigitalOcean, LLC"
+1,147.182.202.118,US,United States,AS14061,"DigitalOcean, LLC"
+1,147.185.132.147,US,United States,AS396982,Google LLC
+1,148.66.155.22,SG,Singapore,AS26496,"GoDaddy.com, LLC"
+1,148.72.158.192,US,United States,AS30083,velia.net
+1,148.72.244.39,SG,Singapore,AS26496,"GoDaddy.com, LLC"
+1,148.135.32.120,US,United States,AS35916,MULTACOM CORPORATION
+1,148.222.199.20,CO,Colombia,AS14593,Space Exploration Technologies Corporation
+1,149.56.109.3,CA,Canada,AS16276,OVH SAS
+1,150.5.129.10,HK,Hong Kong,AS150436,Byteplus Pte. Ltd.
+1,150.5.134.242,HK,Hong Kong,AS150436,Byteplus Pte. Ltd.
+1,150.40.176.166,HK,Hong Kong,AS136907,HUAWEI CLOUDS
+1,150.129.63.14,IN,India,AS131210,2713/4 lakshmi building adipampa road v.v.mohalla
+1,150.136.129.10,US,United States,AS31898,Oracle Corporation
+1,150.139.201.247,CN,China,AS58541,"Qingdao,266000"
+1,150.241.245.17,US,United States,AS134926,Micro Hosting Private Limited
+1,151.22.211.201,IT,Italy,AS1267,Wind Tre S.p.A.
+1,151.35.103.199,IT,Italy,AS1267,Wind Tre S.p.A.
+1,151.38.13.159,IT,Italy,AS1267,Wind Tre S.p.A.
+1,151.44.159.67,IT,Italy,AS1267,Wind Tre S.p.A.
+1,151.57.174.115,IT,Italy,AS1267,Wind Tre S.p.A.
+1,151.80.61.151,FR,France,AS16276,OVH SAS
+1,151.82.181.19,IT,Italy,AS1267,Wind Tre S.p.A.
+1,151.82.206.186,IT,Italy,AS1267,Wind Tre S.p.A.
+1,151.192.57.118,SG,Singapore,AS3758,SingNet
+1,152.32.135.139,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.144.167,JP,Japan,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.145.111,JP,Japan,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.163.183,VN,Vietnam,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.167.189,TW,Taiwan,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.172.94,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.172.117,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.185.214,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.189.21,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.192.52,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.202.163,JP,Japan,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.206.160,US,United States,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.209.166,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.213.170,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.215.161,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.215.203,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.215.227,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.219.39,SG,Singapore,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.250.188,VN,Vietnam,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.251.41,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.32.253.152,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,152.42.200.254,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,152.89.219.200,RU,Russia,AS56694,LLC Smart Ape
+1,154.9.241.246,US,United States,AS979,NetLab Global
+1,154.9.249.56,US,United States,AS979,NetLab Global
+1,154.12.182.70,US,United States,AS132110,DMIT Inc
+1,154.12.182.85,US,United States,AS132110,DMIT Inc
+1,154.57.216.74,PK,Pakistan,AS135407,Trans World Enterprise Services (Private) Limited
+1,154.61.77.73,IN,India,AS135175,Facts Online Pvt Ltd
+1,154.83.12.232,SC,Seychelles,AS142403,YISU CLOUD LTD
+1,154.83.15.32,SC,Seychelles,AS142403,YISU CLOUD LTD
+1,154.83.16.198,SC,Seychelles,AS142403,YISU CLOUD LTD
+1,154.83.16.209,SC,Seychelles,AS142403,YISU CLOUD LTD
+1,154.88.30.52,HK,Hong Kong,AS17561,LARUS Limited
+1,154.89.7.106,BD,Bangladesh,AS63969,Race Online Limited
+1,154.92.19.175,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,154.125.125.107,SN,Senegal,AS8346,IDDQD-AS
+1,154.196.128.12,SG,Singapore,AS17561,LARUS Limited
+1,154.201.76.44,SC,Seychelles,AS402506,Zenixcloud
+1,154.209.4.133,HK,Hong Kong,AS142403,YISU CLOUD LTD
+1,154.210.129.168,IN,India,AS18229,CtrlS
+1,154.210.129.174,IN,India,AS18229,CtrlS
+1,154.210.129.206,IN,India,AS18229,CtrlS
+1,154.210.129.215,IN,India,AS18229,CtrlS
+1,154.211.15.177,SC,Seychelles,AS138152,YISU CLOUD LTD
+1,154.217.243.32,SC,Seychelles,AS400619,AROSSCLOUD INC.
+1,154.221.18.100,SC,Seychelles,AS142403,YISU CLOUD LTD
+1,154.221.20.67,SC,Seychelles,AS142403,YISU CLOUD LTD
+1,154.221.27.234,SC,Seychelles,AS142403,YISU CLOUD LTD
+1,154.221.28.197,SC,Seychelles,AS142403,YISU CLOUD LTD
+1,154.221.28.214,SC,Seychelles,AS142403,YISU CLOUD LTD
+1,155.4.244.107,SE,Sweden,AS8473,Bahnhof AB
+1,155.4.244.169,SE,Sweden,AS8473,Bahnhof AB
+1,155.94.170.106,US,United States,AS36352,HostPapa
+1,156.38.18.22,BW,Botswana,AS328459,VBN Services
+1,156.224.139.66,HK,Hong Kong,AS135097,LUOGELANG (FRANCE) LIMITED
+1,156.224.139.145,HK,Hong Kong,AS135097,LUOGELANG (FRANCE) LIMITED
+1,156.227.27.45,SC,Seychelles,AS205512,Hong Kong Zheng Xing Technology Limited
+1,156.232.9.164,SC,Seychelles,AS138152,YISU CLOUD LTD
+1,156.255.2.210,US,United States,AS17561,LARUS Limited
+1,157.10.199.206,VN,Vietnam,AS135918,VIET DIGITAL TECHNOLOGY LIABILITY COMPANY
+1,157.10.252.119,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,157.66.55.149,ID,Indonesia,AS141892,CV Andhika Pratama Sanggoro
+1,157.230.88.184,US,United States,AS14061,"DigitalOcean, LLC"
+1,157.230.103.208,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,157.230.185.206,US,United States,AS14061,"DigitalOcean, LLC"
+1,157.230.241.23,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,157.230.242.104,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,157.245.131.169,US,United States,AS14061,"DigitalOcean, LLC"
+1,157.245.151.252,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,158.23.87.194,MX,Mexico,AS8075,Microsoft Corporation
+1,158.51.96.38,US,United States,AS397270,NetInformatik Inc.
+1,158.51.126.190,US,United States,AS399804,Hostodo
+1,158.51.126.204,US,United States,AS399804,Hostodo
+1,158.69.25.218,CA,Canada,AS16276,OVH SAS
+1,158.180.46.160,DE,Germany,AS31898,Oracle Corporation
+1,159.65.5.246,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,159.65.133.180,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,159.65.146.196,IN,India,AS14061,"DigitalOcean, LLC"
+1,159.65.154.92,IN,India,AS14061,"DigitalOcean, LLC"
+1,159.65.170.120,US,United States,AS14061,"DigitalOcean, LLC"
+1,159.65.218.80,US,United States,AS14061,"DigitalOcean, LLC"
+1,159.89.205.132,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,159.203.173.56,US,United States,AS14061,"DigitalOcean, LLC"
+1,159.223.37.230,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,159.223.129.200,US,United States,AS14061,"DigitalOcean, LLC"
+1,159.223.212.221,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,160.25.233.205,VN,Vietnam,AS154552,XYLENTIS COMPANY LIMITED
+1,160.187.147.124,VN,Vietnam,AS151858,INTERDIGI JOINT STOCK COMPANY
+1,160.191.3.25,VN,Vietnam,AS131378,Cloud Viet Technology Company Limited
+1,160.191.3.232,VN,Vietnam,AS131378,Cloud Viet Technology Company Limited
+1,160.251.182.73,JP,Japan,AS58791,"GMO Internet, Inc."
+1,161.35.72.143,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,161.35.124.156,US,United States,AS14061,"DigitalOcean, LLC"
+1,161.35.129.160,US,United States,AS14061,"DigitalOcean, LLC"
+1,161.35.136.190,US,United States,AS14061,"DigitalOcean, LLC"
+1,161.49.89.39,PH,Philippines,AS17639,Converge ICT Solutions Inc.
+1,161.49.118.82,PH,Philippines,AS17639,Converge ICT Solutions Inc.
+1,161.97.64.21,FR,France,AS51167,Contabo GmbH
+1,161.97.104.148,FR,France,AS51167,Contabo GmbH
+1,161.129.68.80,US,United States,AS19318,"Interserver, Inc"
+1,161.132.56.248,PE,Peru,AS3132,Red Cientifica Peruana
+1,162.19.246.228,FR,France,AS16276,OVH SAS
+1,162.43.45.248,JP,Japan,AS131965,Xserver Inc.
+1,162.144.192.82,US,United States,AS46606,Unified Layer
+1,162.216.149.181,US,United States,AS396982,Google LLC
+1,162.216.149.207,US,United States,AS396982,Google LLC
+1,162.243.168.76,US,United States,AS14061,"DigitalOcean, LLC"
+1,163.53.170.39,CN,China,AS138950,Jiangsu Wuxi International IDC network
+1,163.181.207.222,VN,Vietnam,AS24429,"Zhejiang Taobao Network Co.,Ltd"
+1,164.90.159.214,US,United States,AS14061,"DigitalOcean, LLC"
+1,164.90.230.205,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,164.92.117.229,US,United States,AS14061,"DigitalOcean, LLC"
+1,164.92.202.181,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,164.92.236.103,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,164.92.240.28,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,164.132.56.147,FR,France,AS16276,OVH SAS
+1,164.164.35.51,IN,India,AS7633,Software Technology Parks of India - Bangalore
+1,164.177.31.66,FR,France,AS5410,Bouygues Telecom SA
+1,165.16.34.111,LY,Libya,AS37284,Aljeel Aljadeed For Technology
+1,165.22.217.96,IN,India,AS14061,"DigitalOcean, LLC"
+1,165.154.11.250,NG,Nigeria,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,165.154.36.71,US,United States,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,165.154.172.232,US,United States,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+1,165.154.200.14,SG,Singapore,AS142002,Scloud Pte Ltd
+1,165.154.217.72,SG,Singapore,AS142002,Scloud Pte Ltd
+1,165.227.88.186,US,United States,AS14061,"DigitalOcean, LLC"
+1,165.232.174.146,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,166.1.173.27,BR,Brazil,AS9009,M247 Europe SRL
+1,166.108.228.169,SG,Singapore,AS136907,HUAWEI CLOUDS
+1,167.71.65.205,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,167.71.204.253,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,167.71.231.110,IN,India,AS14061,"DigitalOcean, LLC"
+1,167.99.132.185,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,167.160.161.133,US,United States,AS36352,HostPapa
+1,167.172.107.20,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,167.172.111.28,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,167.172.153.88,US,United States,AS14061,"DigitalOcean, LLC"
+1,167.172.166.36,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,168.100.239.215,US,United States,AS1613,E SHELLS INC
+1,168.107.20.21,KR,South Korea,AS31898,Oracle Corporation
+1,168.121.46.162,PE,Peru,AS27843,ON EMPRESAS S.A.C.
+1,168.167.228.123,BW,Botswana,AS14988,Botswana Telecommunications Corporation
+1,170.64.166.123,AU,Australia,AS14061,"DigitalOcean, LLC"
+1,170.64.235.109,AU,Australia,AS14061,"DigitalOcean, LLC"
+1,170.79.178.24,BR,Brazil,AS266309,TOP NET LTDA
+1,170.80.65.24,BR,Brazil,AS262514,BTT TELECOMUNICACOES S.A.
+1,170.84.6.169,BR,Brazil,AS271039,Init Fibra
+1,170.244.44.58,BR,Brazil,AS266479,CONNECT FIBRA
+1,170.254.229.191,CO,Colombia,AS27951,Media Commerce Partners S.A
+1,171.213.215.153,CN,China,AS4134,Chinanet
+1,171.221.250.28,CN,China,AS4134,Chinanet
+1,171.243.149.30,VN,Vietnam,AS7552,Viettel Group
+1,171.243.149.84,VN,Vietnam,AS7552,Viettel Group
+1,171.243.149.234,VN,Vietnam,AS7552,Viettel Group
+1,171.243.150.47,VN,Vietnam,AS7552,Viettel Group
+1,171.243.150.245,VN,Vietnam,AS7552,Viettel Group
+1,171.243.151.232,VN,Vietnam,AS7552,Viettel Group
+1,171.244.37.97,VN,Vietnam,AS7552,Viettel Group
+1,171.244.39.154,VN,Vietnam,AS7552,Viettel Group
+1,171.244.40.158,VN,Vietnam,AS7552,Viettel Group
+1,171.244.40.232,VN,Vietnam,AS7552,Viettel Group
+1,171.244.134.21,VN,Vietnam,AS7552,Viettel Group
+1,171.244.201.188,VN,Vietnam,AS7552,Viettel Group
+1,171.251.19.11,VN,Vietnam,AS7552,Viettel Group
+1,171.251.20.206,VN,Vietnam,AS7552,Viettel Group
+1,171.251.21.183,VN,Vietnam,AS7552,Viettel Group
+1,171.251.25.199,VN,Vietnam,AS7552,Viettel Group
+1,171.251.27.204,VN,Vietnam,AS7552,Viettel Group
+1,171.251.28.75,VN,Vietnam,AS7552,Viettel Group
+1,171.251.30.105,VN,Vietnam,AS7552,Viettel Group
+1,171.251.31.41,VN,Vietnam,AS7552,Viettel Group
+1,172.184.211.64,US,United States,AS8075,Microsoft Corporation
+1,172.190.29.150,US,United States,AS8075,Microsoft Corporation
+1,172.208.24.217,US,United States,AS8075,Microsoft Corporation
+1,172.208.154.21,US,United States,AS8075,Microsoft Corporation
+1,172.210.100.30,US,United States,AS8075,Microsoft Corporation
+1,172.235.199.36,JP,Japan,AS63949,Akamai Connected Cloud
+1,172.245.11.40,US,United States,AS36352,HostPapa
+1,172.245.45.194,US,United States,AS36352,HostPapa
+1,172.245.106.111,US,United States,AS36352,HostPapa
+1,172.245.177.148,US,United States,AS36352,HostPapa
+1,173.24.234.197,US,United States,AS30036,Mediacom Communications Corp
+1,173.249.52.138,FR,France,AS51167,Contabo GmbH
+1,175.29.122.58,BD,Bangladesh,AS136897,Enjoyvc Cloud Group Limited.
+1,175.100.24.139,KH,Cambodia,AS38623,ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.
+1,175.100.107.238,KH,Cambodia,AS38623,ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.
+1,175.110.65.160,PK,Pakistan,,
+1,175.126.166.172,KR,South Korea,AS9318,SK Broadband Co Ltd
+1,175.204.200.36,KR,South Korea,AS4766,Korea Telecom
+1,176.28.14.206,FR,France,AS8972,Host Europe GmbH
+1,176.65.148.12,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.148.27,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.148.52,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.148.55,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.148.61,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.148.104,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.148.214,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.148.235,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.148.240,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.149.226,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.65.149.231,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,176.78.16.10,PT,Portugal,AS3243,Servicos De Comunicacoes E Multimedia S.A.
+1,177.53.215.134,EC,Ecuador,AS263238,Eliana Vanessa Morocho Ona
+1,177.74.106.141,BR,Brazil,AS267575,MARANET TELECOM LTDA
+1,177.75.6.242,BR,Brazil,AS28178,Networld Provedor e Servicos de Internet Ltda
+1,177.92.162.241,BR,Brazil,AS268257,SIDI SERVICOS DE COMUNICACAO LTDA-ME
+1,177.94.206.38,BR,Brazil,AS27699,TELEFONICA BRASIL S.A
+1,177.105.192.2,BR,Brazil,AS262651,LIBnet Comunicacao Interativa Ltda
+1,177.157.207.101,BR,Brazil,AS18881,TELEFONICA BRASIL S.A
+1,177.182.181.8,BR,Brazil,AS28573,Claro NXT Telecomunicacoes Ltda
+1,177.229.197.38,MX,Mexico,AS13999,"Mega Cable, S.A. de C.V."
+1,178.27.90.142,DE,Germany,AS3209,Vodafone GmbH
+1,178.54.78.250,UA,Ukraine,AS29107,Synapse Network LTD
+1,178.62.112.18,GB,United Kingdom,AS14061,"DigitalOcean, LLC"
+1,178.62.211.157,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,178.128.55.128,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,178.128.108.32,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,178.128.152.40,US,United States,AS14061,"DigitalOcean, LLC"
+1,179.33.210.213,CO,Colombia,AS3816,COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
+1,179.43.176.236,CH,Switzerland,AS51852,Private Layer INC
+1,179.43.189.98,CH,Switzerland,AS51852,Private Layer INC
+1,179.48.12.35,BR,Brazil,AS271160,CONNECT FIBRA SERVICOS DE TELECOMUNICACAO LTDA
+1,179.51.153.37,BR,Brazil,AS271186,EUNAPOLIS TELECOM LTDA
+1,179.107.107.139,BR,Brazil,AS28250,Vogel Solucoes em Telecom e Informatica S/A
+1,180.73.205.51,MY,Malaysia,AS4788,TM TECHNOLOGY SERVICES SDN. BHD.
+1,180.76.121.98,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,180.93.172.213,VN,Vietnam,AS135944,VinhNam Commercial informatics service corporation
+1,180.176.179.173,TW,Taiwan,AS38841,kbro CO. Ltd.
+1,180.184.65.194,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,180.184.71.128,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+1,180.184.134.158,CN,China,AS4811,China Telecom (Group)
+1,180.184.141.117,CN,China,AS4811,China Telecom (Group)
+1,180.252.193.90,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,180.253.165.242,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,180.254.122.105,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia
+1,181.29.217.34,AR,Argentina,AS7303,Telecom Argentina S.A.
+1,181.49.50.6,CO,Colombia,AS14080,Telmex Colombia S.A.
+1,181.56.255.137,CO,Colombia,AS10620,Telmex Colombia S.A.
+1,181.104.58.194,AR,Argentina,AS7303,Telecom Argentina S.A.
+1,181.116.220.24,AR,Argentina,AS11664,Techtel LMDS Comunicaciones Interactivas S.A.
+1,181.143.226.68,CO,Colombia,AS13489,UNE EPM TELECOMUNICACIONES S.A.
+1,181.212.81.227,CL,Chile,AS16629,CTC. CORP S.A. (TELEFONICA EMPRESAS)
+1,181.233.125.230,NL,The Netherlands,AS58349,INNETRA PC
+1,182.18.161.165,IN,India,AS18229,CtrlS
+1,182.18.161.232,IN,India,AS18229,CtrlS
+1,182.19.254.167,SG,Singapore,AS55430,Starhub Ltd
+1,182.40.102.229,CN,China,AS136195,"Qingdao, Shandong Province, P.R.China."
+1,182.43.139.137,CN,China,AS58519,Cloud Computing Corporation
+1,182.45.247.74,CN,China,AS4134,Chinanet
+1,182.61.145.13,CN,China,AS38365,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+1,182.76.204.237,IN,India,AS9498,BHARTI Airtel Ltd.
+1,182.92.140.251,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,182.92.151.31,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,182.92.159.42,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,182.92.161.154,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,182.92.179.139,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,182.92.211.66,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,182.92.217.127,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,182.92.219.204,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,182.92.240.99,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,182.93.50.90,MO,Macao,AS4609,Companhia de Telecomunicacoes de Macau SARL
+1,182.150.115.2,CN,China,AS4134,Chinanet
+1,182.180.57.212,PK,Pakistan,AS17557,Pakistan Telecommunication Company Limited
+1,182.253.238.218,ID,Indonesia,AS38482,Biznet ISP
+1,183.4.20.38,CN,China,AS140308,CHINATELECOM Guangdong province Zhuhai 5G network
+1,183.4.21.198,CN,China,AS140308,CHINATELECOM Guangdong province Zhuhai 5G network
+1,183.6.118.213,CN,China,AS4134,Chinanet
+1,183.56.216.153,CN,China,AS135089,China Telecom
+1,183.56.231.213,CN,China,AS135089,China Telecom
+1,183.80.8.200,VN,Vietnam,AS18403,FPT Telecom Company
+1,183.109.195.179,KR,South Korea,AS4766,Korea Telecom
+1,183.110.116.126,KR,South Korea,AS4766,Korea Telecom
+1,183.131.187.44,CN,China,AS58461,CT-HangZhou-IDC
+1,183.134.79.188,CN,China,AS58461,CT-HangZhou-IDC
+1,183.150.183.29,CN,China,AS4134,Chinanet
+1,183.196.152.115,CN,China,AS24547,Hebei Mobile Communication Company Limited
+1,183.253.125.205,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+1,184.176.154.54,US,United States,AS22773,Cox Communications Inc.
+1,184.181.74.4,US,United States,AS22773,Cox Communications Inc.
+1,185.5.254.20,UA,Ukraine,AS6723,as6723 Limited Liability Company
+1,185.8.106.116,US,United States,AS204770,UAB Cherry Servers
+1,185.22.64.43,KZ,Kazakhstan,AS48716,PS Internet Company LLP
+1,185.56.83.202,SC,Seychelles,AS211720,"Datashield, Inc."
+1,185.78.235.1,MT,Malta,AS212962,Quality Area Ltd.
+1,185.81.31.37,SI,Slovenia,AS199550,HIRAGI LTD
+1,185.93.89.4,IR,Iran,AS213790,Limited Network LTD
+1,185.93.89.118,IR,Iran,AS213790,Limited Network LTD
+1,185.116.160.35,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.127.19.20,GB,United Kingdom,AS210329,Kamatera Inc
+1,185.141.132.26,IR,Iran,AS48715,Sefroyek Pardaz Engineering PJSC
+1,185.148.218.235,RU,Russia,AS203972,LLC TatAISneft
+1,185.149.146.85,DE,Germany,AS50867,Hostkey B.v.
+1,185.156.73.233,RU,Russia,AS209641,Ihor Hosting Ltd
+1,185.156.73.234,RU,Russia,AS209641,Ihor Hosting Ltd
+1,185.156.174.178,CZ,Czechia,AS9009,M247 Europe SRL
+1,185.176.94.77,US,United States,AS218239,AntiDDoS Networks LTD
+1,185.184.121.27,NL,The Netherlands,AS216127,Newinfo Systems Global LLC
+1,185.191.236.38,CH,Switzerland,AS264617,GRUPO PANAGLOBAL 15 S.A
+1,185.197.251.218,FR,France,AS51167,Contabo GmbH
+1,185.203.236.212,UZ,Uzbekistan,AS8193,Uzbektelekom Joint Stock Company
+1,185.204.168.196,DE,Germany,AS57568,Arvancloud Global Technologies L.L.C
+1,185.206.172.38,IQ,Iraq,AS210021,DIL Technology Limited
+1,185.213.164.23,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.213.164.85,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.213.165.65,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.213.165.72,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.213.165.107,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.213.165.126,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.213.165.150,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.213.165.211,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.213.174.209,NL,The Netherlands,AS41608,"NextGenWebs, S.L."
+1,185.213.175.140,ES,Spain,AS41608,"NextGenWebs, S.L."
+1,185.213.175.190,ES,Spain,AS41608,"NextGenWebs, S.L."
+1,185.216.116.71,HK,Hong Kong,AS24544,Law's Cloud Infrastructure Limited
+1,185.223.235.24,NL,The Netherlands,AS25369,Hydra Communications Ltd
+1,185.233.83.185,RU,Russia,AS205090,Ai Datacenter Limited
+1,185.242.226.18,US,United States,AS202425,IP Volume inc
+1,185.246.130.20,SE,Sweden,AS42237,Anastasiia Hein
+1,185.255.90.135,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.255.90.146,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.255.91.28,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.255.91.50,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.255.91.51,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.255.91.107,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,185.255.91.243,IR,Iran,AS61173,Green Web Samaneh Novin PJSC
+1,186.10.27.2,CL,Chile,AS27651,ENTEL CHILE S.A.
+1,186.10.86.130,CL,Chile,AS27651,ENTEL CHILE S.A.
+1,186.23.212.206,AR,Argentina,AS27747,Telecentro S.A.
+1,186.31.95.163,CO,Colombia,AS19429,Colombia
+1,186.39.6.36,AR,Argentina,AS22927,Telefonica de Argentina
+1,186.118.142.216,CO,Colombia,AS3816,COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
+1,186.121.241.93,BO,Bolivia,AS26210,AXS Bolivia S. A.
+1,186.122.177.140,AR,Argentina,AS11664,Techtel LMDS Comunicaciones Interactivas S.A.
+1,186.125.27.81,AR,Argentina,AS7303,Telecom Argentina S.A.
+1,186.168.125.60,CO,Colombia,AS3816,COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
+1,186.200.158.42,BR,Brazil,AS10429,TELEFONICA BRASIL S.A
+1,186.248.197.77,BR,Brazil,AS23106,AMERICAN TOWER DO BRASIL-COMUNICACAO MULTIMIDIA LT
+1,187.16.96.250,BR,Brazil,AS17222,MUNDIVOX DO BRASIL LTDA
+1,187.32.127.97,BR,Brazil,AS16735,ALGAR TELECOM S/A
+1,187.32.214.111,BR,Brazil,AS16735,ALGAR TELECOM S/A
+1,187.49.152.10,BR,Brazil,AS270515,Enter Telecom
+1,187.49.152.12,BR,Brazil,AS270515,Enter Telecom
+1,187.49.152.14,BR,Brazil,AS270515,Enter Telecom
+1,187.51.208.158,BR,Brazil,AS10429,TELEFONICA BRASIL S.A
+1,187.107.88.97,BR,Brazil,AS28573,Claro NXT Telecomunicacoes Ltda
+1,187.110.238.50,BR,Brazil,AS28598,DB3 SERVICOS DE TELECOMUNICACOES S.A
+1,187.140.174.231,MX,Mexico,AS8151,UNINET
+1,187.174.238.116,MX,Mexico,AS8151,UNINET
+1,187.210.77.100,MX,Mexico,AS8151,UNINET
+1,187.212.19.0,MX,Mexico,AS8151,UNINET
+1,187.212.35.121,MX,Mexico,AS8151,UNINET
+1,187.230.55.172,MX,Mexico,AS8151,UNINET
+1,188.17.228.34,RU,Russia,AS12389,Rostelecom
+1,188.18.49.50,RU,Russia,AS12389,Rostelecom
+1,188.50.150.117,SA,Saudi Arabia,AS25019,Saudi Telecom Company JSC
+1,188.50.161.241,SA,Saudi Arabia,AS25019,Saudi Telecom Company JSC
+1,188.53.181.4,SA,Saudi Arabia,AS25019,Saudi Telecom Company JSC
+1,188.150.52.221,SE,Sweden,AS1257,Tele2 SWIPnet
+1,188.166.9.75,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,188.166.71.161,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,188.166.217.70,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,188.166.242.21,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,188.166.247.75,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,188.194.11.247,DE,Germany,AS3209,Vodafone GmbH
+1,188.239.17.30,SG,Singapore,AS136907,HUAWEI CLOUDS
+1,188.245.54.28,DE,Germany,AS24940,Hetzner Online GmbH
+1,188.245.209.54,DE,Germany,AS24940,Hetzner Online GmbH
+1,188.255.34.171,RU,Russia,AS42610,Rostelecom
+1,189.3.191.89,BR,Brazil,AS4230,CLARO S.A.
+1,189.7.17.61,BR,Brazil,AS28573,Claro NXT Telecomunicacoes Ltda
+1,189.28.184.173,BR,Brazil,AS28292,ENGEPLUS INFORMATICA LTDA
+1,189.44.109.10,BR,Brazil,AS10429,TELEFONICA BRASIL S.A
+1,189.45.198.179,BR,Brazil,AS28343,UNIFIQUE TELECOMUNICACOES S/A
+1,189.47.10.19,BR,Brazil,AS27699,TELEFONICA BRASIL S.A
+1,189.47.10.176,BR,Brazil,AS27699,TELEFONICA BRASIL S.A
+1,189.56.0.19,BR,Brazil,AS10429,TELEFONICA BRASIL S.A
+1,189.56.202.86,BR,Brazil,AS10429,TELEFONICA BRASIL S.A
+1,189.165.16.68,MX,Mexico,AS8151,UNINET
+1,189.178.81.45,MX,Mexico,AS8151,UNINET
+1,189.203.141.242,MX,Mexico,AS22884,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V."
+1,189.217.130.86,MX,Mexico,AS28548,"Cablevision, S.A. de C.V."
+1,189.230.162.243,MX,Mexico,AS8151,UNINET
+1,189.244.112.232,MX,Mexico,AS8151,UNINET
+1,190.12.102.58,AR,Argentina,AS11014,CPS
+1,190.12.108.68,AR,Argentina,AS11014,CPS
+1,190.32.246.14,PA,Panama,AS11556,Cable & Wireless Panama
+1,190.60.51.173,CO,Colombia,AS52468,UFINET PANAMA S.A.
+1,190.72.106.126,VE,Venezuela,AS8048,"CANTV Servicios, Venezuela"
+1,190.104.25.210,BO,Bolivia,AS27882,Telefonica Celular de Bolivia S.A.
+1,190.104.187.133,PY,Paraguay,AS27895,Nucleo S.A.
+1,190.117.77.20,PE,Peru,AS12252,America Movil Peru S.A.C.
+1,190.119.63.98,PE,Peru,AS12252,America Movil Peru S.A.C.
+1,190.119.116.10,PE,Peru,AS12252,America Movil Peru S.A.C.
+1,190.129.122.12,BO,Bolivia,AS6568,EMPRESA NACIONAL DE TELECOMUNICACIONES SOCIEDAD ANONIMA
+1,190.167.65.122,DO,Dominican Republic,AS6400,Compania Dominicana de Telefonos S. A.
+1,190.167.237.191,DO,Dominican Republic,AS6400,Compania Dominicana de Telefonos S. A.
+1,190.181.27.22,BO,Bolivia,AS26210,AXS Bolivia S. A.
+1,190.184.222.63,AR,Argentina,AS52307,CORPICO LTDA
+1,190.187.80.50,PE,Peru,AS19180,AMERICATEL PERU S.A.
+1,190.205.63.114,VE,Venezuela,AS8048,"CANTV Servicios, Venezuela"
+1,190.221.50.123,AR,Argentina,AS11664,Techtel LMDS Comunicaciones Interactivas S.A.
+1,190.244.25.245,AR,Argentina,AS7303,Telecom Argentina S.A.
+1,191.6.25.239,BR,Brazil,AS263546,TURBONETT TELECOMUNICACOES LTDA. - ME
+1,191.98.191.214,PE,Peru,AS27843,ON EMPRESAS S.A.C.
+1,191.191.36.7,BR,Brazil,AS28573,Claro NXT Telecomunicacoes Ltda
+1,191.242.105.131,BR,Brazil,AS266181,GOLDEN LINK
+1,192.3.233.191,US,United States,AS36352,HostPapa
+1,192.40.58.3,US,United States,AS46562,Performive LLC
+1,192.81.215.119,US,United States,AS14061,"DigitalOcean, LLC"
+1,192.124.171.71,RU,Russia,AS34470,PortTelekom LLC
+1,192.140.189.238,CN,China,AS146817,"Hubei Feixun Network Co., Ltd"
+1,192.210.233.234,US,United States,AS36352,HostPapa
+1,192.227.152.87,US,United States,AS36352,HostPapa
+1,192.227.212.241,US,United States,AS36352,HostPapa
+1,192.227.213.240,US,United States,AS36352,HostPapa
+1,192.227.247.47,US,United States,AS36352,HostPapa
+1,192.227.247.92,US,United States,AS36352,HostPapa
+1,192.227.247.116,US,United States,AS36352,HostPapa
+1,192.238.136.114,HK,Hong Kong,AS138995,Antbox Networks Limited
+1,192.241.158.34,US,United States,AS14061,"DigitalOcean, LLC"
+1,193.24.211.22,DE,Germany,AS215929,Data Campus Limited
+1,193.24.211.202,DE,Germany,AS215929,Data Campus Limited
+1,193.32.162.141,RO,Romania,AS47890,Unmanaged Ltd
+1,193.32.162.145,RO,Romania,AS47890,Unmanaged Ltd
+1,193.32.162.146,RO,Romania,AS47890,Unmanaged Ltd
+1,193.32.162.151,RO,Romania,AS47890,Unmanaged Ltd
+1,193.32.162.157,RO,Romania,AS47890,Unmanaged Ltd
+1,193.32.209.229,GB,United Kingdom,AS25369,Hydra Communications Ltd
+1,193.70.87.152,FR,France,AS16276,OVH SAS
+1,193.84.71.214,MD,Moldova,AS48753,Ava Host Srl
+1,193.176.79.232,RU,Russia,AS198610,Beget LLC
+1,193.176.251.229,UA,Ukraine,AS56932,CHP Poddubny Sergey Valentynovich
+1,193.227.31.3,EG,Egypt,AS2561,Egyptian Universities Network (EUN)
+1,193.232.178.173,SE,Sweden,AS210644,Aeza Group LLC
+1,193.254.3.18,RU,Russia,AS34559,SvyazResurs-Region LLC
+1,194.0.234.21,IR,Iran,,
+1,194.0.234.93,IR,Iran,,
+1,194.0.234.215,IR,Iran,,
+1,194.34.232.106,FR,France,AS51167,Contabo GmbH
+1,194.38.21.64,UA,Ukraine,AS48693,Rices Privately owned enterprise
+1,194.87.35.143,NL,The Netherlands,AS41745,Ilia Baikov
+1,194.87.83.231,NL,The Netherlands,AS210976,"Timeweb, LLP"
+1,194.87.252.176,RU,Russia,AS41745,Ilia Baikov
+1,194.113.236.217,RU,Russia,AS60490,MTS PJSC
+1,194.152.206.17,HR,Croatia,AS5391,Hrvatski Telekom d.d.
+1,194.190.153.226,RU,Russia,AS41745,Ilia Baikov
+1,194.226.49.149,RU,Russia,AS43581,Ztv Corp LLC
+1,195.80.150.32,SI,Slovenia,AS206804,Realcloud OU
+1,195.80.150.51,SI,Slovenia,AS206804,Realcloud OU
+1,195.133.88.171,AT,Austria,AS215540,Global Connectivity Solutions Llp
+1,195.178.110.108,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,195.178.110.125,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,195.178.110.133,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,195.178.110.160,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,195.178.110.211,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,195.178.110.224,BG,Bulgaria,AS48090,Techoff Srv Limited
+1,195.248.240.18,DE,Germany,AS202269,BitCommand LLC
+1,195.250.72.168,AM,Armenia,AS49800,GNC-Alfa CJSC
+1,196.0.120.211,UG,Uganda,AS21491,IDDQD-AS
+1,196.28.242.198,BF,Burkina Faso,AS25543,"ONATEL (Office National des Telecommunications, PTT)"
+1,196.92.7.246,MA,Morocco,AS6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
+1,196.92.7.249,MA,Morocco,AS6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
+1,196.188.63.92,ET,Ethiopia,AS24757,Ethio Telecom
+1,196.203.106.97,TN,Tunisia,AS2609,IDDQD-AS
+1,196.242.141.2,AT,Austria,AS58065,Orion Network Limited
+1,196.251.69.43,SC,Seychelles,AS219509,PrivateSector LLC
+1,196.251.69.205,SC,Seychelles,AS219509,PrivateSector LLC
+1,196.251.70.219,SC,Seychelles,,
+1,196.251.70.221,SC,Seychelles,,
+1,196.251.72.87,SC,Seychelles,,
+1,196.251.80.163,SC,Seychelles,,
+1,196.251.83.84,SC,Seychelles,,
+1,196.251.84.225,SC,Seychelles,,
+1,196.251.86.239,SC,Seychelles,,
+1,196.251.86.249,SC,Seychelles,,
+1,196.251.87.45,SC,Seychelles,,
+1,196.251.87.54,SC,Seychelles,,
+1,196.251.88.67,US,United States,AS210387,Guardy Limited
+1,196.251.88.103,US,United States,AS210387,Guardy Limited
+1,196.251.92.51,SC,Seychelles,AS401362,HOST4NERD LLC
+1,196.251.115.108,SC,Seychelles,,
+1,196.251.116.191,SC,Seychelles,,
+1,197.5.145.8,TN,Tunisia,AS327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom)
+1,197.5.145.73,TN,Tunisia,AS327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom)
+1,197.5.145.121,TN,Tunisia,AS327934,SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom)
+1,197.138.91.21,KE,Kenya,AS36914,Kenya Education Network
+1,197.158.254.18,SC,Seychelles,AS37343,Telecom Seychelles Limited
+1,197.199.224.52,EG,Egypt,AS36992,ETISALAT MISR
+1,197.220.93.103,SO,Somalia,AS37371,Hormuud Telecom Somalia INC
+1,197.248.8.33,KE,Kenya,AS37061,Safaricom Limited
+1,198.12.77.137,US,United States,AS36352,HostPapa
+1,198.23.143.193,US,United States,AS19084,ColoUp
+1,198.23.174.113,US,United States,AS36352,HostPapa
+1,198.23.242.50,US,United States,AS36352,HostPapa
+1,198.46.207.98,US,United States,AS36352,HostPapa
+1,198.46.249.175,US,United States,AS36352,HostPapa
+1,198.98.56.227,US,United States,AS53667,FranTech Solutions
+1,198.175.113.141,US,United States,AS4983,Intel Corporation
+1,198.211.109.73,US,United States,AS14061,"DigitalOcean, LLC"
+1,198.235.24.203,US,United States,AS396982,Google LLC
+1,199.195.248.191,US,United States,AS53667,FranTech Solutions
+1,199.195.251.10,US,United States,AS53667,FranTech Solutions
+1,199.195.253.95,US,United States,AS53667,FranTech Solutions
+1,200.3.255.234,PY,Paraguay,AS27895,Nucleo S.A.
+1,200.73.135.75,AR,Argentina,AS7303,Telecom Argentina S.A.
+1,200.118.99.170,CO,Colombia,AS14080,Telmex Colombia S.A.
+1,200.122.104.162,AR,Argentina,AS7303,Telecom Argentina S.A.
+1,200.189.192.3,BR,Brazil,AS3549,"Level 3 Parent, LLC"
+1,200.228.13.250,BR,Brazil,AS4230,CLARO S.A.
+1,201.6.100.191,BR,Brazil,AS28573,Claro NXT Telecomunicacoes Ltda
+1,201.28.237.90,BR,Brazil,AS10429,TELEFONICA BRASIL S.A
+1,201.124.22.204,MX,Mexico,AS8151,UNINET
+1,201.124.93.62,MX,Mexico,AS8151,UNINET
+1,201.124.121.128,MX,Mexico,AS8151,UNINET
+1,201.131.212.19,BR,Brazil,AS61800,VIGORA TELECOM
+1,201.173.16.21,MX,Mexico,AS11888,"Television Internacional, S.A. de C.V."
+1,201.184.50.251,CO,Colombia,AS13489,UNE EPM TELECOMUNICACIONES S.A.
+1,201.186.40.161,CL,Chile,AS14117,Telefonica del Sur S.A.
+1,201.186.40.250,CL,Chile,AS14117,Telefonica del Sur S.A.
+1,201.249.87.201,VE,Venezuela,AS8048,"CANTV Servicios, Venezuela"
+1,201.249.204.129,VE,Venezuela,AS8048,"CANTV Servicios, Venezuela"
+1,201.249.205.94,VE,Venezuela,AS8048,"CANTV Servicios, Venezuela"
+1,202.4.102.249,BD,Bangladesh,AS23956,AmberIT Limited
+1,202.39.38.29,TW,Taiwan,AS3462,Data Communication Business Group
+1,202.39.251.216,TW,Taiwan,AS3462,Data Communication Business Group
+1,202.44.227.179,TH,Thailand,AS4618,Internet Thailand Company Limited
+1,202.51.214.98,ID,Indonesia,AS10220,PT. Kreasi Sejahtera Teknologi
+1,202.51.214.99,ID,Indonesia,AS10220,PT. Kreasi Sejahtera Teknologi
+1,202.61.193.144,DE,Germany,AS197540,netcup GmbH
+1,202.131.233.35,MN,Mongolia,AS9484,Mobinet LLC. AS Mobinet Internet Service Provider
+1,202.152.16.70,ID,Indonesia,AS4800,PT Aplikanusa Lintasarta
+1,202.156.17.220,SG,Singapore,AS4657,StarHub Ltd
+1,202.157.177.33,MY,Malaysia,AS136170,PT. EXABYTES NETWORK INDONESIA
+1,202.157.184.68,MY,Malaysia,AS136170,PT. EXABYTES NETWORK INDONESIA
+1,202.157.189.21,MY,Malaysia,AS136170,PT. EXABYTES NETWORK INDONESIA
+1,202.184.55.54,MY,Malaysia,AS9930,"TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah A"
+1,202.184.59.236,MY,Malaysia,AS9930,"TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah A"
+1,202.184.140.252,MY,Malaysia,AS9930,"TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah A"
+1,202.186.83.155,MY,Malaysia,AS9930,"TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah A"
+1,202.189.254.166,IN,India,AS134540,Tata Teleservices (Maharashtra) Ltd
+1,203.55.131.3,US,United States,AS32475,Internap Holding LLC
+1,203.56.201.183,CN,China,AS139220,Sichuan Chuanxn IDC
+1,203.69.151.156,TW,Taiwan,AS3462,Data Communication Business Group
+1,203.113.105.99,TH,Thailand,AS23969,TOT Public Company Limited
+1,203.113.174.95,VN,Vietnam,AS7552,Viettel Group
+1,203.150.162.250,TH,Thailand,AS4618,Internet Thailand Company Limited
+1,203.175.126.253,ID,Indonesia,AS141126,PT Cubiespot Pilar Data Nusantara
+1,203.189.196.168,CN,China,AS58519,Cloud Computing Corporation
+1,203.190.53.154,ID,Indonesia,AS24530,PT. Power Telecom Indonesia
+1,203.209.181.4,VN,Vietnam,AS24088,Hanoi Telecom Joint Stock Company - HCMC Branch
+1,204.44.127.231,US,United States,AS36352,HostPapa
+1,204.76.203.28,NL,The Netherlands,AS51396,Pfcloud UG (haftungsbeschrankt)
+1,205.185.113.189,US,United States,AS53667,FranTech Solutions
+1,205.185.125.150,US,United States,AS53667,FranTech Solutions
+1,205.210.31.170,US,United States,AS396982,Google LLC
+1,206.51.129.5,US,United States,AS31841,NEW KNOXVILLE TELEPHONE COMPANY
+1,206.123.145.32,US,United States,AS205960,Hdtidc Limited
+1,206.123.145.35,US,United States,AS205960,Hdtidc Limited
+1,206.189.181.121,US,United States,AS14061,"DigitalOcean, LLC"
+1,206.189.232.97,US,United States,AS14061,"DigitalOcean, LLC"
+1,206.245.226.157,GB,United Kingdom,,
+1,207.54.149.118,US,United States,AS17054,Expedient
+1,207.166.176.20,SG,Singapore,AS150436,Byteplus Pte. Ltd.
+1,207.166.176.216,SG,Singapore,AS150436,Byteplus Pte. Ltd.
+1,207.167.64.24,US,United States,AS11169,Arquenzo LLC
+1,207.167.66.226,US,United States,AS11169,Arquenzo LLC
+1,207.180.214.174,FR,France,AS51167,Contabo GmbH
+1,207.180.216.48,FR,France,AS51167,Contabo GmbH
+1,207.249.28.4,MX,Mexico,AS13579,INFOTEC CENTRO DE INVESTIGACION E INNOVACION EN TECNOLOGIAS DE LA INFORMACION Y COMUNICACION
+1,208.68.36.108,US,United States,AS14061,"DigitalOcean, LLC"
+1,208.69.84.112,US,United States,AS46887,Crown Castle Fiber LLC
+1,209.15.121.254,TH,Thailand,AS139591,National Telecom Public Company Limited
+1,209.38.19.218,AU,Australia,AS14061,"DigitalOcean, LLC"
+1,209.38.121.119,IN,India,AS14061,"DigitalOcean, LLC"
+1,209.38.203.191,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,209.38.228.147,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,209.38.239.154,DE,Germany,AS14061,"DigitalOcean, LLC"
+1,209.141.33.240,US,United States,AS53667,FranTech Solutions
+1,209.141.41.212,US,United States,AS53667,FranTech Solutions
+1,209.141.53.124,US,United States,AS53667,FranTech Solutions
+1,209.150.154.211,PK,Pakistan,AS59257,CMPak Limited
+1,210.79.142.221,ID,Indonesia,AS141607,PT Gayatri Lintas Nusantara
+1,210.79.190.46,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,210.79.190.91,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,210.79.190.152,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,210.79.191.153,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,210.79.191.194,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,210.79.191.209,ID,Indonesia,AS136052,PT Cloud Hosting Indonesia
+1,210.90.155.79,KR,South Korea,AS4766,Korea Telecom
+1,210.183.21.53,KR,South Korea,AS4766,Korea Telecom
+1,210.206.24.234,KR,South Korea,AS3786,LG DACOM Corporation
+1,210.211.97.226,VN,Vietnam,AS38731,CHT Compamy Ltd
+1,211.101.244.162,CN,China,AS58519,Cloud Computing Corporation
+1,211.104.166.110,KR,South Korea,AS4766,Korea Telecom
+1,211.248.172.135,KR,South Korea,AS4766,Korea Telecom
+1,211.253.9.49,KR,South Korea,AS4766,Korea Telecom
+1,211.253.10.61,KR,South Korea,AS4766,Korea Telecom
+1,211.254.212.59,KR,South Korea,AS4766,Korea Telecom
+1,212.25.35.66,BG,Bulgaria,AS8866,Vivacom Bulgaria EAD
+1,212.33.198.185,IR,Iran,AS43754,Asiatech Data Transmission company
+1,212.83.130.207,FR,France,AS12876,Scaleway SAS
+1,212.87.222.130,FI,Finland,AS215540,Global Connectivity Solutions Llp
+1,212.112.19.104,NO,Norway,AS42708,Glesys Sweden AB
+1,212.127.78.173,PL,Poland,AS35179,Korbank S. A.
+1,212.192.31.208,DE,Germany,AS210546,Chsl One Ltd
+1,212.227.232.57,ES,Spain,AS8560,IONOS SE
+1,213.6.203.226,PS,Palestine,AS12975,Palestine Telecommunications Company (PALTEL)
+1,213.136.81.246,FR,France,AS51167,Contabo GmbH
+1,213.209.143.51,DE,Germany,,
+1,213.216.83.6,PL,Poland,AS12741,Netia SA
+1,216.9.226.229,US,United States,AS44382,"Fiba Cloud Operation Company, LLC"
+1,216.9.226.243,US,United States,AS44382,"Fiba Cloud Operation Company, LLC"
+1,216.9.227.58,TR,Türkiye,AS44382,"Fiba Cloud Operation Company, LLC"
+1,216.10.251.151,IN,India,AS394695,PDR
+1,216.25.90.117,US,United States,AS396982,Google LLC
+1,216.80.19.76,US,United States,AS6079,RCN
+1,216.144.229.229,US,United States,AS36352,HostPapa
+1,216.173.119.181,US,United States,AS397423,Tier.Net Technologies LLC
+1,216.226.76.120,US,United States,AS50219,Valence Technology Co.
+1,216.226.77.123,US,United States,AS50219,Valence Technology Co.
+1,216.226.77.133,US,United States,AS50219,Valence Technology Co.
+1,216.226.78.30,US,United States,AS50219,Valence Technology Co.
+1,216.226.78.130,US,United States,AS50219,Valence Technology Co.
+1,216.227.144.194,US,United States,AS30058,FDCservers.net
+1,216.241.131.211,CY,Cyprus,AS35432,Cablenet Communication Systems plc
+1,217.154.26.106,FR,France,AS8560,IONOS SE
+1,217.154.32.186,GB,United Kingdom,AS8560,IONOS SE
+1,217.154.42.86,GB,United Kingdom,AS8560,IONOS SE
+1,217.154.56.95,GB,United Kingdom,AS8560,IONOS SE
+1,217.154.62.22,GB,United Kingdom,AS8560,IONOS SE
+1,217.154.63.38,GB,United Kingdom,AS8560,IONOS SE
+1,217.154.216.10,DE,Germany,AS8560,IONOS SE
+1,217.156.22.214,RO,Romania,AS214918,Esagames Hosting Shield S.r.l.
+1,217.179.48.74,NL,The Netherlands,AS50053,Anton Levin
+1,217.182.200.127,FR,France,AS16276,OVH SAS
+1,218.0.63.25,CN,China,AS58461,CT-HangZhou-IDC
+1,218.25.143.119,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,218.48.177.209,KR,South Korea,AS9318,SK Broadband Co Ltd
+1,218.60.58.18,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,218.78.13.73,CN,China,AS4811,China Telecom (Group)
+1,218.84.168.131,CN,China,AS4134,Chinanet
+1,218.146.255.221,KR,South Korea,AS4766,Korea Telecom
+1,218.156.176.223,KR,South Korea,AS4766,Korea Telecom
+1,219.92.9.51,MY,Malaysia,AS4788,TM TECHNOLOGY SERVICES SDN. BHD.
+1,219.129.236.174,CN,China,AS4134,Chinanet
+1,219.152.229.79,CN,China,AS134420,Chongqing Telecom
+1,220.67.122.230,KR,South Korea,AS9572,Hankuk University of Foreign Studies Computer Center
+1,220.77.227.71,KR,South Korea,AS4766,Korea Telecom
+1,220.78.169.133,KR,South Korea,AS4766,Korea Telecom
+1,220.84.21.50,KR,South Korea,AS4766,Korea Telecom
+1,220.86.29.37,KR,South Korea,AS4766,Korea Telecom
+1,220.117.157.183,KR,South Korea,AS4766,Korea Telecom
+1,220.169.107.60,CN,China,AS4134,Chinanet
+1,220.170.52.145,CN,China,AS4134,Chinanet
+1,220.178.8.154,CN,China,AS4134,Chinanet
+1,220.205.122.62,CN,China,AS140726,UNICOM AnHui province network
+1,220.241.56.162,HK,Hong Kong,AS4760,HKT Limited
+1,221.12.130.99,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,221.156.126.1,KR,South Korea,AS4766,Korea Telecom
+1,221.161.235.168,KR,South Korea,AS4766,Korea Telecom
+1,221.199.172.66,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,221.213.129.46,CN,China,AS4837,CHINA UNICOM China169 Backbone
+1,221.229.218.50,CN,China,AS4134,Chinanet
+1,222.79.105.211,CN,China,AS133774,Fuzhou
+1,222.92.90.190,CN,China,AS4134,Chinanet
+1,222.98.122.37,KR,South Korea,AS4766,Korea Telecom
+1,222.107.156.227,KR,South Korea,AS4766,Korea Telecom
+1,222.111.107.37,KR,South Korea,AS4766,Korea Telecom
+1,222.172.32.246,CN,China,AS4134,Chinanet
+1,222.215.41.25,CN,China,AS4134,Chinanet
+1,222.255.115.237,VN,Vietnam,AS45899,VNPT Corp
+1,223.68.169.181,CN,China,AS56046,China Mobile communications corporation
+1,223.137.152.37,TW,Taiwan,AS17421,Mobile Business Group
+1,223.197.186.7,HK,Hong Kong,AS4760,HKT Limited
+1,223.197.248.209,HK,Hong Kong,AS4760,HKT Limited
+1,223.240.69.191,CN,China,AS140527,China Telecom

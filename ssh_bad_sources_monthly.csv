@@ -1,0 +1,147 @@
+count,ip,country_code,country_name,asn,as_org
+923,51.15.21.86,NL,The Netherlands,AS12876,Scaleway SAS
+923,51.15.21.131,NL,The Netherlands,AS12876,Scaleway SAS
+923,163.172.106.186,FR,France,AS12876,Scaleway SAS
+923,163.172.111.70,FR,France,AS12876,Scaleway SAS
+539,103.214.74.138,GB,United Kingdom,AS208885,Noyobzoda Faridduni Saidilhom
+383,77.239.124.161,US,United States,AS198364,Banatsync Srl
+35,192.35.206.70,DE,Germany,AS44486,SYNLINQ
+28,192.53.122.11,CA,Canada,AS63949,Akamai Connected Cloud
+9,35.210.172.21,BE,Belgium,AS15169,Google LLC
+9,35.210.183.74,BE,Belgium,AS15169,Google LLC
+9,35.210.184.237,BE,Belgium,AS15169,Google LLC
+9,35.210.196.164,BE,Belgium,AS15169,Google LLC
+8,45.148.10.61,NL,The Netherlands,AS48090,Techoff Srv Limited
+5,77.239.124.130,US,United States,AS198364,Banatsync Srl
+4,39.105.56.130,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+4,66.132.186.204,US,United States,AS398324,"Censys, Inc."
+4,103.218.242.15,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+3,66.132.195.105,US,United States,AS398324,"Censys, Inc."
+3,71.6.146.186,US,United States,AS10439,"CariNet, Inc."
+3,117.250.242.89,IN,India,AS9829,National Internet Backbone
+3,157.230.135.95,US,United States,AS14061,"DigitalOcean, LLC"
+3,162.243.76.138,US,United States,AS14061,"DigitalOcean, LLC"
+3,172.104.11.4,US,United States,AS63949,Akamai Connected Cloud
+3,172.104.11.34,US,United States,AS63949,Akamai Connected Cloud
+3,172.236.228.193,US,United States,AS63949,Akamai Connected Cloud
+3,172.236.228.227,US,United States,AS63949,Akamai Connected Cloud
+2,4.246.226.73,US,United States,AS8075,Microsoft Corporation
+2,20.15.166.132,US,United States,AS8075,Microsoft Corporation
+2,20.38.34.132,US,United States,AS8075,Microsoft Corporation
+2,20.118.219.95,US,United States,AS8075,Microsoft Corporation
+2,20.169.91.29,US,United States,AS8075,Microsoft Corporation
+2,20.221.74.208,US,United States,AS8075,Microsoft Corporation
+2,35.206.163.251,BE,Belgium,AS15169,Google LLC
+2,35.210.98.27,BE,Belgium,AS15169,Google LLC
+2,35.210.159.255,BE,Belgium,AS15169,Google LLC
+2,35.210.176.28,BE,Belgium,AS15169,Google LLC
+2,36.41.186.9,CN,China,AS134768,CHINANET SHAANXI province Cloud Base network
+2,36.137.242.65,CN,China,AS9808,"China Mobile Communications Group Co., Ltd."
+2,40.80.203.33,US,United States,AS8075,Microsoft Corporation
+2,42.240.140.57,CN,China,AS58466,CHINANET Guangdong province network
+2,42.248.196.59,CN,China,AS4134,Chinanet
+2,45.79.207.110,US,United States,AS63949,Akamai Connected Cloud
+2,47.82.166.214,SG,Singapore,AS45102,"Alibaba (US) Technology Co., Ltd."
+2,47.93.127.170,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+2,47.111.13.100,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+2,47.251.253.42,US,United States,AS45102,"Alibaba (US) Technology Co., Ltd."
+2,47.254.95.208,US,United States,AS45102,"Alibaba (US) Technology Co., Ltd."
+2,50.116.49.221,US,United States,AS63949,Akamai Connected Cloud
+2,51.158.36.68,FR,France,AS12876,Scaleway SAS
+2,52.248.43.149,US,United States,AS8075,Microsoft Corporation
+2,58.42.204.29,CN,China,AS4134,Chinanet
+2,66.132.172.190,US,United States,AS398324,"Censys, Inc."
+2,66.132.172.223,US,United States,AS398324,"Censys, Inc."
+2,66.132.195.249,US,United States,AS398324,"Censys, Inc."
+2,72.56.18.45,NL,The Netherlands,AS210976,"Timeweb, LLP"
+2,89.248.172.12,NL,The Netherlands,AS202425,IP Volume inc
+2,89.248.172.33,NL,The Netherlands,AS202425,IP Volume inc
+2,93.174.93.12,NL,The Netherlands,AS202425,IP Volume inc
+2,103.214.74.136,GB,United Kingdom,AS208885,Noyobzoda Faridduni Saidilhom
+2,103.214.74.137,GB,United Kingdom,AS208885,Noyobzoda Faridduni Saidilhom
+2,103.214.74.139,GB,United Kingdom,AS208885,Noyobzoda Faridduni Saidilhom
+2,106.58.217.86,CN,China,AS4134,Chinanet
+2,106.75.210.82,CN,China,AS17621,China Unicom Shanghai network
+2,110.6.119.228,CN,China,AS4837,CHINA UNICOM China169 Backbone
+2,113.193.17.27,IN,India,AS45528,Tikona Infinet Ltd.
+2,115.190.62.199,CN,China,AS137718,"Beijing Volcano Engine Technology Co., Ltd."
+2,118.190.217.226,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+2,120.77.180.96,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+2,151.243.11.45,AE,United Arab Emirates,AS209630,LLC Vash Kredit Bank
+2,157.230.83.186,US,United States,AS14061,"DigitalOcean, LLC"
+2,167.94.146.50,US,United States,AS398705,"Censys, Inc."
+2,167.94.146.56,US,United States,AS398705,"Censys, Inc."
+2,172.234.217.129,US,United States,AS63949,Akamai Connected Cloud
+2,172.236.254.181,US,United States,AS63949,Akamai Connected Cloud
+2,185.247.137.184,GB,United Kingdom,AS211298,Driftnet Ltd
+2,192.155.90.220,US,United States,AS63949,Akamai Connected Cloud
+2,193.29.13.199,RO,Romania,AS42397,Bunea TELECOM SRL
+2,202.107.164.75,CN,China,AS4134,Chinanet
+2,219.138.161.178,CN,China,AS4134,Chinanet
+2,220.154.133.166,CN,China,AS134756,CHINANET Nanjing Jishan IDC network
+1,4.154.7.21,US,United States,AS8075,Microsoft Corporation
+1,5.130.134.44,RU,Russia,AS31200,Novotelecom Ltd
+1,18.116.101.220,US,United States,AS16509,"Amazon.com, Inc."
+1,23.237.106.196,US,United States,AS30058,FDCservers.net
+1,35.203.210.83,GB,United Kingdom,AS396982,Google LLC
+1,35.203.211.244,GB,United Kingdom,AS396982,Google LLC
+1,40.74.204.246,US,United States,AS8075,Microsoft Corporation
+1,40.233.81.116,CA,Canada,AS31898,Oracle Corporation
+1,44.220.188.93,US,United States,AS14618,"Amazon.com, Inc."
+1,45.79.115.134,US,United States,AS63949,Akamai Connected Cloud
+1,47.113.187.226,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,47.120.30.67,CN,China,AS37963,"Hangzhou Alibaba Advertising Co.,Ltd."
+1,52.252.247.18,US,United States,AS8075,Microsoft Corporation
+1,66.132.159.117,US,United States,AS398324,"Censys, Inc."
+1,66.132.159.118,US,United States,AS398324,"Censys, Inc."
+1,69.5.169.35,DE,Germany,AS25369,Hydra Communications Ltd
+1,69.5.169.46,DE,Germany,AS25369,Hydra Communications Ltd
+1,69.5.169.72,DE,Germany,AS25369,Hydra Communications Ltd
+1,69.5.169.100,DE,Germany,AS25369,Hydra Communications Ltd
+1,69.5.169.165,DE,Germany,AS25369,Hydra Communications Ltd
+1,77.90.185.14,DE,Germany,AS213388,Iic Rail Limited
+1,77.109.54.221,UA,Ukraine,AS42396,PJSC Telesystems of Ukraine
+1,85.217.140.8,FR,France,AS209334,Modat B.V.
+1,85.217.140.12,FR,France,AS209334,Modat B.V.
+1,85.217.140.46,FR,France,AS209334,Modat B.V.
+1,86.38.187.63,LT,Lithuania,AS25369,Hydra Communications Ltd
+1,89.125.124.157,GB,United Kingdom,AS57043,Hostkey B.v.
+1,91.196.152.6,FR,France,AS213412,ONYPHE SAS
+1,91.196.152.88,FR,France,AS213412,ONYPHE SAS
+1,91.231.89.20,FR,France,AS213412,ONYPHE SAS
+1,91.231.89.23,FR,France,AS213412,ONYPHE SAS
+1,91.231.89.97,FR,France,AS213412,ONYPHE SAS
+1,91.231.89.130,FR,France,AS213412,ONYPHE SAS
+1,94.231.206.6,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.15,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.104,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.153,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.200,CN,China,AS213412,ONYPHE SAS
+1,94.231.206.203,CN,China,AS213412,ONYPHE SAS
+1,108.211.136.147,US,United States,AS7018,"AT&T Enterprises, LLC"
+1,111.26.6.111,CN,China,AS134810,China Mobile Group JiLin communications corporation
+1,121.180.203.98,KR,South Korea,AS4766,Korea Telecom
+1,134.138.54.49,US,United States,AS8075,Microsoft Corporation
+1,147.185.132.147,US,United States,AS396982,Google LLC
+1,162.216.149.181,US,United States,AS396982,Google LLC
+1,162.216.149.207,US,United States,AS396982,Google LLC
+1,164.92.117.229,US,United States,AS14061,"DigitalOcean, LLC"
+1,165.232.174.146,SG,Singapore,AS14061,"DigitalOcean, LLC"
+1,168.107.20.21,KR,South Korea,AS31898,Oracle Corporation
+1,172.184.211.64,US,United States,AS8075,Microsoft Corporation
+1,172.208.154.21,US,United States,AS8075,Microsoft Corporation
+1,185.191.236.38,CH,Switzerland,AS264617,GRUPO PANAGLOBAL 15 S.A
+1,185.223.235.24,NL,The Netherlands,AS25369,Hydra Communications Ltd
+1,185.242.226.18,US,United States,AS202425,IP Volume inc
+1,188.166.71.161,NL,The Netherlands,AS14061,"DigitalOcean, LLC"
+1,193.32.209.229,GB,United Kingdom,AS25369,Hydra Communications Ltd
+1,198.235.24.203,US,United States,AS396982,Google LLC
+1,203.55.131.3,US,United States,AS32475,Internap Holding LLC
+1,205.210.31.170,US,United States,AS396982,Google LLC
+1,216.25.90.117,US,United States,AS396982,Google LLC
+1,216.226.76.120,US,United States,AS50219,Valence Technology Co.
+1,216.226.77.123,US,United States,AS50219,Valence Technology Co.
+1,216.226.77.133,US,United States,AS50219,Valence Technology Co.
+1,216.226.78.30,US,United States,AS50219,Valence Technology Co.
+1,216.226.78.130,US,United States,AS50219,Valence Technology Co.
+1,216.241.131.211,CY,Cyprus,AS35432,Cablenet Communication Systems plc
