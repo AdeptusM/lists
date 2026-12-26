@@ -27,10 +27,8 @@
 - web_user_agents_monthly.csv = rolling 30-day list of User-Agents seen by the lab Web honeypot, same CSV format. Updated weekly
 - web_exploit_probes_list.csv = master all-time list of exploit, SSRF, file inclusion and injection probes seen by the lab Web honeypot, in CSV format (count,method,category,path,payload,unique_ips), sorted by count descending. count = HTTP requests. payload = decoded query string and/or request body snippet (up to 300 characters each); submitted credential values are replaced with <REDACTED>. Categories are assigned by automated rules. Updated monthly
 - web_exploit_probes_monthly.csv = rolling 30-day list of exploit, SSRF, file inclusion and injection probes, same CSV format. Updated weekly
-- Web lists contain only data from the current lab Web honeypot; the historical Web archives below are kept unchanged and are not merged into these CSVs. The honeypot's own public IP address and hostname are replaced with <HONEYPOT_IP> and <HONEYPOT_HOST>; Host headers are not published
-- Note: web_bad_url_details_list.txt and web_bad_url_sources_list.txt are frozen historical Web archives; the current Web feeds are the web_*.csv files above
+- Web lists contain only data from the current lab Web honeypot. The honeypot's own public IP address and hostname are replaced with <HONEYPOT_IP> and <HONEYPOT_HOST>; Host headers are not published
+- Note: web_bad_url_details_list.txt and web_bad_url_sources_list.txt were archived and replaced by the CSV files above (web_*.csv)
 <!-- web-honeypot-feeds:end -->
-- web_bad_url_details_list.txt = frozen historical archive of details of bad urls presented (no longer updated)
-- web_bad_url_sources_list.txt = frozen historical archive of the source ips which presented bad urls (no longer updated)
 
 This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com
