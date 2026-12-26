@@ -18,7 +18,19 @@
 - ssh_pubkey_fingerprints_list.csv = master all-time list of SSH public-key fingerprints offered by clients to the lab SSH honeypot, in CSV format (count,fingerprint,key_type,top_username), sorted by count descending. fingerprint = MD5 fingerprint of the offered key. count = public-key login attempts; each attempt is logged twice by the honeypot and is counted once. top_username = the username most often used with that key. Updated monthly
 - ssh_pubkey_fingerprints_monthly.csv = rolling 30-day list of SSH public-key fingerprints, same CSV format. Updated weekly
 - All lists exclude private/LAN, loopback and lab test-probe traffic, and blank values. Captured strings are otherwise kept as logged, except that the honeypot's own public IP address is replaced with <HONEYPOT_IP> wherever it appears inside a captured string
-- web_bad_url_details_list.txt = this lists details of bad urls presented
-- web_bad_url_sources_list.txt = this lists the details of the source ips which presented bad urls
+<!-- web-honeypot-feeds:start -->
+- web_bad_sources_list.csv = master all-time list of source IPs seen by the lab Web honeypot, in CSV format (count,ip,country_code,country_name,asn,as_org,sessions,classification), sorted by count descending, then IP. count = HTTP requests; sessions = Web sessions. country_code, country_name, asn and as_org come from MaxMind GeoLite2 (blank if unknown). classification = the most common visitor classification for that IP (unknown, human, scanner or ai_agent). Updated monthly
+- web_bad_sources_monthly.csv = rolling 30-day list of source IPs seen by the lab Web honeypot, same CSV format. Updated weekly
+- web_bad_paths_list.csv = master all-time list of paths requested from the lab Web honeypot, in CSV format (count,method,path,unique_ips), sorted by count descending. count = HTTP requests; unique_ips = distinct source IPs. Query strings are not included in this list. Updated monthly
+- web_bad_paths_monthly.csv = rolling 30-day list of paths requested from the lab Web honeypot, same CSV format. Updated weekly
+- web_user_agents_list.csv = master all-time list of User-Agent strings announced to the lab Web honeypot, in CSV format (count,user_agent,sessions), sorted by count descending. count = HTTP requests; sessions = Web sessions using that User-Agent. Blank User-Agents are excluded. Updated monthly
+- web_user_agents_monthly.csv = rolling 30-day list of User-Agents seen by the lab Web honeypot, same CSV format. Updated weekly
+- web_exploit_probes_list.csv = master all-time list of exploit, SSRF, file inclusion and injection probes seen by the lab Web honeypot, in CSV format (count,method,category,path,payload,unique_ips), sorted by count descending. count = HTTP requests. payload = decoded query string and/or request body snippet (up to 300 characters each); submitted credential values are replaced with <REDACTED>. Categories are assigned by automated rules. Updated monthly
+- web_exploit_probes_monthly.csv = rolling 30-day list of exploit, SSRF, file inclusion and injection probes, same CSV format. Updated weekly
+- Web lists contain only data from the current lab Web honeypot; the historical Web archives below are kept unchanged and are not merged into these CSVs. The honeypot's own public IP address and hostname are replaced with <HONEYPOT_IP> and <HONEYPOT_HOST>; Host headers are not published
+- Note: web_bad_url_details_list.txt and web_bad_url_sources_list.txt are frozen historical Web archives; the current Web feeds are the web_*.csv files above
+<!-- web-honeypot-feeds:end -->
+- web_bad_url_details_list.txt = frozen historical archive of details of bad urls presented (no longer updated)
+- web_bad_url_sources_list.txt = frozen historical archive of the source ips which presented bad urls (no longer updated)
 
 This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com
