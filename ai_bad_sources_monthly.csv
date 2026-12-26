@@ -1,0 +1,567 @@
+count,ip,country_code,country_name,asn,as_org,services,classification
+2455,130.12.182.5,SI,Slovenia,AS197769,VPS Dedicated LLC,AI Tarpit,ai_agent
+744,78.174.210.99,TR,Türkiye,AS9121,Turk Telekom,LM Studio;Ollama;vLLM,inference_probe
+304,192.53.122.11,CA,Canada,AS63949,Akamai Connected Cloud,AI Tarpit,tarpit_trap
+120,185.242.3.103,NL,The Netherlands,AS218063,Raihan Fauzan Hakim,Gradio;vLLM,inference_probe
+93,198.200.42.124,US,United States,AS54600,PEG TECH INC,LM Studio,inference_probe
+83,96.62.217.2,US,United States,AS62164,Heymman Servers Corporation,Gradio;vLLM,inference_probe
+82,31.59.107.10,CO,Colombia,AS396356,Latitude.sh,Gradio;LM Studio;Ollama;vLLM,inference_probe
+80,130.210.17.176,IN,India,AS31898,Oracle Corporation,Ollama,inference_probe
+73,115.193.46.33,CN,China,AS4134,Chinanet,ComfyUI;Gradio;LM Studio;Ollama;vLLM,inference_probe
+65,93.123.109.214,BG,Bulgaria,AS48090,Techoff Srv Limited,AI Tarpit;vLLM,tarpit_trap
+63,43.153.230.246,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",ComfyUI;Ollama,inference_probe
+58,69.63.208.129,US,United States,AS906,DMIT Cloud Services,AI Tarpit;ComfyUI;LM Studio,ai_agent
+53,161.120.186.93,CN,China,AS132203,"Tencent Building, Kejizhongyi Avenue",ComfyUI,inference_probe
+34,45.138.12.32,LT,Lithuania,AS218785,Tc Datacenter Limited,vLLM,inference_probe
+34,46.151.178.14,NL,The Netherlands,AS211443,Sino Worldwide Trading Limited,AI Tarpit;ComfyUI;Ollama;vLLM,ai_agent
+34,206.187.193.83,US,United States,AS402506,Zenixcloud,ComfyUI,inference_probe
+30,43.251.226.151,HK,Hong Kong,AS401701,cognetcloud INC,ComfyUI,inference_probe
+30,167.172.175.48,DE,Germany,AS14061,"DigitalOcean, LLC",ComfyUI;LM Studio,inference_probe
+25,31.59.107.6,CO,Colombia,AS396356,Latitude.sh,vLLM,inference_probe
+24,47.250.234.172,MY,Malaysia,AS45102,"Alibaba (US) Technology Co., Ltd.",ComfyUI;Gradio;Ollama;vLLM,inference_probe
+24,51.38.189.193,FR,France,AS16276,OVH SAS,LM Studio,inference_probe
+23,38.166.157.114,VE,Venezuela,AS61461,Airtek Solutions C.A.,vLLM,inference_probe
+23,183.207.45.113,CN,China,AS9808,"China Mobile Communications Group Co., Ltd.",AI Tarpit,ai_agent
+21,149.245.196.34,DE,Germany,AS51396,Pfcloud UG (haftungsbeschrankt),AI Tarpit;LM Studio;vLLM,ai_agent
+20,31.22.111.123,US,United States,AS215355,Alice Networks Ltd,ComfyUI,inference_probe
+16,5.178.3.101,AZ,Azerbaijan,AS50053,Anton Levin,Ollama,inference_probe
+16,104.28.209.91,YE,Yemen,AS13335,"Cloudflare, Inc.",vLLM,inference_probe
+15,198.84.113.231,US,United States,AS36352,HostPapa,ComfyUI;Gradio,inference_probe
+15,202.112.47.54,CN,China,AS4538,China Education and Research Network Center,Ollama,inference_probe
+14,69.5.169.85,DE,Germany,AS25369,Hydra Communications Ltd,AI Tarpit;vLLM,ai_agent
+14,69.5.169.111,DE,Germany,AS25369,Hydra Communications Ltd,AI Tarpit;LM Studio,ai_agent
+14,179.24.254.139,UY,Uruguay,AS6057,Administracion Nacional de Telecomunicaciones,vLLM,inference_probe
+13,193.201.9.22,HK,Hong Kong,AS44559,It Hostline Ltd,ComfyUI,inference_probe
+12,146.70.144.48,PL,Poland,AS9009,M247 Europe SRL,vLLM,inference_probe
+11,23.231.55.164,US,United States,AS62904,Eonix Corporation,LM Studio,inference_probe
+11,92.118.39.160,RO,Romania,AS47890,Unmanaged Ltd,ComfyUI,inference_probe
+11,155.254.105.23,HK,Hong Kong,AS38136,Akari Networks,LM Studio,inference_probe
+10,18.116.101.220,US,United States,AS16509,"Amazon.com, Inc.",Gradio;vLLM,inference_probe
+10,35.210.7.122,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+10,35.210.27.64,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+10,35.210.49.36,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+10,35.210.122.87,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+10,35.210.140.168,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+10,35.210.183.159,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+10,80.82.77.139,NL,The Netherlands,AS202425,IP Volume inc,Ollama,inference_probe
+9,35.210.238.150,BE,Belgium,AS15169,Google LLC,AI Tarpit;vLLM,ai_agent
+9,85.113.196.11,RU,Russia,AS12389,Rostelecom,ComfyUI,inference_probe
+9,114.80.41.216,CN,China,AS4811,China Telecom (Group),AI Tarpit,ai_agent
+8,18.218.118.203,US,United States,AS16509,"Amazon.com, Inc.",Gradio;Ollama;vLLM,inference_probe
+8,35.206.139.23,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.70.39,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.78.221,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.80.231,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.106.159,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.143.149,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.172.21,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.198.165,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.219.60,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.244.127,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,35.210.253.236,BE,Belgium,AS15169,Google LLC,AI Tarpit,ai_agent
+8,69.5.169.118,DE,Germany,AS25369,Hydra Communications Ltd,LM Studio,inference_probe
+8,140.233.166.215,NL,The Netherlands,AS60781,LeaseWeb Netherlands B.V.,ComfyUI,inference_probe
+8,156.229.16.142,RU,Russia,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,vLLM,inference_probe
+8,170.23.97.50,US,United States,AS7979,"Servers.com, Inc.",ComfyUI,inference_probe
+8,182.150.122.3,CN,China,AS4134,Chinanet,ComfyUI,inference_probe
+8,194.88.98.108,DE,Germany,AS25369,Hydra Communications Ltd,AI Tarpit,ai_agent
+7,2.57.17.112,GB,United Kingdom,AS25369,Hydra Communications Ltd,AI Tarpit,ai_agent
+7,31.59.107.16,CO,Colombia,AS396356,Latitude.sh,vLLM,inference_probe
+7,66.132.224.242,US,United States,AS398324,"Censys, Inc.",vLLM,inference_probe
+7,69.5.169.5,DE,Germany,AS25369,Hydra Communications Ltd,AI Tarpit,ai_agent
+7,69.5.169.10,DE,Germany,AS25369,Hydra Communications Ltd,AI Tarpit,ai_agent
+7,69.5.169.12,DE,Germany,AS25369,Hydra Communications Ltd,LM Studio,inference_probe
+7,69.5.169.16,DE,Germany,AS25369,Hydra Communications Ltd,Gradio,inference_probe
+7,69.5.169.49,DE,Germany,AS25369,Hydra Communications Ltd,vLLM,inference_probe
+7,69.5.169.71,DE,Germany,AS25369,Hydra Communications Ltd,LM Studio,inference_probe
+7,69.5.169.89,DE,Germany,AS25369,Hydra Communications Ltd,vLLM,inference_probe
+7,69.5.169.104,DE,Germany,AS25369,Hydra Communications Ltd,AI Tarpit,ai_agent
+7,69.5.169.124,DE,Germany,AS25369,Hydra Communications Ltd,LM Studio,inference_probe
+7,69.5.169.213,DE,Germany,AS25369,Hydra Communications Ltd,AI Tarpit,ai_agent
+7,89.37.172.141,GB,United Kingdom,AS25369,Hydra Communications Ltd,vLLM,inference_probe
+7,167.94.146.48,US,United States,AS398705,"Censys, Inc.",vLLM,inference_probe
+7,167.94.146.57,US,United States,AS398705,"Censys, Inc.",vLLM,inference_probe
+7,192.42.116.68,NL,The Netherlands,AS215125,Church of Cyberology,ComfyUI,inference_probe
+7,194.88.98.87,DE,Germany,AS25369,Hydra Communications Ltd,vLLM,inference_probe
+7,194.88.98.88,DE,Germany,AS25369,Hydra Communications Ltd,vLLM,inference_probe
+7,194.88.98.101,DE,Germany,AS25369,Hydra Communications Ltd,AI Tarpit,ai_agent
+6,23.184.48.236,US,United States,AS40663,IncogNet LLC,ComfyUI,inference_probe
+6,45.61.187.99,US,United States,AS53667,FranTech Solutions,ComfyUI,inference_probe
+6,66.132.195.223,US,United States,AS398324,"Censys, Inc.",vLLM,inference_probe
+6,82.152.18.169,GB,United Kingdom,AS206300,YUNYOO LTD,ComfyUI,inference_probe
+6,104.28.216.88,US,United States,AS13335,"Cloudflare, Inc.",vLLM,inference_probe
+6,154.31.159.91,US,United States,AS8796,FASTNET DATA INC,ComfyUI,inference_probe
+6,159.89.31.24,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit;LM Studio,ai_agent
+6,165.154.138.79,DE,Germany,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ollama,inference_probe
+6,165.154.163.10,US,United States,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ollama,inference_probe
+5,3.129.187.38,US,United States,AS16509,"Amazon.com, Inc.",Gradio;Ollama;vLLM,inference_probe
+5,31.59.107.18,CO,Colombia,AS396356,Latitude.sh,vLLM,inference_probe
+5,34.239.14.105,US,United States,AS14618,"Amazon.com, Inc.",AI Tarpit;Gradio;LM Studio;vLLM,ai_agent
+5,52.72.35.20,US,United States,AS14618,"Amazon.com, Inc.",AI Tarpit;Gradio;LM Studio;vLLM,ai_agent
+5,66.132.195.94,US,United States,AS398324,"Censys, Inc.",vLLM,inference_probe
+5,98.95.24.227,US,United States,AS14618,"Amazon.com, Inc.",AI Tarpit;LM Studio;vLLM,ai_agent
+5,104.28.249.213,KR,South Korea,AS13335,"Cloudflare, Inc.",ComfyUI,inference_probe
+5,106.75.24.129,CN,China,AS9808,"China Mobile Communications Group Co., Ltd.",vLLM,inference_probe
+5,125.167.118.134,ID,Indonesia,AS7713,PT Telekomunikasi Indonesia,LM Studio,inference_probe
+5,165.154.172.87,US,United States,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,LM Studio,inference_probe
+5,165.227.173.100,DE,Germany,AS14061,"DigitalOcean, LLC",Ollama,inference_probe
+5,184.192.116.155,US,United States,AS14618,"Amazon.com, Inc.",ComfyUI;Gradio;LM Studio;Ollama;vLLM,inference_probe
+5,185.12.59.118,NO,Norway,AS50304,Blix Solutions AS,vLLM,inference_probe
+4,3.234.81.250,US,United States,AS14618,"Amazon.com, Inc.",AI Tarpit;Ollama,ai_agent
+4,31.59.107.9,CO,Colombia,AS396356,Latitude.sh,vLLM,inference_probe
+4,35.210.185.30,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+4,43.134.91.35,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+4,45.156.129.90,PT,Portugal,AS211680,"Sistemas Informaticos, S.A.",AI Tarpit,ai_agent
+4,66.132.172.137,US,United States,AS398324,"Censys, Inc.",LM Studio,inference_probe
+4,66.132.172.221,US,United States,AS398324,"Censys, Inc.",LM Studio,inference_probe
+4,66.132.195.53,US,United States,AS398324,"Censys, Inc.",LM Studio,inference_probe
+4,66.132.195.235,US,United States,AS398324,"Censys, Inc.",LM Studio,inference_probe
+4,71.6.199.23,US,United States,AS10439,"CariNet, Inc.",ComfyUI;LM Studio,inference_probe
+4,104.223.50.72,US,United States,AS36352,HostPapa,ComfyUI,inference_probe
+4,154.197.56.163,SC,Seychelles,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ollama;vLLM,inference_probe
+4,164.92.241.119,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit;vLLM,ai_agent
+4,167.94.146.63,US,United States,AS398705,"Censys, Inc.",LM Studio,inference_probe
+3,34.199.233.230,US,United States,AS14618,"Amazon.com, Inc.",AI Tarpit;ComfyUI,ai_agent
+3,45.156.87.130,NL,The Netherlands,AS197170,TechTies Inc.,AI Tarpit;Ollama,ai_agent
+3,66.132.195.57,US,United States,AS398324,"Censys, Inc.",LM Studio,inference_probe
+3,89.39.107.190,NL,The Netherlands,AS49981,WorldStream B.V.,vLLM,inference_probe
+3,104.248.37.165,DE,Germany,AS14061,"DigitalOcean, LLC",LM Studio,inference_probe
+3,109.105.210.52,PT,Portugal,AS21859,Zenlayer Inc,LM Studio,inference_probe
+3,116.71.164.20,PK,Pakistan,AS56167,Plot No 181-186 Street,LM Studio,inference_probe
+3,116.71.183.44,PK,Pakistan,AS56167,Plot No 181-186 Street,LM Studio,inference_probe
+3,138.68.109.195,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit;LM Studio,ai_agent
+3,142.93.174.145,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit;Ollama,ai_agent
+3,149.245.193.56,DE,Germany,AS197769,VPS Dedicated LLC,ComfyUI,inference_probe
+3,152.89.168.228,IT,Italy,AS212271,Lumanex Srl,AI Tarpit,ai_agent
+3,161.35.207.200,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit;LM Studio,ai_agent
+3,172.110.223.181,PH,Philippines,AS47154,Husam A. H. Hijazi,AI Tarpit,ai_agent
+3,179.43.166.202,CH,Switzerland,AS51852,Private Layer INC,ComfyUI;LM Studio,inference_probe
+3,183.9.129.76,CN,China,AS4134,Chinanet,ComfyUI,inference_probe
+3,183.204.62.122,CN,China,AS9808,"China Mobile Communications Group Co., Ltd.",ComfyUI;LM Studio,inference_probe
+3,183.204.62.123,CN,China,AS9808,"China Mobile Communications Group Co., Ltd.",ComfyUI;LM Studio;vLLM,inference_probe
+3,183.204.62.124,CN,China,AS9808,"China Mobile Communications Group Co., Ltd.",LM Studio;vLLM,inference_probe
+3,183.204.62.125,CN,China,AS9808,"China Mobile Communications Group Co., Ltd.",ComfyUI;LM Studio;vLLM,inference_probe
+3,184.197.4.176,US,United States,AS14618,"Amazon.com, Inc.",ComfyUI;vLLM,inference_probe
+3,185.13.159.240,DE,Germany,AS44486,SYNLINQ,ComfyUI,inference_probe
+3,185.13.159.241,DE,Germany,AS44486,SYNLINQ,ComfyUI,inference_probe
+3,185.100.87.24,RO,Romania,AS200651,FlokiNET ehf,vLLM,inference_probe
+3,185.180.141.37,PT,Portugal,AS21859,Zenlayer Inc,vLLM,inference_probe
+3,185.226.93.242,TR,Türkiye,AS205196,Big Core LLC,AI Tarpit,ai_agent
+3,186.1.176.32,CO,Colombia,AS27837,Dialnet de Colombia S.A. E.S.P.,ComfyUI,inference_probe
+3,193.32.248.227,DE,Germany,AS39351,31173 Services AB,ComfyUI,inference_probe
+3,221.239.114.20,CN,China,AS17638,ASN for TIANJIN Provincial Net of CT,LM Studio,inference_probe
+2,8.211.149.255,JP,Japan,AS45102,"Alibaba (US) Technology Co., Ltd.",LM Studio,inference_probe
+2,8.216.6.154,JP,Japan,AS45102,"Alibaba (US) Technology Co., Ltd.",vLLM,inference_probe
+2,31.97.166.18,BR,Brazil,AS47583,Hostinger Operations UAB,ComfyUI,inference_probe
+2,34.77.25.245,BE,Belgium,AS396982,Google LLC,AI Tarpit;LM Studio,ai_agent
+2,34.77.125.222,BE,Belgium,AS396982,Google LLC,AI Tarpit,ai_agent
+2,34.77.191.221,BE,Belgium,AS396982,Google LLC,AI Tarpit;Ollama,ai_agent
+2,35.210.73.217,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+2,35.210.104.233,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+2,35.210.133.236,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+2,35.210.138.95,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+2,35.210.238.60,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+2,38.225.2.246,SE,Sweden,AS49770,Internetport Sweden AB,LM Studio,inference_probe
+2,42.49.180.111,CN,China,AS4837,CHINA UNICOM China169 Backbone,vLLM,inference_probe
+2,43.153.74.75,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+2,43.159.62.129,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+2,43.161.234.148,HK,Hong Kong,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+2,44.210.73.163,US,United States,AS14618,"Amazon.com, Inc.",ComfyUI;Gradio,inference_probe
+2,45.79.181.223,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+2,45.150.177.211,DE,Germany,AS204646,web2objects GmbH,LM Studio,inference_probe
+2,45.151.163.47,DE,Germany,AS50495,web2objects GmbH,LM Studio,inference_probe
+2,45.156.129.57,PT,Portugal,AS211680,"Sistemas Informaticos, S.A.",vLLM,inference_probe
+2,47.84.200.188,SG,Singapore,AS45102,"Alibaba (US) Technology Co., Ltd.",AI Tarpit,ai_agent
+2,47.250.83.92,MY,Malaysia,AS45102,"Alibaba (US) Technology Co., Ltd.",AI Tarpit,ai_agent
+2,47.250.131.49,MY,Malaysia,AS45102,"Alibaba (US) Technology Co., Ltd.",ComfyUI,inference_probe
+2,47.250.175.234,MY,Malaysia,AS45102,"Alibaba (US) Technology Co., Ltd.",vLLM,inference_probe
+2,47.254.46.95,US,United States,AS45102,"Alibaba (US) Technology Co., Ltd.",LM Studio,inference_probe
+2,47.254.151.194,DE,Germany,AS45102,"Alibaba (US) Technology Co., Ltd.",ComfyUI,inference_probe
+2,49.51.180.2,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+2,49.77.53.45,CN,China,AS4134,Chinanet,ComfyUI,inference_probe
+2,52.71.164.41,US,United States,AS14618,"Amazon.com, Inc.",LM Studio,inference_probe
+2,62.210.193.121,FR,France,AS12876,Scaleway SAS,ComfyUI,inference_probe
+2,64.23.188.186,US,United States,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,64.137.14.136,SE,Sweden,AS212238,Datacamp Limited,AI Tarpit,tarpit_trap
+2,64.188.92.220,DE,Germany,AS213877,U1 Digital Services Ltd,ComfyUI,inference_probe
+2,65.49.1.24,US,United States,AS6939,Hurricane Electric LLC,vLLM,inference_probe
+2,65.49.1.94,US,United States,AS6939,Hurricane Electric LLC,LM Studio;vLLM,inference_probe
+2,65.49.20.67,US,United States,AS6939,Hurricane Electric LLC,Ollama,inference_probe
+2,66.132.159.108,US,United States,AS398324,"Censys, Inc.",vLLM,inference_probe
+2,66.228.62.150,US,United States,AS63949,Akamai Connected Cloud,ComfyUI;vLLM,inference_probe
+2,68.183.230.173,SG,Singapore,AS14061,"DigitalOcean, LLC",Ollama;vLLM,inference_probe
+2,71.6.134.230,US,United States,AS10439,"CariNet, Inc.",vLLM,inference_probe
+2,77.111.245.17,SG,Singapore,AS205016,HERN Labs AB,ComfyUI,inference_probe
+2,77.247.109.97,FR,France,AS61254,ESTOXY OU,AI Tarpit,ai_agent
+2,79.117.25.252,ES,Spain,AS57269,Digi Spain Telecom S.A,ComfyUI,inference_probe
+2,80.94.92.23,RO,Romania,AS47890,Unmanaged Ltd,vLLM,inference_probe
+2,92.113.115.8,PL,Poland,AS20853,eTOP sp. z o.o.,LM Studio,inference_probe
+2,102.220.162.226,SI,Slovenia,AS197769,VPS Dedicated LLC,Gradio,inference_probe
+2,104.28.217.212,KR,South Korea,AS13335,"Cloudflare, Inc.",ComfyUI,inference_probe
+2,104.28.237.136,US,United States,AS13335,"Cloudflare, Inc.",ComfyUI,inference_probe
+2,104.236.193.201,US,United States,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,108.181.22.205,US,United States,AS40676,Psychz Networks,vLLM,inference_probe
+2,112.208.18.101,PH,Philippines,AS9299,Philippine Long Distance Telephone Company,ComfyUI,inference_probe
+2,134.122.122.139,US,United States,AS14061,"DigitalOcean, LLC",LM Studio,inference_probe
+2,138.197.73.242,US,United States,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,138.249.242.144,UA,Ukraine,AS201070,Bondarenko Oksana Volodymyrivna,Ollama,inference_probe
+2,139.59.156.221,DE,Germany,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,145.223.51.166,NL,The Netherlands,AS60781,LeaseWeb Netherlands B.V.,LM Studio,inference_probe
+2,147.182.131.237,US,United States,AS14061,"DigitalOcean, LLC",LM Studio,inference_probe
+2,149.71.36.196,PK,Pakistan,AS138655,Trans World Enterprise Services (Private) Limited,LM Studio,inference_probe
+2,149.245.192.57,DE,Germany,AS197769,VPS Dedicated LLC,AI Tarpit,ai_agent
+2,151.245.151.246,AE,United Arab Emirates,AS393406,"DigitalOcean, LLC",vLLM,inference_probe
+2,157.230.135.95,US,United States,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,157.245.196.243,SG,Singapore,AS14061,"DigitalOcean, LLC",LM Studio;Ollama,inference_probe
+2,159.223.17.150,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit;vLLM,ai_agent
+2,161.120.186.131,CN,China,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+2,164.90.135.179,US,United States,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,164.92.183.179,DE,Germany,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,164.92.228.212,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit;Ollama,ai_agent
+2,165.227.140.47,DE,Germany,AS14061,"DigitalOcean, LLC",Ollama;vLLM,inference_probe
+2,165.227.207.231,US,United States,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,165.232.88.251,NL,The Netherlands,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,167.71.78.217,NL,The Netherlands,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,167.71.137.10,GB,United Kingdom,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,168.144.220.160,IN,India,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,172.234.217.129,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+2,174.96.225.247,US,United States,AS10796,Charter Communications Inc,AI Tarpit,ai_agent
+2,176.65.132.66,NL,The Netherlands,AS197170,TechTies Inc.,AI Tarpit,ai_agent
+2,176.222.6.130,BG,Bulgaria,AS12716,A1 Bulgaria EAD,Ollama,inference_probe
+2,178.128.160.97,GB,United Kingdom,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+2,184.105.139.67,US,United States,AS6939,Hurricane Electric LLC,LM Studio,inference_probe
+2,184.105.139.68,US,United States,AS6939,Hurricane Electric LLC,Ollama,inference_probe
+2,185.226.92.150,TR,Türkiye,AS205196,Big Core LLC,AI Tarpit,ai_agent
+2,188.214.106.54,TW,Taiwan,AS9009,M247 Europe SRL,ComfyUI,inference_probe
+2,188.253.123.25,JP,Japan,AS38136,Akari Networks,LM Studio,inference_probe
+2,198.235.24.70,US,United States,AS396982,Google LLC,LM Studio;vLLM,inference_probe
+2,199.165.159.129,US,United States,AS22168,"The Shadowserver Foundation, Inc.",LM Studio,inference_probe
+2,199.165.159.217,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+2,199.165.159.218,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+2,201.79.1.172,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit,ai_agent
+2,204.188.251.68,US,United States,AS46844,Sharktech,vLLM,inference_probe
+2,204.188.251.69,US,United States,AS46844,Sharktech,vLLM,inference_probe
+2,204.188.251.70,US,United States,AS46844,Sharktech,vLLM,inference_probe
+2,206.81.26.231,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit;Ollama,ai_agent
+2,216.226.77.10,US,United States,AS50219,Valence Technology Co.,LM Studio,inference_probe
+1,2.57.17.107,GB,United Kingdom,AS25369,Hydra Communications Ltd,LM Studio,inference_probe
+1,3.25.147.189,AU,Australia,AS16509,"Amazon.com, Inc.",AI Tarpit,ai_agent
+1,3.85.20.230,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,4.150.188.161,US,United States,AS8075,Microsoft Corporation,vLLM,inference_probe
+1,5.111.141.241,SA,Saudi Arabia,AS35819,"Etihad Etisalat, a joint stock company",LM Studio,inference_probe
+1,13.140.249.77,JP,Japan,AS141995,Contabo Asia Private Limited,ComfyUI,inference_probe
+1,13.218.245.57,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,18.97.5.19,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,18.97.5.108,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,23.108.41.70,US,United States,AS393886,"Leaseweb USA, Inc.",vLLM,inference_probe
+1,23.185.208.40,US,United States,AS38136,Akari Networks,LM Studio,inference_probe
+1,23.185.208.42,US,United States,AS38136,Akari Networks,LM Studio,inference_probe
+1,23.185.208.43,US,United States,AS38136,Akari Networks,LM Studio,inference_probe
+1,23.185.208.44,US,United States,AS38136,Akari Networks,LM Studio,inference_probe
+1,23.238.41.124,US,United States,AS206533,CentrixNodes LLC,vLLM,inference_probe
+1,31.57.91.95,DE,Germany,AS28753,Leaseweb Deutschland GmbH,LM Studio,inference_probe
+1,31.58.23.136,DE,Germany,AS28753,Leaseweb Deutschland GmbH,LM Studio,inference_probe
+1,31.77.248.165,FI,Finland,AS218731,Andris Jakovlevs,vLLM,inference_probe
+1,32.198.100.11,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,32.201.220.29,US,United States,AS14618,"Amazon.com, Inc.",LM Studio,inference_probe
+1,34.62.41.110,BE,Belgium,AS396982,Google LLC,ComfyUI,inference_probe
+1,34.79.60.2,BE,Belgium,AS396982,Google LLC,AI Tarpit,ai_agent
+1,34.140.146.112,BE,Belgium,AS396982,Google LLC,AI Tarpit,ai_agent
+1,34.156.137.115,BE,Belgium,AS396982,Google LLC,AI Tarpit,ai_agent
+1,34.156.152.175,BE,Belgium,AS396982,Google LLC,AI Tarpit,ai_agent
+1,35.195.64.58,BE,Belgium,AS396982,Google LLC,AI Tarpit,ai_agent
+1,35.195.95.63,BE,Belgium,AS396982,Google LLC,AI Tarpit,ai_agent
+1,35.203.211.213,GB,United Kingdom,AS396982,Google LLC,ComfyUI,inference_probe
+1,35.205.108.125,BE,Belgium,AS396982,Google LLC,AI Tarpit,ai_agent
+1,35.206.145.105,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+1,35.206.153.176,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+1,35.210.9.180,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+1,35.210.18.21,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+1,35.210.127.17,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+1,35.210.160.35,BE,Belgium,AS15169,Google LLC,Gradio,inference_probe
+1,35.210.161.103,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+1,35.210.164.173,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+1,35.210.210.121,BE,Belgium,AS15169,Google LLC,vLLM,inference_probe
+1,36.106.167.174,CN,China,AS17638,ASN for TIANJIN Provincial Net of CT,LM Studio,inference_probe
+1,36.231.107.92,TW,Taiwan,AS3462,Data Communication Business Group,LM Studio,inference_probe
+1,37.27.49.121,FI,Finland,AS24940,Hetzner Online GmbH,Ollama,inference_probe
+1,38.64.138.224,US,United States,AS63023,GTHost,vLLM,inference_probe
+1,38.107.226.172,US,United States,AS63023,GTHost,vLLM,inference_probe
+1,38.128.66.21,US,United States,AS63023,GTHost,vLLM,inference_probe
+1,38.225.2.178,SE,Sweden,AS49770,Internetport Sweden AB,LM Studio,inference_probe
+1,38.225.3.211,SE,Sweden,AS49770,Internetport Sweden AB,LM Studio,inference_probe
+1,38.225.14.167,SE,Sweden,AS49770,Internetport Sweden AB,LM Studio,inference_probe
+1,38.225.14.182,SE,Sweden,AS49770,Internetport Sweden AB,LM Studio,inference_probe
+1,43.130.14.245,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.130.16.140,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.130.32.245,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.130.57.46,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.130.67.33,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.130.150.80,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.131.36.84,DE,Germany,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.133.66.51,KR,South Korea,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.133.187.11,JP,Japan,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.133.188.93,JP,Japan,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.133.204.23,JP,Japan,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.133.208.168,JP,Japan,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.133.209.20,JP,Japan,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.134.23.177,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.134.68.29,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.134.236.36,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.153.10.83,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.153.27.244,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.153.67.21,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.153.96.79,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.153.134.235,JP,Japan,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.156.36.169,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.156.79.172,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.157.38.228,DE,Germany,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.157.46.118,DE,Germany,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.157.147.3,BR,Brazil,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.157.148.38,BR,Brazil,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.157.174.69,BR,Brazil,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.159.128.247,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.160.240.216,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.161.233.190,HK,Hong Kong,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.161.251.162,HK,Hong Kong,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.163.112.239,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.164.133.138,KR,South Korea,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.165.4.2,DE,Germany,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.166.134.47,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.166.237.57,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.166.238.12,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.166.244.66,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.167.232.38,JP,Japan,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,43.167.236.228,JP,Japan,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,44.216.114.190,US,United States,AS14618,"Amazon.com, Inc.",Ollama,inference_probe
+1,44.220.185.162,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,44.220.185.210,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,44.220.188.217,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,44.223.35.210,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,45.33.80.243,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,45.77.78.76,US,United States,AS20473,"The Constant Company, LLC",ComfyUI,inference_probe
+1,45.79.149.61,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,45.82.120.78,DE,Germany,AS44486,SYNLINQ,ComfyUI,inference_probe
+1,45.86.51.143,US,United States,AS63023,GTHost,vLLM,inference_probe
+1,45.147.9.57,US,United States,AS213954,Global Transit Systems LLC,ComfyUI,inference_probe
+1,45.147.187.67,DE,Germany,AS204646,web2objects GmbH,LM Studio,inference_probe
+1,45.156.129.102,PT,Portugal,AS211680,"Sistemas Informaticos, S.A.",vLLM,inference_probe
+1,45.156.129.164,PT,Portugal,AS211680,"Sistemas Informaticos, S.A.",Ollama,inference_probe
+1,45.156.129.165,PT,Portugal,AS211680,"Sistemas Informaticos, S.A.",Ollama,inference_probe
+1,45.156.129.166,PT,Portugal,AS211680,"Sistemas Informaticos, S.A.",Ollama,inference_probe
+1,45.156.129.215,PT,Portugal,AS211680,"Sistemas Informaticos, S.A.",vLLM,inference_probe
+1,45.194.92.223,US,United States,AS215925,Vpsvault.host Ltd,vLLM,inference_probe
+1,46.203.196.86,PL,Poland,AS20853,eTOP sp. z o.o.,LM Studio,inference_probe
+1,48.45.48.46,US,United States,AS7922,"Comcast Cable Communications, LLC",vLLM,inference_probe
+1,49.51.52.250,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,49.51.178.45,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,49.51.253.26,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,54.159.48.32,US,United States,AS14618,"Amazon.com, Inc.",Ollama,inference_probe
+1,54.227.212.105,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,58.19.141.151,CN,China,AS4837,CHINA UNICOM China169 Backbone,LM Studio,inference_probe
+1,62.16.46.87,RU,Russia,AS15640,MTS PJSC,LM Studio,inference_probe
+1,64.83.79.97,US,United States,AS30088,GTHost,vLLM,inference_probe
+1,64.137.14.156,SE,Sweden,AS212238,Datacamp Limited,LM Studio,inference_probe
+1,64.137.18.59,SE,Sweden,AS212238,Datacamp Limited,LM Studio,inference_probe
+1,64.137.101.77,SE,Sweden,AS212238,Datacamp Limited,LM Studio,inference_probe
+1,64.226.120.54,DE,Germany,AS14061,"DigitalOcean, LLC",LM Studio,inference_probe
+1,65.49.1.30,US,United States,AS6939,Hurricane Electric LLC,vLLM,inference_probe
+1,65.49.1.66,US,United States,AS6939,Hurricane Electric LLC,Ollama,inference_probe
+1,65.49.1.69,US,United States,AS6939,Hurricane Electric LLC,Ollama,inference_probe
+1,65.49.1.102,US,United States,AS6939,Hurricane Electric LLC,LM Studio,inference_probe
+1,65.49.1.104,US,United States,AS6939,Hurricane Electric LLC,vLLM,inference_probe
+1,65.49.1.106,US,United States,AS6939,Hurricane Electric LLC,vLLM,inference_probe
+1,65.49.1.232,US,United States,AS6939,Hurricane Electric LLC,Ollama,inference_probe
+1,65.49.1.238,US,United States,AS6939,Hurricane Electric LLC,Ollama,inference_probe
+1,66.78.1.240,US,United States,AS21769,Colocation America Corporation,ComfyUI,inference_probe
+1,66.78.2.87,US,United States,AS21769,Colocation America Corporation,ComfyUI,inference_probe
+1,66.78.3.105,US,United States,AS21769,Colocation America Corporation,ComfyUI,inference_probe
+1,66.228.40.100,US,United States,AS63949,Akamai Connected Cloud,ComfyUI,inference_probe
+1,66.228.53.157,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,67.220.95.197,US,United States,AS63023,GTHost,vLLM,inference_probe
+1,77.67.26.116,US,United States,AS25369,Hydra Communications Ltd,LM Studio,inference_probe
+1,78.105.114.134,CO,Colombia,AS212238,Datacamp Limited,vLLM,inference_probe
+1,81.19.219.247,GB,United Kingdom,AS25369,Hydra Communications Ltd,LM Studio,inference_probe
+1,82.25.224.116,PL,Poland,AS62005,BlueVPS OU,LM Studio,inference_probe
+1,82.26.222.63,PL,Poland,AS62005,BlueVPS OU,LM Studio,inference_probe
+1,82.26.222.150,PL,Poland,AS62005,BlueVPS OU,LM Studio,inference_probe
+1,82.26.222.248,PL,Poland,AS62005,BlueVPS OU,LM Studio,inference_probe
+1,82.29.227.18,PL,Poland,AS62005,BlueVPS OU,LM Studio,inference_probe
+1,85.217.149.1,CA,Canada,AS209334,Modat B.V.,vLLM,inference_probe
+1,85.217.149.2,CA,Canada,AS209334,Modat B.V.,vLLM,inference_probe
+1,85.217.149.7,CA,Canada,AS209334,Modat B.V.,vLLM,inference_probe
+1,85.217.149.54,CA,Canada,AS209334,Modat B.V.,vLLM,inference_probe
+1,86.38.187.130,LT,Lithuania,AS25369,Hydra Communications Ltd,Gradio,inference_probe
+1,87.236.176.13,GB,United Kingdom,AS211298,Driftnet Ltd,LM Studio,inference_probe
+1,87.236.176.20,GB,United Kingdom,AS211298,Driftnet Ltd,ComfyUI,inference_probe
+1,87.236.176.180,GB,United Kingdom,AS211298,Driftnet Ltd,vLLM,inference_probe
+1,87.252.126.74,BH,Bahrain,AS35729,ViaCloud WLL,LM Studio,inference_probe
+1,91.196.152.210,FR,France,AS213412,ONYPHE SAS,vLLM,inference_probe
+1,91.196.152.214,FR,France,AS213412,ONYPHE SAS,vLLM,inference_probe
+1,91.196.152.225,FR,France,AS213412,ONYPHE SAS,ComfyUI,inference_probe
+1,91.230.168.77,US,United States,AS213412,ONYPHE SAS,vLLM,inference_probe
+1,91.231.89.199,FR,France,AS213412,ONYPHE SAS,ComfyUI,inference_probe
+1,92.113.115.183,PL,Poland,AS20853,eTOP sp. z o.o.,LM Studio,inference_probe
+1,92.113.119.114,PL,Poland,AS20853,eTOP sp. z o.o.,LM Studio,inference_probe
+1,92.118.205.69,PL,Poland,AS136258,"BrainStorm Network, Inc",LM Studio,inference_probe
+1,93.152.211.14,DE,Germany,AS207043,Dedik Services Limited,vLLM,inference_probe
+1,94.26.0.19,DE,Germany,AS135388,RMP Protection Limited,Gradio,inference_probe
+1,94.231.206.9,CN,China,AS213412,ONYPHE SAS,vLLM,inference_probe
+1,94.231.206.105,CN,China,AS213412,ONYPHE SAS,vLLM,inference_probe
+1,94.231.206.205,CN,China,AS213412,ONYPHE SAS,vLLM,inference_probe
+1,94.231.206.253,CN,China,AS213412,ONYPHE SAS,vLLM,inference_probe
+1,95.31.232.122,RU,Russia,AS8402,PVimpelCom,Ollama,inference_probe
+1,95.163.150.110,US,United States,AS21769,Colocation America Corporation,ComfyUI,inference_probe
+1,98.81.248.171,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,101.33.81.73,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,102.90.125.201,NG,Nigeria,AS29465,MTN NIGERIA Communication limited,LM Studio,inference_probe
+1,103.77.215.228,VN,Vietnam,AS140810,Megacore Technology Company Limited,LM Studio,inference_probe
+1,103.203.57.20,CN,China,AS136180,"Beijing Tiantexin Tech. Co., Ltd.",vLLM,inference_probe
+1,104.166.69.87,US,United States,AS30088,GTHost,vLLM,inference_probe
+1,104.222.187.117,NL,The Netherlands,AS202044,"Getechbrothers, MB",LM Studio,inference_probe
+1,104.233.16.54,DE,Germany,AS202044,"Getechbrothers, MB",LM Studio,inference_probe
+1,104.233.16.89,DE,Germany,AS202044,"Getechbrothers, MB",LM Studio,inference_probe
+1,104.237.145.228,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,104.238.9.8,GB,United Kingdom,AS202044,"Getechbrothers, MB",LM Studio,inference_probe
+1,104.248.158.135,SG,Singapore,AS14061,"DigitalOcean, LLC",AI Tarpit,ai_agent
+1,109.105.209.68,PT,Portugal,AS21859,Zenlayer Inc,vLLM,inference_probe
+1,109.105.209.88,PT,Portugal,AS21859,Zenlayer Inc,vLLM,inference_probe
+1,109.105.210.7,PT,Portugal,AS21859,Zenlayer Inc,vLLM,inference_probe
+1,109.105.210.55,PT,Portugal,AS21859,Zenlayer Inc,LM Studio,inference_probe
+1,111.113.89.242,CN,China,AS4134,Chinanet,LM Studio,inference_probe
+1,117.27.135.83,CN,China,AS133774,Fuzhou,AI Tarpit,ai_agent
+1,117.27.135.84,CN,China,AS133774,Fuzhou,vLLM,inference_probe
+1,117.27.135.89,CN,China,AS133774,Fuzhou,vLLM,inference_probe
+1,118.194.234.14,SG,Singapore,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,AI Tarpit,ai_agent
+1,123.58.196.49,TW,Taiwan,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,AI Tarpit,ai_agent
+1,123.178.210.145,CN,China,AS4134,Chinanet,vLLM,inference_probe
+1,124.88.113.122,CN,China,AS4837,CHINA UNICOM China169 Backbone,vLLM,inference_probe
+1,129.226.146.146,SG,Singapore,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,134.209.235.243,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit,ai_agent
+1,135.233.97.229,US,United States,AS8075,Microsoft Corporation,vLLM,inference_probe
+1,136.0.174.32,US,United States,AS11798,"Ace Data Centers, Inc.",ComfyUI,inference_probe
+1,138.68.90.82,DE,Germany,AS14061,"DigitalOcean, LLC",Ollama,inference_probe
+1,138.124.5.20,CH,Switzerland,AS41745,Ilia Baikov,vLLM,inference_probe
+1,138.186.140.23,MX,Mexico,AS263812,SONDATECH S.A.S.,LM Studio,inference_probe
+1,138.255.110.21,BR,Brazil,AS263966,WORLD WIFI TELECOMUNICACOES LTDA - ME,LM Studio,inference_probe
+1,142.86.135.252,CN,China,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,142.93.166.207,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit,ai_agent
+1,143.198.200.27,SG,Singapore,AS14061,"DigitalOcean, LLC",AI Tarpit,ai_agent
+1,147.78.241.196,DE,Germany,AS43357,Owl Limited,ComfyUI,inference_probe
+1,147.185.132.63,US,United States,AS396982,Google LLC,LM Studio,inference_probe
+1,147.185.132.165,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,147.185.133.90,US,United States,AS396982,Google LLC,LM Studio,inference_probe
+1,147.185.133.153,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,148.72.132.155,US,United States,AS30083,velia.net,vLLM,inference_probe
+1,149.245.193.75,DE,Germany,AS197769,VPS Dedicated LLC,vLLM,inference_probe
+1,149.245.195.63,DE,Germany,AS51396,Pfcloud UG (haftungsbeschrankt),AI Tarpit,ai_agent
+1,150.107.38.251,HK,Hong Kong,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,vLLM,inference_probe
+1,151.243.11.39,AE,United Arab Emirates,AS209630,LLC Vash Kredit Bank,vLLM,inference_probe
+1,151.243.11.106,AE,United Arab Emirates,AS209630,LLC Vash Kredit Bank,vLLM,inference_probe
+1,151.243.11.135,AE,United Arab Emirates,AS209630,LLC Vash Kredit Bank,vLLM,inference_probe
+1,152.32.207.234,US,United States,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,AI Tarpit,ai_agent
+1,152.42.234.128,SG,Singapore,AS14061,"DigitalOcean, LLC",AI Tarpit,ai_agent
+1,155.254.105.6,HK,Hong Kong,AS38136,Akari Networks,LM Studio,inference_probe
+1,155.254.105.10,HK,Hong Kong,AS38136,Akari Networks,LM Studio,inference_probe
+1,155.254.105.22,HK,Hong Kong,AS38136,Akari Networks,LM Studio,inference_probe
+1,155.254.124.85,TW,Taiwan,AS38136,Akari Networks,LM Studio,inference_probe
+1,157.22.17.73,SC,Seychelles,AS213954,Global Transit Systems LLC,ComfyUI,inference_probe
+1,157.230.118.30,DE,Germany,AS14061,"DigitalOcean, LLC",LM Studio,inference_probe
+1,159.223.35.160,SG,Singapore,AS14061,"DigitalOcean, LLC",LM Studio,inference_probe
+1,159.223.105.47,US,United States,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+1,159.223.149.179,US,United States,AS14061,"DigitalOcean, LLC",AI Tarpit,ai_agent
+1,160.119.71.205,SC,Seychelles,AS49870,Alsycon B.V.,vLLM,inference_probe
+1,161.120.171.118,CN,China,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,161.120.172.20,CN,China,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,161.120.178.18,CN,China,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,161.120.181.191,CN,China,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,162.62.213.187,DE,Germany,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,164.92.136.233,DE,Germany,AS14061,"DigitalOcean, LLC",Ollama,inference_probe
+1,164.92.255.178,DE,Germany,AS14061,"DigitalOcean, LLC",Ollama,inference_probe
+1,165.140.240.234,US,United States,AS18450,"WebNX, Inc.",ComfyUI,inference_probe
+1,165.154.129.74,GB,United Kingdom,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,AI Tarpit,ai_agent
+1,165.154.182.182,US,United States,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,AI Tarpit,ai_agent
+1,165.232.121.78,DE,Germany,AS14061,"DigitalOcean, LLC",Ollama,inference_probe
+1,165.245.211.208,DE,Germany,AS14061,"DigitalOcean, LLC",LM Studio,inference_probe
+1,167.172.102.237,DE,Germany,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+1,168.93.220.167,US,United States,AS11798,"Ace Data Centers, Inc.",ComfyUI,inference_probe
+1,168.199.244.155,NL,The Netherlands,AS60781,LeaseWeb Netherlands B.V.,LM Studio,inference_probe
+1,170.64.134.89,AU,Australia,AS14061,"DigitalOcean, LLC",vLLM,inference_probe
+1,170.64.166.144,AU,Australia,AS14061,"DigitalOcean, LLC",Ollama,inference_probe
+1,170.106.165.186,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,170.106.180.139,US,United States,AS132203,"Tencent Building, Kejizhongyi Avenue",AI Tarpit,tarpit_trap
+1,172.84.191.245,NL,The Netherlands,AS7979,"Servers.com, Inc.",LM Studio,inference_probe
+1,172.104.11.51,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,172.105.67.131,DE,Germany,AS63949,Akamai Connected Cloud,LM Studio,inference_probe
+1,172.105.128.11,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,172.105.169.203,AU,Australia,AS63949,Akamai Connected Cloud,LM Studio,inference_probe
+1,172.198.51.4,IN,India,AS8075,Microsoft Corporation,vLLM,inference_probe
+1,172.232.114.20,IN,India,AS63949,Akamai Connected Cloud,LM Studio,inference_probe
+1,172.233.110.93,ES,Spain,AS63949,Akamai Connected Cloud,LM Studio,inference_probe
+1,172.234.217.192,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,172.236.228.115,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,172.236.228.198,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,172.236.228.218,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,172.236.228.224,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,172.236.228.227,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,172.236.228.245,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,172.239.64.155,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,173.255.225.15,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,173.255.225.25,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,179.25.113.150,UY,Uruguay,AS6057,Administracion Nacional de Telecomunicaciones,vLLM,inference_probe
+1,183.88.7.48,TH,Thailand,AS138524,Triple T Broadband Public Company Limited,LM Studio,inference_probe
+1,184.194.41.173,US,United States,AS14618,"Amazon.com, Inc.",vLLM,inference_probe
+1,185.180.141.38,PT,Portugal,AS21859,Zenlayer Inc,vLLM,inference_probe
+1,185.201.161.61,DE,Germany,AS42366,TerraTransit AG,ComfyUI,inference_probe
+1,185.223.235.22,NL,The Netherlands,AS25369,Hydra Communications Ltd,LM Studio,inference_probe
+1,185.226.92.31,TR,Türkiye,AS205196,Big Core LLC,AI Tarpit,ai_agent
+1,185.226.196.18,PT,Portugal,AS21859,Zenlayer Inc,Gradio,inference_probe
+1,185.242.226.87,US,United States,AS202425,IP Volume inc,vLLM,inference_probe
+1,185.247.137.35,GB,United Kingdom,AS211298,Driftnet Ltd,vLLM,inference_probe
+1,188.253.120.98,SG,Singapore,AS38136,Akari Networks,LM Studio,inference_probe
+1,188.253.120.99,SG,Singapore,AS38136,Akari Networks,LM Studio,inference_probe
+1,188.253.120.100,SG,Singapore,AS38136,Akari Networks,LM Studio,inference_probe
+1,188.253.123.21,JP,Japan,AS38136,Akari Networks,LM Studio,inference_probe
+1,188.253.123.22,JP,Japan,AS38136,Akari Networks,LM Studio,inference_probe
+1,190.12.171.25,CL,Chile,AS273019,DIRECTV CHILE TELEVISION LIMITADA,LM Studio,inference_probe
+1,192.155.90.220,US,United States,AS63949,Akamai Connected Cloud,vLLM,inference_probe
+1,193.25.167.191,NL,The Netherlands,AS60781,LeaseWeb Netherlands B.V.,LM Studio,inference_probe
+1,193.142.39.18,US,United States,AS213954,Global Transit Systems LLC,ComfyUI,inference_probe
+1,194.39.33.95,DE,Germany,AS50495,web2objects GmbH,LM Studio,inference_probe
+1,195.178.110.31,BG,Bulgaria,AS48090,Techoff Srv Limited,vLLM,inference_probe
+1,195.184.76.74,US,United States,AS213412,ONYPHE SAS,vLLM,inference_probe
+1,195.184.76.180,US,United States,AS213412,ONYPHE SAS,LM Studio,inference_probe
+1,195.184.76.203,US,United States,AS213412,ONYPHE SAS,LM Studio,inference_probe
+1,198.235.24.92,US,United States,AS396982,Google LLC,LM Studio,inference_probe
+1,198.235.24.103,US,United States,AS396982,Google LLC,LM Studio,inference_probe
+1,198.235.24.153,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,198.235.24.166,US,United States,AS396982,Google LLC,LM Studio,inference_probe
+1,198.235.24.222,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,198.235.24.236,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,199.165.159.25,US,United States,AS22168,"The Shadowserver Foundation, Inc.",LM Studio,inference_probe
+1,199.165.159.27,US,United States,AS22168,"The Shadowserver Foundation, Inc.",LM Studio,inference_probe
+1,199.165.159.33,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+1,199.165.159.35,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+1,199.165.159.40,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+1,199.165.159.57,US,United States,AS22168,"The Shadowserver Foundation, Inc.",LM Studio,inference_probe
+1,199.165.159.58,US,United States,AS22168,"The Shadowserver Foundation, Inc.",LM Studio,inference_probe
+1,199.165.159.73,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+1,199.165.159.77,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+1,199.165.159.80,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+1,199.165.159.121,US,United States,AS22168,"The Shadowserver Foundation, Inc.",LM Studio,inference_probe
+1,199.165.159.122,US,United States,AS22168,"The Shadowserver Foundation, Inc.",LM Studio,inference_probe
+1,199.165.159.219,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+1,199.165.159.220,US,United States,AS22168,"The Shadowserver Foundation, Inc.",vLLM,inference_probe
+1,200.236.230.148,BR,Brazil,AS28649,Desktop Sigmanet Comunicacao Multimidia SA,LM Studio,inference_probe
+1,205.210.31.45,US,United States,AS396982,Google LLC,LM Studio,inference_probe
+1,205.210.31.72,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,205.210.31.238,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,205.210.31.245,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,207.175.76.72,BE,Belgium,AS396982,Google LLC,AI Tarpit,ai_agent
+1,209.38.208.230,DE,Germany,AS14061,"DigitalOcean, LLC",AI Tarpit,ai_agent
+1,209.38.246.217,DE,Germany,AS14061,"DigitalOcean, LLC",LM Studio,inference_probe
+1,212.119.47.216,IL,Israel,AS26548,PureVoltage Hosting Inc.,ComfyUI,inference_probe
+1,213.166.84.58,GB,United Kingdom,AS25369,Hydra Communications Ltd,LM Studio,inference_probe
+1,216.25.90.78,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,216.25.90.123,US,United States,AS396982,Google LLC,vLLM,inference_probe
+1,220.250.11.202,CN,China,AS4837,CHINA UNICOM China169 Backbone,vLLM,inference_probe

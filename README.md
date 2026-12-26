@@ -31,4 +31,16 @@
 - Note: web_bad_url_details_list.txt and web_bad_url_sources_list.txt were archived and replaced by the CSV files above (web_*.csv)
 <!-- web-honeypot-feeds:end -->
 
+<!-- ai-honeypot-feeds:start -->
+- ai_bad_sources_list.csv = master all-time list of external source IPs seen by the lab AI Inference Honeypot, combined with AI Tarpit visitors classified as ai_agent or that engaged a decoy trap, in CSV format (count,ip,country_code,country_name,asn,as_org,services,classification), sorted by count descending, then IP. count = AI Inference Honeypot requests + requests from those qualifying AI Tarpit sessions; ordinary Web-only tarpit visitors are excluded. services = semicolon-separated targeted services (vLLM, LM Studio, Ollama, ComfyUI, Gradio, AI Tarpit). classification = ai_agent if any included tarpit session was classified as ai_agent, otherwise tarpit_trap if the IP engaged a trap, otherwise inference_probe. country_code, country_name, asn and as_org come from MaxMind GeoLite2 (blank if unknown). Updated monthly
+- ai_bad_sources_monthly.csv = rolling 30-day list of AI Inference Honeypot and qualifying AI Tarpit source IPs, same CSV format. Updated weekly
+- ai_targeted_endpoints_list.csv = master all-time list of endpoints requested from the lab AI Inference Honeypot, in CSV format (count,service,method,path,unique_ips), sorted by count descending. count = HTTP requests; unique_ips = distinct source IPs. Query strings and destination hosts are not included. Updated monthly
+- ai_targeted_endpoints_monthly.csv = rolling 30-day list of endpoints requested from the lab AI Inference Honeypot, same CSV format. Updated weekly
+- ai_requested_models_list.csv = master all-time list of models requested from the lab AI Inference Honeypot, in CSV format (count,model,service,probe_type,unique_ips), sorted by count descending. count = HTTP requests naming a model; probe_type = canary for apparently fake or nonexistent model names used to test the service, otherwise standard. Requests without a model are excluded. Updated monthly
+- ai_requested_models_monthly.csv = rolling 30-day list of models requested from the lab AI Inference Honeypot, same CSV format. Updated weekly
+- ai_prompts_and_payloads_list.csv = master all-time list of prompts and request payloads submitted to the lab AI Inference Honeypot, in CSV format (count,service,category,path,model,payload,unique_ips), sorted by count descending. count = HTTP requests with a non-empty body or prompt. payload = extracted prompt, message or request body snippet (up to 300 characters); submitted credential values are replaced with <REDACTED>. Categories are assigned by automated rules. Updated monthly
+- ai_prompts_and_payloads_monthly.csv = rolling 30-day list of prompts and request payloads submitted to the lab AI Inference Honeypot, same CSV format. Updated weekly
+- AI lists exclude internal and test traffic. The honeypot's own public IP address and hostname are replaced with <HONEYPOT_IP> and <HONEYPOT_HOST>; Host headers and decoy credentials are not published
+<!-- ai-honeypot-feeds:end -->
+
 This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com

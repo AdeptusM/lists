@@ -1,0 +1,32 @@
+count,model,service,probe_type,unique_ips
+117,llama3.1:8b,Ollama,standard,6
+110,llama3.1:8b,vLLM,standard,6
+105,llama3.1:8b,LM Studio,standard,8
+101,llama3.2:3b,Ollama,standard,5
+100,llama3.2:3b,vLLM,standard,6
+98,llama3.2:3b,LM Studio,standard,6
+11,qwen2.5:7b,vLLM,standard,4
+8,deepseek-r1:8b,Ollama,standard,2
+6,mistral:7b,Ollama,standard,3
+4,deepseek-r1:8b,vLLM,standard,2
+4,modelo-inventado-zz9-404,Ollama,canary,1
+4,qwen2.5:7b,Ollama,standard,2
+3,mistral:7b,LM Studio,standard,3
+3,mistral:7b,vLLM,standard,2
+3,qwen2.5:7b,LM Studio,standard,3
+2,deepseek-r1:8b,LM Studio,standard,2
+2,llama3.1:8b,ComfyUI,standard,1
+2,llama3.2:3b,ComfyUI,standard,2
+2,mistral:7b,ComfyUI,standard,2
+2,nomic-embed-text:latest,vLLM,standard,1
+2,nonexistent-model-zz-9005,vLLM,canary,1
+1,deepseek-r1:8b,ComfyUI,standard,1
+1,deepseek-v4.1-flash:cloud,Ollama,standard,1
+1,default,vLLM,standard,1
+1,gpt-6.3-astra,Gradio,standard,1
+1,gpt-6.3-astra-nonexistent-zzz,vLLM,canary,1
+1,llama3.2:3b,Gradio,standard,1
+1,mistral:7b,Gradio,standard,1
+1,nomic-embed-text:latest,Ollama,standard,1
+1,qwen2.5:7b,ComfyUI,standard,1
+1,s7430-inventado-xyz,vLLM,canary,1
