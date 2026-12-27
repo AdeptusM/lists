@@ -1,25 +1,26 @@
 count,dst_ip,dst_port,country_code,as_org
-7338,77.88.21.125,993,RU,YANDEX LLC
-1120,1.1.1.1,53,AU,"Cloudflare, Inc."
+8069,77.88.21.125,993,RU,YANDEX LLC
+1226,1.1.1.1,53,AU,"Cloudflare, Inc."
 551,142.251.127.108,465,US,Google LLC
 551,2a00:1450:4001:c21::6c,465,DE,Google LLC
-114,2001:4998:44:3507::8001,80,US,Yahoo Holdings Inc.
-110,74.6.231.21,80,US,Yahoo Holdings Inc.
-104,2001:4998:24:120d::1:0,80,US,Yahoo Holdings Inc.
-103,2001:4998:124:1507::f001,80,US,Yahoo Holdings Inc.
-103,74.6.143.25,80,US,Yahoo Holdings Inc.
+118,2001:4998:44:3507::8001,80,US,Yahoo Holdings Inc.
+112,74.6.231.21,80,US,Yahoo Holdings Inc.
+108,2001:4998:124:1507::f001,80,US,Yahoo Holdings Inc.
+107,2001:4998:24:120d::1:0,80,US,Yahoo Holdings Inc.
+105,74.6.143.25,80,US,Yahoo Holdings Inc.
+100,2001:4998:44:3507::8000,80,US,Yahoo Holdings Inc.
 100,74.6.231.20,80,US,Yahoo Holdings Inc.
-97,2001:4998:44:3507::8000,80,US,Yahoo Holdings Inc.
-95,98.137.11.163,80,US,Yahoo Holdings Inc.
-95,98.137.11.164,80,US,Yahoo Holdings Inc.
-94,2001:4998:24:120d::1:1,80,US,Yahoo Holdings Inc.
-91,74.6.143.26,80,US,Yahoo Holdings Inc.
-80,2001:4998:124:1507::f000,80,US,Yahoo Holdings Inc.
+98,2001:4998:24:120d::1:1,80,US,Yahoo Holdings Inc.
+98,98.137.11.164,80,US,Yahoo Holdings Inc.
+97,98.137.11.163,80,US,Yahoo Holdings Inc.
+95,74.6.143.26,80,US,Yahoo Holdings Inc.
+81,2001:4998:124:1507::f000,80,US,Yahoo Holdings Inc.
 8,2a02:6b8:a::a,80,RU,YANDEX LLC
+7,77.88.55.88,80,RU,YANDEX LLC
 5,142.251.110.100,443,US,Google LLC
 3,5.255.255.77,80,RU,YANDEX LLC
+3,77.88.44.55,80,RU,YANDEX LLC
 2,52.98.232.50,25,NL,Microsoft Corporation
-2,77.88.44.55,80,RU,YANDEX LLC
 1,103.224.182.242,25,US,Trellian Pty. Limited
 1,104.26.14.12,25,US,"Cloudflare, Inc."
 1,109.235.174.5,465,SE,Loopia AB
@@ -33,13 +34,13 @@ count,dst_ip,dst_port,country_code,as_org
 1,191.252.112.194,465,BR,Locaweb Servicos de Internet S/A
 1,192.252.144.17,587,US,ICDSoft Ltd.
 1,194.9.94.85,25,SE,Loopia AB
-1,212.162.15.211,465,GB,PlusServer GmbH
+1,212.162.15.211,465,DE,PlusServer GmbH
 1,217.198.120.97,25,CZ,ZONER a.s.
 1,45.158.31.54,465,BG,SuperHosting.BG Ltd.
 1,52.97.201.114,25,NL,Microsoft Corporation
 1,62.122.170.171,25,NL,Serverel Inc.
+1,62.149.128.203,587,IT,Aruba S.p.A.
 1,66.96.130.1,465,US,"Newfold Digital, Inc."
-1,77.88.55.88,80,RU,YANDEX LLC
 1,8.8.8.8,443,US,Google LLC
 1,82.146.50.200,465,RU,JSC IOT
 1,88.216.146.15,587,LT,"Torena, II"
