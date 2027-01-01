@@ -1,6 +1,97 @@
 count,dst_ip,dst_port,country_code,as_org
-3704,77.88.21.125,993,RU,YANDEX LLC
-539,1.1.1.1,53,AU,"Cloudflare, Inc."
+12913,77.88.21.125,993,RU,YANDEX LLC
+2249,77.88.21.249,25,RU,YANDEX LLC
+2006,1.1.1.1,53,AU,"Cloudflare, Inc."
+1494,142.251.127.108,465,US,Google LLC
+1491,2a00:1450:4001:c21::6c,465,DE,Google LLC
+258,2001:4998:44:3507::8000,80,US,Yahoo Holdings Inc.
+245,2001:4998:44:3507::8001,80,US,Yahoo Holdings Inc.
+235,74.6.143.26,80,US,Yahoo Holdings Inc.
+233,98.137.11.163,80,US,Yahoo Holdings Inc.
+229,2001:4998:24:120d::1:0,80,US,Yahoo Holdings Inc.
+227,98.137.11.164,80,US,Yahoo Holdings Inc.
+226,74.6.231.21,80,US,Yahoo Holdings Inc.
+223,2001:4998:24:120d::1:1,80,US,Yahoo Holdings Inc.
+222,74.6.143.25,80,US,Yahoo Holdings Inc.
+215,74.6.231.20,80,US,Yahoo Holdings Inc.
+213,2001:4998:124:1507::f001,80,US,Yahoo Holdings Inc.
+210,2001:4998:124:1507::f000,80,US,Yahoo Holdings Inc.
+50,17.253.144.10,443,US,Apple Inc.
+49,142.251.39.132,443,US,Google LLC
+33,142.251.209.228,443,US,Google LLC
+32,104.16.132.229,443,US,"Cloudflare, Inc."
+31,142.251.39.142,443,US,Google LLC
+19,2a02:6b8:a::a,80,RU,YANDEX LLC
+18,104.16.133.229,443,US,"Cloudflare, Inc."
+16,142.250.180.3,443,US,Google LLC
+16,172.217.17.195,443,US,Google LLC
+16,172.217.171.100,443,US,Google LLC
+16,192.178.24.110,443,US,Google LLC
+16,77.88.55.88,80,RU,YANDEX LLC
+15,172.217.171.99,443,US,Google LLC
+14,77.88.44.55,80,RU,YANDEX LLC
+9,5.255.255.77,80,RU,YANDEX LLC
 5,142.251.110.100,443,US,Google LLC
+5,52.97.189.66,25,DE,Microsoft Corporation
+4,52.98.252.130,25,DE,Microsoft Corporation
+2,142.250.102.94,443,US,Google LLC
+2,142.251.142.206,443,US,Google LLC
+2,192.178.24.100,443,US,Google LLC
 2,52.98.232.50,25,NL,Microsoft Corporation
+1,103.224.182.242,25,US,Trellian Pty. Limited
+1,104.19.154.92,25,US,"Cloudflare, Inc."
+1,104.26.14.12,25,US,"Cloudflare, Inc."
+1,107.180.58.45,465,US,"GoDaddy.com, LLC"
+1,109.235.174.5,465,SE,Loopia AB
+1,109.71.54.20,465,NL,UpCloud Ltd
+1,113.190.232.114,465,VN,VNPT Corp
+1,121.127.44.66,587,US,Datacamp Limited
+1,148.163.155.201,25,US,"Proofpoint, Inc."
+1,149.210.239.120,25,NL,Signet B.V.
+1,153.122.170.35,587,JP,GMO GlobalSign Holdings K.K.
+1,162.144.4.36,587,US,Oracle Corporation
+1,162.241.253.33,587,US,Unified Layer
+1,166.117.53.61,25,US,"Amazon.com, Inc."
+1,170.33.12.185,25,SG,Alibaba Cloud (Singapore) Private Limited
+1,172.65.255.143,465,US,"Cloudflare, Inc."
+1,184.168.118.235,587,SG,"GoDaddy.com, LLC"
+1,185.127.180.150,25,LB,Data Consult Sal
+1,185.3.235.218,465,DE,dogado GmbH
+1,185.33.180.158,465,DE,Key-Systems GmbH
+1,185.8.236.249,25,CZ,"WEDOS Internet, a.s."
+1,188.114.97.3,465,US,"Cloudflare, Inc."
+1,191.252.112.194,465,BR,Locaweb Servicos de Internet S/A
+1,192.178.24.142,443,US,Google LLC
+1,192.178.24.99,443,US,Google LLC
+1,192.252.144.17,587,US,ICDSoft Ltd.
+1,193.70.18.144,465,FR,OVH SAS
+1,194.9.94.85,25,SE,Loopia AB
+1,198.251.71.220,465,US,IONOS SE
+1,205.220.162.11,25,US,"Proofpoint, Inc."
+1,212.162.15.211,465,DE,PlusServer GmbH
+1,212.227.126.207,25,DE,IONOS SE
+1,217.198.120.97,25,CZ,ZONER a.s.
+1,217.70.178.1,25,FR,GANDI SAS
+1,35.208.165.105,465,US,Google LLC
+1,35.215.82.72,587,US,Google LLC
+1,45.158.31.54,465,BG,SuperHosting.BG Ltd.
+1,45.60.69.23,25,US,Incapsula Inc
+1,52.96.228.130,587,US,Microsoft Corporation
+1,52.97.189.66,587,DE,Microsoft Corporation
 1,52.97.201.114,25,NL,Microsoft Corporation
+1,52.98.152.178,25,DE,Microsoft Corporation
+1,62.122.170.171,25,NL,Serverel Inc.
+1,62.149.128.203,587,IT,Aruba S.p.A.
+1,66.96.130.1,465,US,"Newfold Digital, Inc."
+1,74.208.176.43,465,US,IONOS SE
+1,77.111.243.0,25,DK,One.com A/S
+1,8.8.8.8,443,US,Google LLC
+1,82.146.50.200,465,RU,JSC IOT
+1,85.13.133.153,465,DE,Neue Medien Muennich GmbH
+1,88.216.146.15,587,LT,"Torena, II"
+1,88.98.209.106,465,GB,Hyperoptic Ltd
+1,89.238.73.86,465,DE,manitu GmbH
+1,92.204.80.20,25,FR,Host Europe GmbH
+1,92.204.80.21,25,FR,Host Europe GmbH
+1,93.188.3.12,465,SE,Loopia AB
+1,93.188.3.14,465,SE,Loopia AB
