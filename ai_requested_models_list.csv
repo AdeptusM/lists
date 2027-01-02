@@ -1,11 +1,11 @@
 count,model,service,probe_type,unique_ips
-117,llama3.1:8b,Ollama,standard,6
-110,llama3.1:8b,vLLM,standard,6
-105,llama3.1:8b,LM Studio,standard,8
-101,llama3.2:3b,Ollama,standard,5
-100,llama3.2:3b,vLLM,standard,6
-98,llama3.2:3b,LM Studio,standard,6
-11,qwen2.5:7b,vLLM,standard,4
+132,llama3.1:8b,Ollama,standard,6
+126,llama3.1:8b,vLLM,standard,7
+117,llama3.1:8b,LM Studio,standard,8
+116,llama3.2:3b,vLLM,standard,7
+113,llama3.2:3b,Ollama,standard,5
+110,llama3.2:3b,LM Studio,standard,6
+15,qwen2.5:7b,vLLM,standard,5
 8,deepseek-r1:8b,Ollama,standard,2
 6,mistral:7b,Ollama,standard,3
 4,deepseek-r1:8b,vLLM,standard,2
